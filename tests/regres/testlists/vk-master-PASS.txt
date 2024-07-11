@@ -94246,7 +94246,6 @@ dEQP-VK.compute.pipeline.zero_initialize_workgroup_memory.max_workgroup_memory.1
 dEQP-VK.compute.pipeline.zero_initialize_workgroup_memory.max_workgroup_memory.128
 dEQP-VK.compute.pipeline.zero_initialize_workgroup_memory.max_workgroup_memory.16
 dEQP-VK.compute.pipeline.zero_initialize_workgroup_memory.max_workgroup_memory.2
-dEQP-VK.compute.pipeline.zero_initialize_workgroup_memory.max_workgroup_memory.4
 dEQP-VK.compute.pipeline.zero_initialize_workgroup_memory.max_workgroup_memory.64
 dEQP-VK.compute.pipeline.zero_initialize_workgroup_memory.max_workgroups.x
 dEQP-VK.compute.pipeline.zero_initialize_workgroup_memory.max_workgroups.y
@@ -234847,7 +234846,6 @@ dEQP-VK.pipeline.monolithic.creation_cache_control.graphics_pipelines.duplicate_
 dEQP-VK.pipeline.monolithic.creation_cache_control.graphics_pipelines.duplicate_single_recreate_derivative
 dEQP-VK.pipeline.monolithic.creation_cache_control.graphics_pipelines.duplicate_single_recreate_explicit_caching
 dEQP-VK.pipeline.monolithic.creation_cache_control.graphics_pipelines.duplicate_single_recreate_no_caching
-dEQP-VK.pipeline.monolithic.creation_cache_control.graphics_pipelines.single_pipeline_no_compile
 dEQP-VK.pipeline.monolithic.creation_feedback.compute_tests.compute_stage
 dEQP-VK.pipeline.monolithic.creation_feedback.compute_tests.compute_stage_delayed_destroy
 dEQP-VK.pipeline.monolithic.creation_feedback.compute_tests.compute_stage_no_cache
