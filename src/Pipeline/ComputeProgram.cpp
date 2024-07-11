@@ -225,7 +225,9 @@ void ComputeProgram::run(
 	for(uint32_t batchID = 0; batchID < batchCount && batchID < groupCount; batchID++)
 	{
 		wg.add(1);
-		marl::schedule([=, &data] {
+		marl::schedule([this, batchID, groupCount, groupCountX, groupCountY, 
+		                baseGroupZ, baseGroupY, baseGroupX, wg, subgroupsPerWorkgroup, 
+										&data] {
 			defer(wg.done());
 			std::vector<uint8_t> workgroupMemory(shader->workgroupMemory.size());
 
