@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c10efec4_bbd67e38",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3502319
+      },
+      "writtenOn": "2024-07-12T21:11:11Z",
+      "side": 1,
+      "message": "Looks like this finally builds on all systems; also, note that the problems we discussed weren\u0027t limited to llvm-10.0 after all, those were just the first examples I saw when skimming.\n\nThere are a few hacks here: since some compilers won\u0027t allow explicitly capturing `this` with a `[\u003d` capture-default, we instead capture all relevant variables manually, so that it works on all systems. Similarly, some compilers refused to capture a constant variable, whereas some required it to be captured. I got around this by defining a second copy inside the lambda, since it\u0027s statically initialized.",
+      "revId": "d6a4629ba6afe783f83913eb125f6850da896f56",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    }
+  ]
+}
