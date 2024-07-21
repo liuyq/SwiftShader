@@ -94247,7 +94247,6 @@ dEQP-VK.compute.pipeline.zero_initialize_workgroup_memory.composites.10
 dEQP-VK.compute.pipeline.zero_initialize_workgroup_memory.composites.2
 dEQP-VK.compute.pipeline.zero_initialize_workgroup_memory.composites.3
 dEQP-VK.compute.pipeline.zero_initialize_workgroup_memory.max_workgroup_memory.1
-dEQP-VK.compute.pipeline.zero_initialize_workgroup_memory.max_workgroup_memory.128
 dEQP-VK.compute.pipeline.zero_initialize_workgroup_memory.max_workgroup_memory.16
 dEQP-VK.compute.pipeline.zero_initialize_workgroup_memory.max_workgroup_memory.2
 dEQP-VK.compute.pipeline.zero_initialize_workgroup_memory.max_workgroup_memory.4
