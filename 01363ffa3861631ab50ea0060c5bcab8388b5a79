@@ -34,6 +34,24 @@
       "parentUuid": "5f35d623_583c2240",
       "revId": "01363ffa3861631ab50ea0060c5bcab8388b5a79",
       "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "12b553e8_ecb2a1e4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 6650
+      },
+      "writtenOn": "2024-07-30T14:11:10Z",
+      "side": 1,
+      "message": "It will run again tonight and will update PASS/FAIL status based on that.\nWe can look at this CL tomorrow.",
+      "parentUuid": "abaae41d_dae509c6",
+      "revId": "01363ffa3861631ab50ea0060c5bcab8388b5a79",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
     }
   ]
 }
