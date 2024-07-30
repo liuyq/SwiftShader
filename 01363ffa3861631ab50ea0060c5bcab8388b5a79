@@ -70,6 +70,24 @@
       "parentUuid": "12b553e8_ecb2a1e4",
       "revId": "01363ffa3861631ab50ea0060c5bcab8388b5a79",
       "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a0a05658_39b67b6d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46365
+      },
+      "writtenOn": "2024-07-30T14:23:12Z",
+      "side": 1,
+      "message": "At this point if SwiftShader fails or passes CTS there\u0027s nothing we\u0027re going to do about it, so might as well just land this :shrug:",
+      "parentUuid": "f856fc47_f418f15b",
+      "revId": "01363ffa3861631ab50ea0060c5bcab8388b5a79",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
     }
   ]
 }
