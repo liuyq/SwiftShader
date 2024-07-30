@@ -52,6 +52,24 @@
       "parentUuid": "abaae41d_dae509c6",
       "revId": "01363ffa3861631ab50ea0060c5bcab8388b5a79",
       "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f856fc47_f418f15b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 6650
+      },
+      "writtenOn": "2024-07-30T14:14:00Z",
+      "side": 1,
+      "message": "But note it reported same failures in PS1 and PS2, so maybe something weird is going on with my Cloudtop.\nIf these tests consistently fail on my machine, better to have them expected to fail, so they don\u0027t block CLs.",
+      "parentUuid": "12b553e8_ecb2a1e4",
+      "revId": "01363ffa3861631ab50ea0060c5bcab8388b5a79",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
     }
   ]
 }
