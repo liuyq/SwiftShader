@@ -16,6 +16,24 @@
       "message": "Looks like ~1000 tests failed, not sure why.",
       "revId": "01363ffa3861631ab50ea0060c5bcab8388b5a79",
       "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "abaae41d_dae509c6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46365
+      },
+      "writtenOn": "2024-07-30T14:08:48Z",
+      "side": 1,
+      "message": "Looks like a flake, I ran a handful of these locally and they pass. Is there a way to get Regres to redo the CL?\n\n---\n\nActually it must be these:\n\n\u003e 1013 occurrences: INTERNAL_ERROR: Vulkan: Unable to load vkCreateRayTracingPipelinesKHR pointer at vktAmberTestCase.cpp:547\n\u003e\n\u003e Example test: dEQP-VK.graphicsfuzz.return-inside-loop-in-function\n\nBut again, the test passes fine with ToT SwiftShader and ToT CTS locally",
+      "parentUuid": "5f35d623_583c2240",
+      "revId": "01363ffa3861631ab50ea0060c5bcab8388b5a79",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
     }
   ]
 }
