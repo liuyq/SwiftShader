@@ -16,6 +16,24 @@
       "message": "Ah, we didn\u0027t land it yesterday, so this needs another review.\nAlso looks like VK-GL-CTS version changed.\nI thought they release it only once a week.",
       "revId": "cdf7ea3e7aaae2cacb88a0aa901f5b8c4c8f5476",
       "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "716a7701_d1fa3159",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46365
+      },
+      "writtenOn": "2024-07-31T13:39:04Z",
+      "side": 1,
+      "message": "Sometimes there\u0027s an update with an emergency fix",
+      "parentUuid": "32996fb2_7f6d1c61",
+      "revId": "cdf7ea3e7aaae2cacb88a0aa901f5b8c4c8f5476",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
     }
   ]
 }
