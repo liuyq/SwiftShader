@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4737bcb1_f258ee2c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 30812
+      },
+      "writtenOn": "2024-08-23T22:13:37Z",
+      "side": 1,
+      "message": "kokoro rerun\n\n(clang segfault while building?\n\n```\n[ 58%] Building CXX object third_party/SPIRV-Tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/analyze_live_input_pass.cpp.o\nclang: error: unable to execute command: Segmentation fault: 11\n```\n)",
+      "revId": "25363d28fa189fe5a1899f645559cb62f83280d0",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    }
+  ]
+}
