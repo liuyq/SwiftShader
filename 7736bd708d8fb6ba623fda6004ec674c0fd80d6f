@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0fc1018b_f535eecc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3502319
+      },
+      "writtenOn": "2024-09-09T21:28:59Z",
+      "side": 1,
+      "message": "Per the discussion in the chat, it seems the trick here is to just force-submit this and its parent and ignore all the warnings.",
+      "revId": "7736bd708d8fb6ba623fda6004ec674c0fd80d6f",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    }
+  ]
+}
