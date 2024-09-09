@@ -189,5 +189,8 @@ TEST_P(WithBoundScheduler, DAGForwardFunc) {
 
   ASSERT_TRUE(func);
 }
+<<<<<<< HEAD   (327ac8 Squashed 'third_party/marl/' changes from aa9e85b21..690889f)
 =======
 >>>>>>> BASE      (8dd408 Drop checking ContainsSampleQualifier)
+=======
+>>>>>>> BRANCH (35a7b6 Squashed 'third_party/marl/' changes from aa9e85b21..690889f)
