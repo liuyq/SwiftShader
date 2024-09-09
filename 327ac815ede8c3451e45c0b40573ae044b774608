@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "59a2b838_b07cbffa",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3502319
+      },
+      "writtenOn": "2024-09-09T20:00:04Z",
+      "side": 1,
+      "message": "Ok, take 2 with the go-ahead from chat",
+      "revId": "327ac815ede8c3451e45c0b40573ae044b774608",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    }
+  ]
+}
