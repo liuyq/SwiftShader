@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b798f4e0_0c86a415",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3502319
+      },
+      "writtenOn": "2024-09-09T20:36:28Z",
+      "side": 1,
+      "message": "Ok, removed spurious parent pointer after rebasing, so this has a chance of working.",
+      "revId": "1a1cf163c27eeadc4ae1b23ecf2d4f83c60efea6",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    }
+  ]
+}
