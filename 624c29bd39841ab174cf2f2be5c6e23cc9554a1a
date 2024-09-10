@@ -34,6 +34,24 @@
       "parentUuid": "58a71c88_545d03d9",
       "revId": "624c29bd39841ab174cf2f2be5c6e23cc9554a1a",
       "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b56cf310_f8d27420",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46365
+      },
+      "writtenOn": "2024-09-10T01:43:40Z",
+      "side": 1,
+      "message": "Can you squash the two CLs in one? Maybe that would fix it?",
+      "parentUuid": "1eaed752_930923f9",
+      "revId": "624c29bd39841ab174cf2f2be5c6e23cc9554a1a",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
     }
   ]
 }
