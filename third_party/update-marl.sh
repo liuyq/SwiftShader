@@ -2,7 +2,15 @@
 
 # update-marl merges the latest changes from the github.com/google/marl into
 # third_party/marl. This script copies the change descriptions from the squash
-# change into the top merge change, along with a standardized description.
+# change into the top merge change, along with a standardized description. It
+# should be run from the top of the swiftshader directory, followed by
+# `git cl upload`.
+#
+# Note that git subtree doesn't play nicely with gerrit, so this script will
+# result in two separate CLs, the first of which will have a merge conflict.
+# You should force-submit the second (child) CL, ignoring the merge conflict on
+# the parent. Make sure you're up-to-date beforehand, to avoid the possibility
+# of a real merge conflict!
 REASON=$1
 
 if [ ! -z "$REASON" ]; then
@@ -13,7 +21,7 @@ git subtree pull --prefix third_party/marl https://github.com/google/marl main -
 
 ALL_CHANGES=`git log -n 1 HEAD^2 | egrep '^(\s{4}[0-9a-f]{9}\s*.*)$'`
 HEAD_CHANGE=`echo "$ALL_CHANGES" | egrep '[0-9a-f]{9}' -o -m 1`
-LOG_MSG=`echo -e "Update Marl to $HEAD_CHANGE\n${REASON}\nChanges:\n$ALL_CHANGES\n\nCommands:\n    ./third_party/update-marl.sh\n\nBug: b/140546382"`
+LOG_MSG=`echo -e "Update Marl to $HEAD_CHANGE\n${REASON}\nYou need to force-submit this CL, ignoring merge conflicts on its parent.\nChanges:\n$ALL_CHANGES\n\nCommands:\n    ./third_party/update-marl.sh\n\nBug: b/140546382"`
 git commit --amend -m "$LOG_MSG"
 
 # Use filter-branch to apply the Gerrit commit hook to both CLs
