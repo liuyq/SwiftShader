@@ -18,6 +18,24 @@
       "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "5aec0917_3d3f496c",
+        "filename": "third_party/update-marl.sh",
+        "patchSetId": 3
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 3502319
+      },
+      "writtenOn": "2024-09-13T14:07:58Z",
+      "side": 1,
+      "message": "Fix applied.",
+      "parentUuid": "772726a8_e3f6223e",
+      "revId": "04a94480582e068c1374ddfda697df96b89598c0",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "4abc00b9_f9961bcf",
@@ -31,6 +49,24 @@
       "writtenOn": "2024-09-13T00:53:52Z",
       "side": 1,
       "message": "I\u0027d remove this. It doesn\u0027t make sense as part of the commit message.",
+      "revId": "04a94480582e068c1374ddfda697df96b89598c0",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "62b96ef1_9deae1a2",
+        "filename": "third_party/update-marl.sh",
+        "patchSetId": 3
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 3502319
+      },
+      "writtenOn": "2024-09-13T14:07:58Z",
+      "side": 1,
+      "message": "IMO it\u0027s good to have it in the place where people will generally be looking? But I\u0027m ok with keeping it just in the script comments.",
+      "parentUuid": "4abc00b9_f9961bcf",
       "revId": "04a94480582e068c1374ddfda697df96b89598c0",
       "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
     }
