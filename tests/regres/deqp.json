@@ -1,7 +1,7 @@
 {
     "remote": "https://github.com/KhronosGroup/VK-GL-CTS.git",
     "branch": "",
-    "sha": "c3450b232f2c2b4f832c8baa13883b1eaa171fc1",
+    "sha": "1df39e522f4aa358012180fd4cf876af68aff78d",
     "patches": [
         "tests/regres/deqp-patches/deqp-x11.patch"
     ]
