@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "022cc573_6bf3e925",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3615386
+      },
+      "writtenOn": "2024-10-03T00:12:42Z",
+      "side": 1,
+      "message": "// nudge @geofflang: i need a second reviewer to +1, and trigger CQ+2 for me :)",
+      "revId": "aaab035405efe743c925ec74f97cad8e2a91e1c9",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    }
+  ]
+}
