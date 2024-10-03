@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "351f4002_f87d274b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 6650
+      },
+      "writtenOn": "2024-10-03T12:13:12Z",
+      "side": 1,
+      "message": "Shabi, PTAL, one extra VK-GL-CTS update this week.",
+      "revId": "a0b5e8153495719e3d8ab694a49e7aae71e3b0a1",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    }
+  ]
+}
