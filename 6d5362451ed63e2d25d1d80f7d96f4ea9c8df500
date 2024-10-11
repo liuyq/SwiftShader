@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2b3786e3_b4532ede",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 18
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 6650
+      },
+      "writtenOn": "2024-10-11T15:31:53Z",
+      "side": 1,
+      "message": "Shabi, could you give another +2?\nLooks like a new VK-GL-CTS hash was uploaded while PS17 was in CQ.",
+      "revId": "6d5362451ed63e2d25d1d80f7d96f4ea9c8df500",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    }
+  ]
+}
