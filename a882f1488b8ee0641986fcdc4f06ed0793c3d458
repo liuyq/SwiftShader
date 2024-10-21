@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b1643d86_531553b0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 12
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 6650
+      },
+      "writtenOn": "2024-10-21T11:43:04Z",
+      "side": 1,
+      "message": "Hi Shabi, PTAL Monday\u0027s VK-GL-CTS update.",
+      "revId": "a882f1488b8ee0641986fcdc4f06ed0793c3d458",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    }
+  ]
+}
