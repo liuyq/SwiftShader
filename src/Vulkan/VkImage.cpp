@@ -1071,8 +1071,20 @@ void Image::clear(const void *pixelData, VkFormat pixelFormat, const vk::Format 
 void Image::clear(const VkClearColorValue &color, const VkImageSubresourceRange &subresourceRange)
 {
 	ASSERT(subresourceRange.aspectMask == VK_IMAGE_ASPECT_COLOR_BIT);
+	VkImageSubresourceRange adjustedSubresourceRange = subresourceRange;
 
-	clear(color.float32, format.getClearFormat(), format, subresourceRange, nullptr);
+	// When a 3D image is cleared with vkCmdClearColorImage, all slices are cleared.  However,
+	// Blitter uses the layer range to clear a subset of slices.  This is to support 2D views of
+	// 3D images used as render pass attachments.  The layer range is expected to be [0,1) for
+	// 3D images in this call, and it's changed to [0,depth) for Blitter to clear it correctly.
+	if(imageType == VK_IMAGE_TYPE_3D)
+	{
+		ASSERT(subresourceRange.baseArrayLayer == 0);
+		ASSERT(subresourceRange.layerCount == 1 || subresourceRange.layerCount == VK_REMAINING_ARRAY_LAYERS);
+		adjustedSubresourceRange.layerCount = extent.depth;
+	}
+
+	clear(color.float32, format.getClearFormat(), format, adjustedSubresourceRange, nullptr);
 }
 
 void Image::clear(const VkClearDepthStencilValue &color, const VkImageSubresourceRange &subresourceRange)
