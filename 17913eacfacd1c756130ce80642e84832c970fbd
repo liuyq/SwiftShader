@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "113dae87_f583c9d7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 26
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 6650
+      },
+      "writtenOn": "2024-11-05T12:29:33Z",
+      "side": 1,
+      "message": "Hi Shabi.\nNow that I\u0027m back, let\u0027s roll some VK-GL-CTS!",
+      "revId": "17913eacfacd1c756130ce80642e84832c970fbd",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    }
+  ]
+}
