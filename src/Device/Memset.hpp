@@ -26,6 +26,13 @@
 #	pragma GCC diagnostic push
 #	pragma GCC diagnostic ignored "-Wclass-memaccess"
 #endif
+// Clang also warns that
+// error: first argument in call to 'memset' is a pointer to non-trivially 
+// copyable type 'T' [-Werror,-Wnontrivial-memaccess]
+#if defined(__clang__)
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Wnontrivial-memaccess"
+#endif
 
 namespace sw {
 
@@ -39,19 +46,19 @@ struct Memset
 	{
 		static_assert(std::is_base_of<Memset<T>, T>::value, "Memset<T> must only clear the memory of a type of which it is a base class");
 		static_assert(!std::is_polymorphic<T>::value, "Memset<T> must not be used with classes that have virtual functions");
-		::memset((void*)object, 0, sizeof(T));
+		::memset(object, 0, sizeof(T));
 	}
 
 	// Don't rely on the implicitly declared copy constructor and copy assignment operator.
 	// They can leave padding bytes uninitialized.
 	Memset(const Memset &rhs)
 	{
-		::memcpy((void*)this, &rhs, sizeof(T));
+		::memcpy(this, &rhs, sizeof(T));
 	}
 
 	Memset &operator=(const Memset &rhs)
 	{
-		::memcpy((void*)this, &rhs, sizeof(T));
+		::memcpy(this, &rhs, sizeof(T));
 		return *this;
 	}
 
