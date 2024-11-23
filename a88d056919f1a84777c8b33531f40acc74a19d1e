@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "44e7b47b_d06cbb93",
+        "filename": "src/WSI/libWaylandClient.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 65,
+      "author": {
+        "id": 3690791
+      },
+      "writtenOn": "2024-11-23T17:03:02Z",
+      "side": 1,
+      "message": "Hello, why only wl_display_dispatch is checked?",
+      "revId": "a88d056919f1a84777c8b33531f40acc74a19d1e",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    }
+  ]
+}
