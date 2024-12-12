@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4068b655_ab7852a2",
+        "filename": "include/vulkan/vulkan_enums.hpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 46365
+      },
+      "writtenOn": "2024-12-12T14:48:08Z",
+      "side": 1,
+      "message": "This and the `vulkan_funcs.hpp` files are copied from upstream, see https://github.com/KhronosGroup/Vulkan-Hpp/tree/main/vulkan\n\nI\u0027m fine landing this change to the files to unblock you, but please at least open an issue with that repository to let them know these includes are missing (if you can open a PR, even better). Otherwise, the next time we roll the headers, these fixes will be undone.",
+      "revId": "14449501559891e239a0607c8dda1af5a029c4bf",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    }
+  ]
+}
