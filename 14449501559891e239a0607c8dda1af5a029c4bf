@@ -16,6 +16,24 @@
       "message": "This and the `vulkan_funcs.hpp` files are copied from upstream, see https://github.com/KhronosGroup/Vulkan-Hpp/tree/main/vulkan\n\nI\u0027m fine landing this change to the files to unblock you, but please at least open an issue with that repository to let them know these includes are missing (if you can open a PR, even better). Otherwise, the next time we roll the headers, these fixes will be undone.",
       "revId": "14449501559891e239a0607c8dda1af5a029c4bf",
       "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "137d9461_9fd44c85",
+        "filename": "include/vulkan/vulkan_enums.hpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 6918
+      },
+      "writtenOn": "2024-12-13T05:05:01Z",
+      "side": 1,
+      "message": "Thanks, I made\nhttps://github.com/KhronosGroup/Vulkan-Hpp/pull/2025",
+      "parentUuid": "4068b655_ab7852a2",
+      "revId": "14449501559891e239a0607c8dda1af5a029c4bf",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
     }
   ]
 }
