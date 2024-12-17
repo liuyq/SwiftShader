@@ -16,6 +16,24 @@
       "message": "You meant to also remove the CMake path?",
       "revId": "6c70b88799518d38c99532d531f54b44b7bf3513",
       "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "20d5f4ff_3c8a11a5",
+        "filename": "tests/kokoro/gcp_windows/continuous.bat",
+        "patchSetId": 1
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 101121
+      },
+      "writtenOn": "2024-12-17T22:57:20Z",
+      "side": 1,
+      "message": "Yes. It\u0027s added on line 19",
+      "parentUuid": "66e3a796_93303556",
+      "revId": "6c70b88799518d38c99532d531f54b44b7bf3513",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
     }
   ]
 }
