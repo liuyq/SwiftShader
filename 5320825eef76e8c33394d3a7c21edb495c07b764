@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f0f5cf67_cb4f156e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 101121
+      },
+      "writtenOn": "2025-01-06T20:06:50Z",
+      "side": 1,
+      "message": "Swiftshader usees radial team kokoro images.  I\u0027m planning to update the images to newer versions of various tools.  So I\u0027m updating all projects to require the latest cmake.",
+      "revId": "5320825eef76e8c33394d3a7c21edb495c07b764",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    }
+  ]
+}
