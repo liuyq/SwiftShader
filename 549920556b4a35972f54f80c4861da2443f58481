@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d32c151c_3265c051",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 101121
+      },
+      "writtenOn": "2025-01-07T19:20:03Z",
+      "side": 1,
+      "message": "This updates glslang to elmiinate some Cmake warnings about finding Python.\nIdeally this would go in along with updated SPIRV-Tools and SPIRV-Headers",
+      "revId": "549920556b4a35972f54f80c4861da2443f58481",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    }
+  ]
+}
