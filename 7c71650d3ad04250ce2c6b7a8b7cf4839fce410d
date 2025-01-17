@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "03fbe96d_d83572e5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 6650
+      },
+      "writtenOn": "2025-01-17T16:38:11Z",
+      "side": 1,
+      "message": "Shabi, PTAL.\nI\u0027d like to land this older CL, since I think it\u0027s getting in the way of uploading a new one.",
+      "revId": "7c71650d3ad04250ce2c6b7a8b7cf4839fce410d",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    }
+  ]
+}
