@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "71c7356d_27d04ea3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 6650
+      },
+      "writtenOn": "2025-01-17T20:44:16Z",
+      "side": 1,
+      "message": "The new workflow set me as the owner.\nShabi, I wonder if your review is enough to land this, or would this require another reviewer?",
+      "revId": "f727094d31863b28e90713fa3566b46dc861bd3f",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    }
+  ]
+}
