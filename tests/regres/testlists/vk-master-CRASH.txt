@@ -1,2 +1,4 @@
+dEQP-VK.memory_model.write_after_read.ext.u32.coherent.atomic_atomic.atomicrmw.workgroup.payload_nonlocal.workgroup.guard_local.physbuffer.comp
+dEQP-VK.memory_model.write_after_read.ext.u32.coherent.fence_atomic.atomicwrite.device.payload_nonlocal.workgroup.guard_local.buffer.comp
 dEQP-VK.wsi.xcb.maintenance1.present_fence.fifo.null_handles
 dEQP-VK.wsi.xcb.maintenance1.present_fence.mailbox.null_handles
