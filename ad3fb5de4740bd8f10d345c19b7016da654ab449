@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a9512032_4d9cb813",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 6650
+      },
+      "writtenOn": "2025-01-22T11:07:44Z",
+      "side": 1,
+      "message": "Shabi, PTAL.\nA bit hacky, but seems to work for me locally.\nAt least was able to create https://swiftshader-review.googlesource.com/c/SwiftShader/+/74768.\nMight need some adjustments, as I didn\u0027t have an oppportunity to test VK-GL-CTS update with it yet.",
+      "revId": "ad3fb5de4740bd8f10d345c19b7016da654ab449",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    }
+  ]
+}
