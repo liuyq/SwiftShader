@@ -16,6 +16,24 @@
       "message": "Could you try your Chromium account?\nReview-Enforcement is unhappy.",
       "revId": "e43bda62da1a3c2eca6409ee1b062c4ad91002f7",
       "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "de4b6ab8_5f91f229",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46365
+      },
+      "writtenOn": "2025-01-22T14:58:19Z",
+      "side": 1,
+      "message": "Chromium account has no voting rights in SwiftShader :(\n\nI wonder why it wasn\u0027t a problem with other changes?",
+      "parentUuid": "9ebc521f_665bc380",
+      "revId": "e43bda62da1a3c2eca6409ee1b062c4ad91002f7",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
     }
   ]
 }
