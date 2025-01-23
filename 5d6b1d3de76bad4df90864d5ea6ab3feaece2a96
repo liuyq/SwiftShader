@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "37564624_862469eb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 101121
+      },
+      "writtenOn": "2025-01-23T23:09:05Z",
+      "side": 1,
+      "message": "This is part of modernizing the kokoro images",
+      "revId": "5d6b1d3de76bad4df90864d5ea6ab3feaece2a96",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    }
+  ]
+}
