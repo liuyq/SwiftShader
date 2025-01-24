@@ -427550,6 +427550,8 @@ dEQP-VK.wsi.xcb.surface.query_devgroup_present_capabilities
 dEQP-VK.wsi.xcb.surface.query_devgroup_present_modes
 dEQP-VK.wsi.xcb.surface.query_formats
 dEQP-VK.wsi.xcb.surface.query_formats2
+dEQP-VK.wsi.xcb.surface.query_formats2_surfaceless
+dEQP-VK.wsi.xcb.surface.query_formats_surfaceless
 dEQP-VK.wsi.xcb.surface.query_present_modes
 dEQP-VK.wsi.xcb.surface.query_presentation_support
 dEQP-VK.wsi.xcb.surface.query_support
