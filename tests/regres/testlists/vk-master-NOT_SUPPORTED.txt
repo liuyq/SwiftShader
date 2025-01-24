@@ -2259623,11 +2259623,8 @@ dEQP-VK.wsi.xcb.shared_presentable_image.scale_none.rotate_90.post_multiplied.co
 dEQP-VK.wsi.xcb.shared_presentable_image.scale_none.rotate_90.post_multiplied.demand
 dEQP-VK.wsi.xcb.shared_presentable_image.scale_none.rotate_90.pre_multiplied.continuous
 dEQP-VK.wsi.xcb.shared_presentable_image.scale_none.rotate_90.pre_multiplied.demand
-dEQP-VK.wsi.xcb.surface.query_formats2_surfaceless
-dEQP-VK.wsi.xcb.surface.query_formats_surfaceless
 dEQP-VK.wsi.xcb.surface.query_present_modes2
 dEQP-VK.wsi.xcb.surface.query_present_modes2_surfaceless
-dEQP-VK.wsi.xcb.surface.query_present_modes_surfaceless
 dEQP-VK.wsi.xcb.surface.query_protected_capabilities
 dEQP-VK.wsi.xcb.surface.query_surface_counters
 dEQP-VK.wsi.xcb.swapchain.create.image_sharing_mode
