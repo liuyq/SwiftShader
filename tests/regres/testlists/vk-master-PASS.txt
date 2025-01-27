@@ -49475,7 +49475,7 @@ dEQP-VK.api.device_init.create_device_unsupported_features.custom_border_color_f
 dEQP-VK.api.device_init.create_device_unsupported_features.dedicated_allocation_image_aliasing_features_nv
 dEQP-VK.api.device_init.create_device_unsupported_features.depth_bias_control_features_ext
 dEQP-VK.api.device_init.create_device_unsupported_features.depth_clamp_control_features_ext
-dEQP-VK.api.device_init.create_device_unsupported_features.depth_clamp_zero_one_features_ext
+dEQP-VK.api.device_init.create_device_unsupported_features.depth_clamp_zero_one_features_khr
 dEQP-VK.api.device_init.create_device_unsupported_features.depth_clip_control_features_ext
 dEQP-VK.api.device_init.create_device_unsupported_features.depth_clip_enable_features_ext
 dEQP-VK.api.device_init.create_device_unsupported_features.descriptor_buffer_features_ext
@@ -49535,6 +49535,7 @@ dEQP-VK.api.device_init.create_device_unsupported_features.maintenance4_features
 dEQP-VK.api.device_init.create_device_unsupported_features.maintenance5_features
 dEQP-VK.api.device_init.create_device_unsupported_features.maintenance6_features
 dEQP-VK.api.device_init.create_device_unsupported_features.maintenance7_features_khr
+dEQP-VK.api.device_init.create_device_unsupported_features.maintenance8_features_khr
 dEQP-VK.api.device_init.create_device_unsupported_features.map_memory_placed_features_ext
 dEQP-VK.api.device_init.create_device_unsupported_features.memory_decompression_features_nv
 dEQP-VK.api.device_init.create_device_unsupported_features.memory_priority_features_ext
@@ -49557,6 +49558,7 @@ dEQP-VK.api.device_init.create_device_unsupported_features.pipeline_binary_featu
 dEQP-VK.api.device_init.create_device_unsupported_features.pipeline_creation_cache_control_features
 dEQP-VK.api.device_init.create_device_unsupported_features.pipeline_executable_properties_features_khr
 dEQP-VK.api.device_init.create_device_unsupported_features.pipeline_library_group_handles_features_ext
+dEQP-VK.api.device_init.create_device_unsupported_features.pipeline_opacity_micromap_features_arm
 dEQP-VK.api.device_init.create_device_unsupported_features.pipeline_properties_features_ext
 dEQP-VK.api.device_init.create_device_unsupported_features.pipeline_protected_access_features
 dEQP-VK.api.device_init.create_device_unsupported_features.pipeline_robustness_features
@@ -66268,7 +66270,7 @@ dEQP-VK.api.info.get_physical_device_properties2.features.create_device_with_pro
 dEQP-VK.api.info.get_physical_device_properties2.features.custom_border_color_features_ext
 dEQP-VK.api.info.get_physical_device_properties2.features.depth_bias_control_features_ext
 dEQP-VK.api.info.get_physical_device_properties2.features.depth_clamp_control_features_ext
-dEQP-VK.api.info.get_physical_device_properties2.features.depth_clamp_zero_one_features_ext
+dEQP-VK.api.info.get_physical_device_properties2.features.depth_clamp_zero_one_features_khr
 dEQP-VK.api.info.get_physical_device_properties2.features.depth_clip_control_features_ext
 dEQP-VK.api.info.get_physical_device_properties2.features.depth_clip_enable_features_ext
 dEQP-VK.api.info.get_physical_device_properties2.features.descriptor_buffer_features_ext
@@ -66309,6 +66311,7 @@ dEQP-VK.api.info.get_physical_device_properties2.features.maintenance4_features
 dEQP-VK.api.info.get_physical_device_properties2.features.maintenance5_features
 dEQP-VK.api.info.get_physical_device_properties2.features.maintenance6_features
 dEQP-VK.api.info.get_physical_device_properties2.features.maintenance7_features_khr
+dEQP-VK.api.info.get_physical_device_properties2.features.maintenance8_features_khr
 dEQP-VK.api.info.get_physical_device_properties2.features.map_memory_placed_features_ext
 dEQP-VK.api.info.get_physical_device_properties2.features.memory_priority_features_ext
 dEQP-VK.api.info.get_physical_device_properties2.features.mesh_shader_features_ext
@@ -94222,6 +94225,7 @@ dEQP-VK.compute.pipeline.basic.ubo_to_ssbo_multiple_groups
 dEQP-VK.compute.pipeline.basic.ubo_to_ssbo_multiple_invocations
 dEQP-VK.compute.pipeline.basic.ubo_to_ssbo_single_group
 dEQP-VK.compute.pipeline.basic.ubo_to_ssbo_single_invocation
+dEQP-VK.compute.pipeline.basic.undefined_values
 dEQP-VK.compute.pipeline.basic.webgl_spirv_loop
 dEQP-VK.compute.pipeline.basic.write_multiple_arr_multiple_groups
 dEQP-VK.compute.pipeline.basic.write_multiple_arr_single_invocation
@@ -227317,6 +227321,8 @@ dEQP-VK.pipeline.fast_linked_library.vertex_input.max_attributes.query_max_attri
 dEQP-VK.pipeline.fast_linked_library.vertex_input.max_attributes.query_max_attributes.binding_one_to_many.sequential
 dEQP-VK.pipeline.fast_linked_library.vertex_input.max_attributes.query_max_attributes.binding_one_to_one.interleaved
 dEQP-VK.pipeline.fast_linked_library.vertex_input.misc.stride_change_vert_frag
+dEQP-VK.pipeline.fast_linked_library.vertex_input.misc.unused_binding
+dEQP-VK.pipeline.fast_linked_library.vertex_input.misc.unused_binding_dynamic
 dEQP-VK.pipeline.fast_linked_library.vertex_input.multiple_attributes.binding_one_to_many.attributes.float.mat2.mat3
 dEQP-VK.pipeline.fast_linked_library.vertex_input.multiple_attributes.binding_one_to_many.attributes.float.mat2.mat4
 dEQP-VK.pipeline.fast_linked_library.vertex_input.multiple_attributes.binding_one_to_many.attributes.float.vec2.mat2
@@ -229864,6 +229870,8 @@ dEQP-VK.pipeline.fast_linked_library.vertex_input.single_attribute.vec4.as_r8g8b
 dEQP-VK.pipeline.fast_linked_library.vertex_input.single_attribute.vec4.as_r8g8b8a8_unorm_rate_vertex
 dEQP-VK.pipeline.fast_linked_library.vertex_input.single_attribute.vec4.as_r8g8b8a8_uscaled_rate_instance
 dEQP-VK.pipeline.fast_linked_library.vertex_input.single_attribute.vec4.as_r8g8b8a8_uscaled_rate_vertex
+dEQP-VK.pipeline.monolithic.attachment_feedback_loop_layout.misc.separate_mip_levels
+dEQP-VK.pipeline.monolithic.attachment_feedback_loop_layout.misc.separate_mip_levels_large_fb
 dEQP-VK.pipeline.monolithic.bind_buffers_2.separate.stride_0_4_offset_0_0.count_1
 dEQP-VK.pipeline.monolithic.bind_buffers_2.separate.stride_0_4_offset_0_0.count_2
 dEQP-VK.pipeline.monolithic.bind_buffers_2.separate.stride_0_4_offset_0_0.count_3
@@ -320156,6 +320164,8 @@ dEQP-VK.pipeline.monolithic.vertex_input.max_attributes.query_max_attributes.bin
 dEQP-VK.pipeline.monolithic.vertex_input.max_attributes.query_max_attributes.binding_one_to_many.sequential
 dEQP-VK.pipeline.monolithic.vertex_input.max_attributes.query_max_attributes.binding_one_to_one.interleaved
 dEQP-VK.pipeline.monolithic.vertex_input.misc.stride_change_vert_frag
+dEQP-VK.pipeline.monolithic.vertex_input.misc.unused_binding
+dEQP-VK.pipeline.monolithic.vertex_input.misc.unused_binding_dynamic
 dEQP-VK.pipeline.monolithic.vertex_input.multiple_attributes.binding_one_to_many.attributes.float.mat2.mat3
 dEQP-VK.pipeline.monolithic.vertex_input.multiple_attributes.binding_one_to_many.attributes.float.mat2.mat4
 dEQP-VK.pipeline.monolithic.vertex_input.multiple_attributes.binding_one_to_many.attributes.float.vec2.mat2
@@ -427550,6 +427560,8 @@ dEQP-VK.wsi.xcb.surface.query_devgroup_present_capabilities
 dEQP-VK.wsi.xcb.surface.query_devgroup_present_modes
 dEQP-VK.wsi.xcb.surface.query_formats
 dEQP-VK.wsi.xcb.surface.query_formats2
+dEQP-VK.wsi.xcb.surface.query_formats2_surfaceless
+dEQP-VK.wsi.xcb.surface.query_formats_surfaceless
 dEQP-VK.wsi.xcb.surface.query_present_modes
 dEQP-VK.wsi.xcb.surface.query_presentation_support
 dEQP-VK.wsi.xcb.surface.query_support
