@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "33aebae6_e12f1094",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 13
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 6650
+      },
+      "writtenOn": "2025-01-27T13:27:09Z",
+      "side": 1,
+      "message": "Shabi, PTAL.\nLooks like my fix works!\n(Didn\u0027t have a way to check if there are any problems updating VK-GL-CTS until now)",
+      "revId": "727d7a504863575589f5a1535f16f71ada7bbb1f",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    }
+  ]
+}
