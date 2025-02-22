@@ -72956,7 +72956,6 @@ dEQP-VK.binding_model.buffer_device_address.set3.depth2.baseubo.load.store.singl
 dEQP-VK.binding_model.buffer_device_address.set3.depth2.baseubo.load.store.single.std140.frag_offset_nonzero
 dEQP-VK.binding_model.buffer_device_address.set3.depth2.baseubo.load.store.single.std140.vert
 dEQP-VK.binding_model.buffer_device_address.set3.depth2.baseubo.load.store.single.std140.vert_offset_nonzero
-dEQP-VK.binding_model.buffer_device_address.set3.depth3.basessbo.convertcheckuv2.nostore.multi.scalar.comp
 dEQP-VK.binding_model.buffer_device_address.set3.depth3.basessbo.convertcheckuv2.nostore.multi.scalar.frag
 dEQP-VK.binding_model.buffer_device_address.set3.depth3.basessbo.convertcheckuv2.nostore.multi.scalar.vert
 dEQP-VK.binding_model.buffer_device_address.set3.depth3.basessbo.convertcheckuv2.nostore.multi.std140.comp
@@ -125928,8 +125927,10 @@ dEQP-VK.image.host_image_copy.array.r16_unorm.optimal.4_3_1.17x19_53x61x1
 dEQP-VK.image.host_image_copy.array.r16_unorm.optimal.4_3_1.32x32_16x16x1
 dEQP-VK.image.host_image_copy.array.r16_unorm.optimal.4_3_1.53x61x1
 dEQP-VK.image.host_image_copy.array.r16_unorm.optimal.6_0_0.16x16x1
+dEQP-VK.image.host_image_copy.array.r16_unorm.optimal.6_0_0.16x16x1_cube
 dEQP-VK.image.host_image_copy.array.r16_unorm.optimal.6_0_0.17x19_53x61x1
 dEQP-VK.image.host_image_copy.array.r16_unorm.optimal.6_0_0.32x32_16x16x1
+dEQP-VK.image.host_image_copy.array.r16_unorm.optimal.6_0_0.32x32_16x16x1_cube
 dEQP-VK.image.host_image_copy.array.r16_unorm.optimal.6_0_0.53x61x1
 dEQP-VK.image.host_image_copy.array.r32_sfloat.linear.1_0_0.16x16x1
 dEQP-VK.image.host_image_copy.array.r32_sfloat.linear.1_0_0.17x19_53x61x1
@@ -125957,8 +125958,10 @@ dEQP-VK.image.host_image_copy.array.r32_sfloat.optimal.4_3_1.17x19_53x61x1
 dEQP-VK.image.host_image_copy.array.r32_sfloat.optimal.4_3_1.32x32_16x16x1
 dEQP-VK.image.host_image_copy.array.r32_sfloat.optimal.4_3_1.53x61x1
 dEQP-VK.image.host_image_copy.array.r32_sfloat.optimal.6_0_0.16x16x1
+dEQP-VK.image.host_image_copy.array.r32_sfloat.optimal.6_0_0.16x16x1_cube
 dEQP-VK.image.host_image_copy.array.r32_sfloat.optimal.6_0_0.17x19_53x61x1
 dEQP-VK.image.host_image_copy.array.r32_sfloat.optimal.6_0_0.32x32_16x16x1
+dEQP-VK.image.host_image_copy.array.r32_sfloat.optimal.6_0_0.32x32_16x16x1_cube
 dEQP-VK.image.host_image_copy.array.r32_sfloat.optimal.6_0_0.53x61x1
 dEQP-VK.image.host_image_copy.array.r8_unorm.linear.1_0_0.16x16x1
 dEQP-VK.image.host_image_copy.array.r8_unorm.linear.1_0_0.17x19_53x61x1
@@ -125986,8 +125989,10 @@ dEQP-VK.image.host_image_copy.array.r8_unorm.optimal.4_3_1.17x19_53x61x1
 dEQP-VK.image.host_image_copy.array.r8_unorm.optimal.4_3_1.32x32_16x16x1
 dEQP-VK.image.host_image_copy.array.r8_unorm.optimal.4_3_1.53x61x1
 dEQP-VK.image.host_image_copy.array.r8_unorm.optimal.6_0_0.16x16x1
+dEQP-VK.image.host_image_copy.array.r8_unorm.optimal.6_0_0.16x16x1_cube
 dEQP-VK.image.host_image_copy.array.r8_unorm.optimal.6_0_0.17x19_53x61x1
 dEQP-VK.image.host_image_copy.array.r8_unorm.optimal.6_0_0.32x32_16x16x1
+dEQP-VK.image.host_image_copy.array.r8_unorm.optimal.6_0_0.32x32_16x16x1_cube
 dEQP-VK.image.host_image_copy.array.r8_unorm.optimal.6_0_0.53x61x1
 dEQP-VK.image.host_image_copy.array.r8g8_unorm.linear.1_0_0.16x16x1
 dEQP-VK.image.host_image_copy.array.r8g8_unorm.linear.1_0_0.17x19_53x61x1
@@ -126015,8 +126020,10 @@ dEQP-VK.image.host_image_copy.array.r8g8_unorm.optimal.4_3_1.17x19_53x61x1
 dEQP-VK.image.host_image_copy.array.r8g8_unorm.optimal.4_3_1.32x32_16x16x1
 dEQP-VK.image.host_image_copy.array.r8g8_unorm.optimal.4_3_1.53x61x1
 dEQP-VK.image.host_image_copy.array.r8g8_unorm.optimal.6_0_0.16x16x1
+dEQP-VK.image.host_image_copy.array.r8g8_unorm.optimal.6_0_0.16x16x1_cube
 dEQP-VK.image.host_image_copy.array.r8g8_unorm.optimal.6_0_0.17x19_53x61x1
 dEQP-VK.image.host_image_copy.array.r8g8_unorm.optimal.6_0_0.32x32_16x16x1
+dEQP-VK.image.host_image_copy.array.r8g8_unorm.optimal.6_0_0.32x32_16x16x1_cube
 dEQP-VK.image.host_image_copy.array.r8g8_unorm.optimal.6_0_0.53x61x1
 dEQP-VK.image.host_image_copy.array.r8g8b8a8_unorm.linear.1_0_0.16x16x1
 dEQP-VK.image.host_image_copy.array.r8g8b8a8_unorm.linear.1_0_0.17x19_53x61x1
@@ -126044,8 +126051,10 @@ dEQP-VK.image.host_image_copy.array.r8g8b8a8_unorm.optimal.4_3_1.17x19_53x61x1
 dEQP-VK.image.host_image_copy.array.r8g8b8a8_unorm.optimal.4_3_1.32x32_16x16x1
 dEQP-VK.image.host_image_copy.array.r8g8b8a8_unorm.optimal.4_3_1.53x61x1
 dEQP-VK.image.host_image_copy.array.r8g8b8a8_unorm.optimal.6_0_0.16x16x1
+dEQP-VK.image.host_image_copy.array.r8g8b8a8_unorm.optimal.6_0_0.16x16x1_cube
 dEQP-VK.image.host_image_copy.array.r8g8b8a8_unorm.optimal.6_0_0.17x19_53x61x1
 dEQP-VK.image.host_image_copy.array.r8g8b8a8_unorm.optimal.6_0_0.32x32_16x16x1
+dEQP-VK.image.host_image_copy.array.r8g8b8a8_unorm.optimal.6_0_0.32x32_16x16x1_cube
 dEQP-VK.image.host_image_copy.array.r8g8b8a8_unorm.optimal.6_0_0.53x61x1
 dEQP-VK.image.host_image_copy.depth_stencil.d16_unorm
 dEQP-VK.image.host_image_copy.depth_stencil.d32_sfloat
@@ -187909,6 +187918,7 @@ dEQP-VK.memory_model.message_passing.ext.u32.coherent.atomic_atomic.atomicrmw.de
 dEQP-VK.memory_model.message_passing.ext.u32.coherent.atomic_atomic.atomicrmw.device.payload_nonlocal.workgroup.guard_local.buffer.comp
 dEQP-VK.memory_model.message_passing.ext.u32.coherent.atomic_atomic.atomicrmw.device.payload_nonlocal.workgroup.guard_local.image.comp
 dEQP-VK.memory_model.message_passing.ext.u32.coherent.atomic_atomic.atomicrmw.device.payload_nonlocal.workgroup.guard_local.physbuffer.comp
+dEQP-VK.memory_model.message_passing.ext.u32.coherent.atomic_atomic.atomicrmw.device.payload_nonlocal.workgroup.guard_nonlocal.workgroup.comp
 dEQP-VK.memory_model.message_passing.ext.u32.coherent.atomic_atomic.atomicrmw.queuefamily.payload_local.buffer.guard_local.buffer.comp
 dEQP-VK.memory_model.message_passing.ext.u32.coherent.atomic_atomic.atomicrmw.queuefamily.payload_local.buffer.guard_local.buffer.frag
 dEQP-VK.memory_model.message_passing.ext.u32.coherent.atomic_atomic.atomicrmw.queuefamily.payload_local.buffer.guard_local.buffer.vert
@@ -188026,6 +188036,7 @@ dEQP-VK.memory_model.message_passing.ext.u32.coherent.atomic_atomic.atomicwrite.
 dEQP-VK.memory_model.message_passing.ext.u32.coherent.atomic_atomic.atomicwrite.device.payload_nonlocal.workgroup.guard_local.buffer.comp
 dEQP-VK.memory_model.message_passing.ext.u32.coherent.atomic_atomic.atomicwrite.device.payload_nonlocal.workgroup.guard_local.image.comp
 dEQP-VK.memory_model.message_passing.ext.u32.coherent.atomic_atomic.atomicwrite.device.payload_nonlocal.workgroup.guard_local.physbuffer.comp
+dEQP-VK.memory_model.message_passing.ext.u32.coherent.atomic_atomic.atomicwrite.device.payload_nonlocal.workgroup.guard_nonlocal.workgroup.comp
 dEQP-VK.memory_model.message_passing.ext.u32.coherent.atomic_atomic.atomicwrite.queuefamily.payload_local.buffer.guard_local.buffer.comp
 dEQP-VK.memory_model.message_passing.ext.u32.coherent.atomic_atomic.atomicwrite.queuefamily.payload_local.buffer.guard_local.buffer.frag
 dEQP-VK.memory_model.message_passing.ext.u32.coherent.atomic_atomic.atomicwrite.queuefamily.payload_local.buffer.guard_local.buffer.vert
@@ -188345,6 +188356,7 @@ dEQP-VK.memory_model.message_passing.ext.u32.coherent.fence_atomic.atomicwrite.w
 dEQP-VK.memory_model.message_passing.ext.u32.coherent.fence_atomic.atomicwrite.workgroup.payload_nonlocal.workgroup.guard_local.buffer.comp
 dEQP-VK.memory_model.message_passing.ext.u32.coherent.fence_atomic.atomicwrite.workgroup.payload_nonlocal.workgroup.guard_local.image.comp
 dEQP-VK.memory_model.message_passing.ext.u32.coherent.fence_atomic.atomicwrite.workgroup.payload_nonlocal.workgroup.guard_local.physbuffer.comp
+dEQP-VK.memory_model.message_passing.ext.u32.coherent.fence_atomic.atomicwrite.workgroup.payload_nonlocal.workgroup.guard_nonlocal.workgroup.comp
 dEQP-VK.memory_model.message_passing.ext.u32.coherent.fence_fence.atomicwrite.device.payload_local.buffer.guard_local.buffer.comp
 dEQP-VK.memory_model.message_passing.ext.u32.coherent.fence_fence.atomicwrite.device.payload_local.buffer.guard_local.buffer.frag
 dEQP-VK.memory_model.message_passing.ext.u32.coherent.fence_fence.atomicwrite.device.payload_local.buffer.guard_local.buffer.vert
@@ -188934,6 +188946,7 @@ dEQP-VK.memory_model.message_passing.ext.u32.noncoherent.fence_atomic.atomicwrit
 dEQP-VK.memory_model.message_passing.ext.u32.noncoherent.fence_atomic.atomicwrite.workgroup.payload_nonlocal.workgroup.guard_local.buffer.comp
 dEQP-VK.memory_model.message_passing.ext.u32.noncoherent.fence_atomic.atomicwrite.workgroup.payload_nonlocal.workgroup.guard_local.image.comp
 dEQP-VK.memory_model.message_passing.ext.u32.noncoherent.fence_atomic.atomicwrite.workgroup.payload_nonlocal.workgroup.guard_local.physbuffer.comp
+dEQP-VK.memory_model.message_passing.ext.u32.noncoherent.fence_atomic.atomicwrite.workgroup.payload_nonlocal.workgroup.guard_nonlocal.workgroup.comp
 dEQP-VK.memory_model.message_passing.ext.u32.noncoherent.fence_fence.atomicwrite.device.payload_local.buffer.guard_local.buffer.comp
 dEQP-VK.memory_model.message_passing.ext.u32.noncoherent.fence_fence.atomicwrite.device.payload_local.buffer.guard_local.buffer.frag
 dEQP-VK.memory_model.message_passing.ext.u32.noncoherent.fence_fence.atomicwrite.device.payload_local.buffer.guard_local.buffer.vert
@@ -189898,6 +189911,7 @@ dEQP-VK.memory_model.write_after_read.ext.u32.coherent.fence_fence.atomicwrite.w
 dEQP-VK.memory_model.write_after_read.ext.u32.coherent.fence_fence.atomicwrite.workgroup.payload_local.physbuffer.guard_local.buffer.comp
 dEQP-VK.memory_model.write_after_read.ext.u32.coherent.fence_fence.atomicwrite.workgroup.payload_local.physbuffer.guard_local.image.comp
 dEQP-VK.memory_model.write_after_read.ext.u32.coherent.fence_fence.atomicwrite.workgroup.payload_local.physbuffer.guard_local.physbuffer.comp
+dEQP-VK.memory_model.write_after_read.ext.u32.coherent.fence_fence.atomicwrite.workgroup.payload_local.physbuffer.guard_nonlocal.workgroup.comp
 dEQP-VK.memory_model.write_after_read.ext.u32.coherent.fence_fence.atomicwrite.workgroup.payload_nonlocal.workgroup.guard_local.buffer.comp
 dEQP-VK.memory_model.write_after_read.ext.u32.coherent.fence_fence.atomicwrite.workgroup.payload_nonlocal.workgroup.guard_local.image.comp
 dEQP-VK.memory_model.write_after_read.ext.u32.coherent.fence_fence.atomicwrite.workgroup.payload_nonlocal.workgroup.guard_local.physbuffer.comp
@@ -190135,6 +190149,7 @@ dEQP-VK.memory_model.write_after_read.ext.u32.noncoherent.atomic_atomic.atomicwr
 dEQP-VK.memory_model.write_after_read.ext.u32.noncoherent.atomic_atomic.atomicwrite.workgroup.payload_local.physbuffer.guard_local.physbuffer.comp
 dEQP-VK.memory_model.write_after_read.ext.u32.noncoherent.atomic_atomic.atomicwrite.workgroup.payload_local.physbuffer.guard_nonlocal.workgroup.comp
 dEQP-VK.memory_model.write_after_read.ext.u32.noncoherent.atomic_atomic.atomicwrite.workgroup.payload_nonlocal.workgroup.guard_local.buffer.comp
+dEQP-VK.memory_model.write_after_read.ext.u32.noncoherent.atomic_atomic.atomicwrite.workgroup.payload_nonlocal.workgroup.guard_local.image.comp
 dEQP-VK.memory_model.write_after_read.ext.u32.noncoherent.atomic_atomic.atomicwrite.workgroup.payload_nonlocal.workgroup.guard_local.physbuffer.comp
 dEQP-VK.memory_model.write_after_read.ext.u32.noncoherent.atomic_atomic.atomicwrite.workgroup.payload_nonlocal.workgroup.guard_nonlocal.workgroup.comp
 dEQP-VK.memory_model.write_after_read.ext.u32.noncoherent.atomic_fence.atomicwrite.device.payload_local.buffer.guard_local.buffer.comp
@@ -190371,6 +190386,7 @@ dEQP-VK.memory_model.write_after_read.ext.u32.noncoherent.fence_atomic.atomicwri
 dEQP-VK.memory_model.write_after_read.ext.u32.noncoherent.fence_atomic.atomicwrite.workgroup.payload_local.physbuffer.guard_nonlocal.workgroup.comp
 dEQP-VK.memory_model.write_after_read.ext.u32.noncoherent.fence_atomic.atomicwrite.workgroup.payload_nonlocal.workgroup.guard_local.buffer.comp
 dEQP-VK.memory_model.write_after_read.ext.u32.noncoherent.fence_atomic.atomicwrite.workgroup.payload_nonlocal.workgroup.guard_local.image.comp
+dEQP-VK.memory_model.write_after_read.ext.u32.noncoherent.fence_atomic.atomicwrite.workgroup.payload_nonlocal.workgroup.guard_local.physbuffer.comp
 dEQP-VK.memory_model.write_after_read.ext.u32.noncoherent.fence_atomic.atomicwrite.workgroup.payload_nonlocal.workgroup.guard_nonlocal.workgroup.comp
 dEQP-VK.memory_model.write_after_read.ext.u32.noncoherent.fence_fence.atomicwrite.device.payload_local.buffer.guard_local.buffer.comp
 dEQP-VK.memory_model.write_after_read.ext.u32.noncoherent.fence_fence.atomicwrite.device.payload_local.buffer.guard_local.buffer.frag
