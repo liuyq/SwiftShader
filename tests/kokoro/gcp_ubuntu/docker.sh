@@ -48,6 +48,12 @@ using gcc-13
 
 status "Cloning to clean source directory at '${SRC_DIR}'"
 
+# The source git repo was created in the host environment (outside
+# docker) and is owned by a different user than the one running
+# inside the docker container.  Tell git to bypass the ownership
+# check: it's ok to read and operate on the repo.
+git config --global --add safe.directory "${CLONE_SRC_DIR}"
+
 mkdir -p ${SRC_DIR}
 cd ${SRC_DIR}
 git clone ${CLONE_SRC_DIR} .
