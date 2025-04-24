@@ -16,6 +16,24 @@
       "message": "Hmmm, lot of tests removed in tests/regres/testlists/vk-master-PASS.txt, Shabi, is that expected?",
       "revId": "fc841fac6b43b45f881f9f8d0e5af5ba15e3eaec",
       "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "91582c98_5b38674d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 20
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46365
+      },
+      "writtenOn": "2025-04-24T16:56:23Z",
+      "side": 1,
+      "message": "No that\u0027s strange, I thought it would be https://gerrit.khronos.org/c/vk-gl-cts/+/16947 but that hasn\u0027t landed yet. It can\u0027t be https://gerrit.khronos.org/c/vk-gl-cts/+/16834 either, it doesn\u0027t change the mustpass list.\n\nLooks like all the depth/stencil host-image-copy tests are gone, but I don\u0027t really see any changes to the file that generates those tests.\n\nWeird, what is your suggestion, don\u0027t land the change and see what happens next time?",
+      "parentUuid": "980491d8_2a801669",
+      "revId": "fc841fac6b43b45f881f9f8d0e5af5ba15e3eaec",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
     }
   ]
 }
