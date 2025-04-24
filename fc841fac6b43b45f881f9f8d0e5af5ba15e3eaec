@@ -34,6 +34,24 @@
       "parentUuid": "980491d8_2a801669",
       "revId": "fc841fac6b43b45f881f9f8d0e5af5ba15e3eaec",
       "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b231d19c_3a921be2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 20
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 6650
+      },
+      "writtenOn": "2025-04-24T17:20:27Z",
+      "side": 1,
+      "message": "I see a lot of the `dEQP-VK.image.host_image_copy.*` tests moved into tests/regres/testlists/vk-master-NOT_SUPPORTED.txt.\nFrom the range https://chromium.googlesource.com/external/github.com/KhronosGroup/VK-GL-CTS/+log/76c1572eaba42d7ddd9bb8eb5788e52dd932068e..dd7e71367795e2dc4d46effda5378f22e9000d16\nI think maybe it was this one?\nhttps://chromium.googlesource.com/external/github.com/KhronosGroup/VK-GL-CTS/+/518851b9c23593506dde4eed3ffdd0e0a6a83364",
+      "parentUuid": "91582c98_5b38674d",
+      "revId": "fc841fac6b43b45f881f9f8d0e5af5ba15e3eaec",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
     }
   ]
 }
