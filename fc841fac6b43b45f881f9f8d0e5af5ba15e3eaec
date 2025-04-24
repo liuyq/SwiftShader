@@ -52,6 +52,24 @@
       "parentUuid": "91582c98_5b38674d",
       "revId": "fc841fac6b43b45f881f9f8d0e5af5ba15e3eaec",
       "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "323c0f59_28a89cf6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 20
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46365
+      },
+      "writtenOn": "2025-04-24T17:42:51Z",
+      "side": 1,
+      "message": "Oh I was thrown off by the +1.6 in it being a small number (didn\u0027t notice MiB). Then I\u0027m pretty sure it\u0027s due to https://gerrit.khronos.org/c/vk-gl-cts/+/16834",
+      "parentUuid": "b231d19c_3a921be2",
+      "revId": "fc841fac6b43b45f881f9f8d0e5af5ba15e3eaec",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
     }
   ]
 }
