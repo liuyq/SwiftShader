@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "980491d8_2a801669",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 20
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 6650
+      },
+      "writtenOn": "2025-04-24T16:23:43Z",
+      "side": 1,
+      "message": "Hmmm, lot of tests removed in tests/regres/testlists/vk-master-PASS.txt, Shabi, is that expected?",
+      "revId": "fc841fac6b43b45f881f9f8d0e5af5ba15e3eaec",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    }
+  ]
+}
