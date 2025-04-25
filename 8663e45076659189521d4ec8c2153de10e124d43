@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d7c9fe44_8d2a1cfb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 22
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 6650
+      },
+      "writtenOn": "2025-04-25T13:31:24Z",
+      "side": 1,
+      "message": "Thanks for checking!\nNeeds another +2 now 😞",
+      "revId": "8663e45076659189521d4ec8c2153de10e124d43",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    }
+  ]
+}
