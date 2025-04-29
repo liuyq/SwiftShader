@@ -16,6 +16,23 @@
       "message": "This fails to roll into Android.\n```\nexternal/swiftshader/src/Reactor/LLVMReactor.cpp:3860:47: error: too few arguments to function call, expected 2, have 1\n 3860 |         auto i8PtrTy \u003d our_getInt8PtrTy(*jit-\u003econtext);\n      |                        ~~~~~~~~~~~~~~~~              ^\nexternal/swiftshader/src/Reactor/LLVMReactor.cpp:4025:47: error: too few arguments to function call, expected 2, have 1\n 4025 |         auto i8PtrTy \u003d our_getInt8PtrTy(*jit-\u003econtext);\n      |                        ~~~~~~~~~~~~~~~~              ^\n```",
       "revId": "90d72a29c0cb1f624c0a7fd46eb70f50bcc069fc",
       "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1b04e1f1_84ef533b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 6650
+      },
+      "writtenOn": "2025-04-29T11:58:10Z",
+      "side": 1,
+      "message": "Also fails to roll into ANGLE here https://chromium-review.googlesource.com/c/angle/angle/+/6498119:\nHere same failure as in Android https://ci.chromium.org/ui/p/angle/builders/try/linux-test/27461/overview\nHere a different one:\nhttps://ci.chromium.org/ui/p/angle/builders/try/linux-asan-test/24347/overview\n```\n../../third_party/SwiftShader/src/Reactor/LLVMJIT.cpp:50:10: fatal error: \u0027llvm/TargetParser/Host.h\u0027 file not found\n```",
+      "revId": "90d72a29c0cb1f624c0a7fd46eb70f50bcc069fc",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
     }
   ]
 }
