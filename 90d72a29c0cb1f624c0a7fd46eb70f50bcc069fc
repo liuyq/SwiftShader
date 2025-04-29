@@ -33,6 +33,24 @@
       "message": "Also fails to roll into ANGLE here https://chromium-review.googlesource.com/c/angle/angle/+/6498119:\nHere same failure as in Android https://ci.chromium.org/ui/p/angle/builders/try/linux-test/27461/overview\nHere a different one:\nhttps://ci.chromium.org/ui/p/angle/builders/try/linux-asan-test/24347/overview\n```\n../../third_party/SwiftShader/src/Reactor/LLVMJIT.cpp:50:10: fatal error: \u0027llvm/TargetParser/Host.h\u0027 file not found\n```",
       "revId": "90d72a29c0cb1f624c0a7fd46eb70f50bcc069fc",
       "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "268cfa91_b43f6e0f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46365
+      },
+      "writtenOn": "2025-04-29T14:13:00Z",
+      "side": 1,
+      "message": "Reverting.\n\n@brunopitrus@hotmail.com this CL was a year old, if you still need a change like this, please create a reland with a build fix.",
+      "parentUuid": "1b04e1f1_84ef533b",
+      "revId": "90d72a29c0cb1f624c0a7fd46eb70f50bcc069fc",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
     }
   ]
 }
