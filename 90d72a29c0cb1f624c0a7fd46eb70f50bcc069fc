@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "11c37884_360eb0a5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 6650
+      },
+      "writtenOn": "2025-04-29T11:54:34Z",
+      "side": 1,
+      "message": "This fails to roll into Android.\n```\nexternal/swiftshader/src/Reactor/LLVMReactor.cpp:3860:47: error: too few arguments to function call, expected 2, have 1\n 3860 |         auto i8PtrTy \u003d our_getInt8PtrTy(*jit-\u003econtext);\n      |                        ~~~~~~~~~~~~~~~~              ^\nexternal/swiftshader/src/Reactor/LLVMReactor.cpp:4025:47: error: too few arguments to function call, expected 2, have 1\n 4025 |         auto i8PtrTy \u003d our_getInt8PtrTy(*jit-\u003econtext);\n      |                        ~~~~~~~~~~~~~~~~              ^\n```",
+      "revId": "90d72a29c0cb1f624c0a7fd46eb70f50bcc069fc",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    }
+  ]
+}
