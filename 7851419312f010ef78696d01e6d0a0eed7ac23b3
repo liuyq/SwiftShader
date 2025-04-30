@@ -16,6 +16,24 @@
       "message": "should hve both of these failures resolved",
       "revId": "7851419312f010ef78696d01e6d0a0eed7ac23b3",
       "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cff37c8c_c21d127b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46365
+      },
+      "writtenOn": "2025-04-30T16:18:49Z",
+      "side": 1,
+      "message": "Kokoro build failure (in case you can\u0027t see the logs):\n\n```\n[ 92%] Building CXX object src/Reactor/CMakeFiles/ReactorLLVM.dir/LLVMReactorDebugInfo.cpp.o\n/src/swiftshader/src/Reactor/LLVMJIT.cpp:203:16: error: \u0027LLVMOptLevel\u0027 does not name a type\n  203 |         static LLVMOptLevel toLLVM(int level);\n      |                ^~~~~~~~~~~~\n/src/swiftshader/src/Reactor/LLVMJIT.cpp: In member function \u0027llvm::orc::JITTargetMachineBuilder {anonymous}::JITGlobals::getTargetMachineBuilder() const\u0027:\n/src/swiftshader/src/Reactor/LLVMJIT.cpp:295:32: error: \u0027toLLVM\u0027 was not declared in this scope\n  295 |         out.setCodeGenOptLevel(toLLVM(rr::getPragmaState(rr::OptimizationLevel)));\n      |                                ^~~~~~\n/src/swiftshader/src/Reactor/LLVMJIT.cpp: At global scope:\n/src/swiftshader/src/Reactor/LLVMJIT.cpp:316:1: error: \u0027LLVMOptLevel\u0027 does not name a type\n  316 | LLVMOptLevel JITGlobals::toLLVM(int level)\n      | ^~~~~~~~~~~~\ngmake[2]: *** [src/Reactor/CMakeFiles/ReactorLLVM.dir/build.make:205: src/Reactor/CMakeFiles/ReactorLLVM.dir/LLVMJIT.cpp.o] Error 1\ngmake[1]: *** [CMakeFiles/Makefile2:1538: src/Reactor/CMakeFiles/ReactorLLVM.dir/all] Error 2\ngmake: *** [Makefile:136: all] Error 2\n```",
+      "parentUuid": "3a256721_a853f2c2",
+      "revId": "7851419312f010ef78696d01e6d0a0eed7ac23b3",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
     }
   ]
 }
