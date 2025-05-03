@@ -859897,7 +859897,6 @@ dEQP-VK.pipeline.fast_linked_library.descriptor_limits.fragment_shader.uniform_b
 dEQP-VK.pipeline.fast_linked_library.dynamic_control_points.change_output
 dEQP-VK.pipeline.fast_linked_library.dynamic_control_points.change_output_winding
 dEQP-VK.pipeline.fast_linked_library.dynamic_control_points.change_winding
-dEQP-VK.pipeline.fast_linked_library.dynamic_vertex_attribute.nonsequential
 dEQP-VK.pipeline.fast_linked_library.early_destroy.no_cache_destroy_layout_maintenance5
 dEQP-VK.pipeline.fast_linked_library.empty_fs.tess_empty_fs
 dEQP-VK.pipeline.fast_linked_library.empty_fs.tess_no_fs
@@ -945069,7 +945068,6 @@ dEQP-VK.pipeline.monolithic.descriptor_limits.fragment_shader.uniform_buffers_81
 dEQP-VK.pipeline.monolithic.dynamic_control_points.change_output
 dEQP-VK.pipeline.monolithic.dynamic_control_points.change_output_winding
 dEQP-VK.pipeline.monolithic.dynamic_control_points.change_winding
-dEQP-VK.pipeline.monolithic.dynamic_vertex_attribute.nonsequential
 dEQP-VK.pipeline.monolithic.early_destroy.no_cache_destroy_layout_maintenance5
 dEQP-VK.pipeline.monolithic.empty_fs.tess_empty_fs
 dEQP-VK.pipeline.monolithic.empty_fs.tess_no_fs
@@ -1127502,7 +1127500,6 @@ dEQP-VK.pipeline.pipeline_library.descriptor_limits.fragment_shader.uniform_buff
 dEQP-VK.pipeline.pipeline_library.dynamic_control_points.change_output
 dEQP-VK.pipeline.pipeline_library.dynamic_control_points.change_output_winding
 dEQP-VK.pipeline.pipeline_library.dynamic_control_points.change_winding
-dEQP-VK.pipeline.pipeline_library.dynamic_vertex_attribute.nonsequential
 dEQP-VK.pipeline.pipeline_library.early_destroy.no_cache_destroy_layout_maintenance5
 dEQP-VK.pipeline.pipeline_library.empty_fs.tess_empty_fs
 dEQP-VK.pipeline.pipeline_library.empty_fs.tess_no_fs
