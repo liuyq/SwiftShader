@@ -18,7 +18,6 @@ dEQP-VK.image.swapchain_mutable.android.2d.b8g8r8a8_snorm_r8g8b8a8_snorm_store_l
 dEQP-VK.image.swapchain_mutable.android.2d.b8g8r8a8_snorm_r8g8b8a8_snorm_store_texture_format_list
 dEQP-VK.image.swapchain_mutable.android.2d.b8g8r8a8_snorm_r8g8b8a8_srgb_clear_copy_format_list
 dEQP-VK.image.swapchain_mutable.android.2d.b8g8r8a8_snorm_r8g8b8a8_srgb_copy_copy_format_list
-dEQP-VK.image.swapchain_mutable.android.2d.b8g8r8a8_snorm_r8g8b8a8_srgb_draw_copy_format_list
 dEQP-VK.image.swapchain_mutable.android.2d.b8g8r8a8_snorm_r8g8b8a8_unorm_clear_copy_format_list
 dEQP-VK.image.swapchain_mutable.android.2d.b8g8r8a8_snorm_r8g8b8a8_unorm_clear_load_format_list
 dEQP-VK.image.swapchain_mutable.android.2d.b8g8r8a8_snorm_r8g8b8a8_unorm_clear_texture_format_list
@@ -44,7 +43,6 @@ dEQP-VK.image.swapchain_mutable.android.2d.b8g8r8a8_srgb_r8g8b8a8_snorm_copy_cop
 dEQP-VK.image.swapchain_mutable.android.2d.b8g8r8a8_srgb_r8g8b8a8_snorm_copy_load_format_list
 dEQP-VK.image.swapchain_mutable.android.2d.b8g8r8a8_srgb_r8g8b8a8_snorm_copy_texture_format_list
 dEQP-VK.image.swapchain_mutable.android.2d.b8g8r8a8_srgb_r8g8b8a8_snorm_draw_copy_format_list
-dEQP-VK.image.swapchain_mutable.android.2d.b8g8r8a8_srgb_r8g8b8a8_snorm_draw_load_format_list
 dEQP-VK.image.swapchain_mutable.android.2d.b8g8r8a8_srgb_r8g8b8a8_snorm_draw_texture_format_list
 dEQP-VK.image.swapchain_mutable.android.2d.b8g8r8a8_srgb_r8g8b8a8_snorm_store_copy_format_list
 dEQP-VK.image.swapchain_mutable.android.2d.b8g8r8a8_srgb_r8g8b8a8_snorm_store_load_format_list
@@ -76,7 +74,6 @@ dEQP-VK.image.swapchain_mutable.android.2d.b8g8r8a8_unorm_r8g8b8a8_snorm_clear_t
 dEQP-VK.image.swapchain_mutable.android.2d.b8g8r8a8_unorm_r8g8b8a8_snorm_copy_copy_format_list
 dEQP-VK.image.swapchain_mutable.android.2d.b8g8r8a8_unorm_r8g8b8a8_snorm_copy_load_format_list
 dEQP-VK.image.swapchain_mutable.android.2d.b8g8r8a8_unorm_r8g8b8a8_snorm_copy_texture_format_list
-dEQP-VK.image.swapchain_mutable.android.2d.b8g8r8a8_unorm_r8g8b8a8_snorm_draw_copy_format_list
 dEQP-VK.image.swapchain_mutable.android.2d.b8g8r8a8_unorm_r8g8b8a8_snorm_draw_load_format_list
 dEQP-VK.image.swapchain_mutable.android.2d.b8g8r8a8_unorm_r8g8b8a8_snorm_draw_texture_format_list
 dEQP-VK.image.swapchain_mutable.android.2d.b8g8r8a8_unorm_r8g8b8a8_snorm_store_copy_format_list
@@ -142,7 +139,6 @@ dEQP-VK.image.swapchain_mutable.android.2d.r8g8b8a8_srgb_r8g8b8a8_snorm_draw_tex
 dEQP-VK.image.swapchain_mutable.android.2d.r8g8b8a8_srgb_r8g8b8a8_snorm_store_copy_format_list
 dEQP-VK.image.swapchain_mutable.android.2d.r8g8b8a8_srgb_r8g8b8a8_snorm_store_load_format_list
 dEQP-VK.image.swapchain_mutable.android.2d.r8g8b8a8_srgb_r8g8b8a8_snorm_store_texture_format_list
-dEQP-VK.image.swapchain_mutable.android.2d.r8g8b8a8_srgb_r8g8b8a8_unorm_clear_copy_format_list
 dEQP-VK.image.swapchain_mutable.android.2d.r8g8b8a8_srgb_r8g8b8a8_unorm_clear_load_format_list
 dEQP-VK.image.swapchain_mutable.android.2d.r8g8b8a8_srgb_r8g8b8a8_unorm_clear_texture_format_list
 dEQP-VK.image.swapchain_mutable.android.2d.r8g8b8a8_srgb_r8g8b8a8_unorm_copy_copy_format_list
@@ -154,7 +150,6 @@ dEQP-VK.image.swapchain_mutable.android.2d.r8g8b8a8_srgb_r8g8b8a8_unorm_draw_tex
 dEQP-VK.image.swapchain_mutable.android.2d.r8g8b8a8_srgb_r8g8b8a8_unorm_store_copy_format_list
 dEQP-VK.image.swapchain_mutable.android.2d.r8g8b8a8_srgb_r8g8b8a8_unorm_store_load_format_list
 dEQP-VK.image.swapchain_mutable.android.2d.r8g8b8a8_srgb_r8g8b8a8_unorm_store_texture_format_list
-dEQP-VK.image.swapchain_mutable.android.2d.r8g8b8a8_unorm_b8g8r8a8_snorm_clear_copy_format_list
 dEQP-VK.image.swapchain_mutable.android.2d.r8g8b8a8_unorm_b8g8r8a8_snorm_copy_copy_format_list
 dEQP-VK.image.swapchain_mutable.android.2d.r8g8b8a8_unorm_b8g8r8a8_snorm_draw_copy_format_list
 dEQP-VK.image.swapchain_mutable.android.2d.r8g8b8a8_unorm_b8g8r8a8_srgb_clear_copy_format_list
@@ -194,7 +189,6 @@ dEQP-VK.image.swapchain_mutable.android.2d_array.b8g8r8a8_snorm_r8g8b8a8_snorm_d
 dEQP-VK.image.swapchain_mutable.android.2d_array.b8g8r8a8_snorm_r8g8b8a8_snorm_draw_load_format_list
 dEQP-VK.image.swapchain_mutable.android.2d_array.b8g8r8a8_snorm_r8g8b8a8_snorm_draw_texture_format_list
 dEQP-VK.image.swapchain_mutable.android.2d_array.b8g8r8a8_snorm_r8g8b8a8_snorm_store_copy_format_list
-dEQP-VK.image.swapchain_mutable.android.2d_array.b8g8r8a8_snorm_r8g8b8a8_snorm_store_load_format_list
 dEQP-VK.image.swapchain_mutable.android.2d_array.b8g8r8a8_snorm_r8g8b8a8_snorm_store_texture_format_list
 dEQP-VK.image.swapchain_mutable.android.2d_array.b8g8r8a8_snorm_r8g8b8a8_srgb_clear_copy_format_list
 dEQP-VK.image.swapchain_mutable.android.2d_array.b8g8r8a8_snorm_r8g8b8a8_srgb_copy_copy_format_list
@@ -278,7 +272,6 @@ dEQP-VK.image.swapchain_mutable.android.2d_array.b8g8r8a8_unorm_r8g8b8a8_unorm_s
 dEQP-VK.image.swapchain_mutable.android.2d_array.b8g8r8a8_unorm_r8g8b8a8_unorm_store_load_format_list
 dEQP-VK.image.swapchain_mutable.android.2d_array.b8g8r8a8_unorm_r8g8b8a8_unorm_store_texture_format_list
 dEQP-VK.image.swapchain_mutable.android.2d_array.r8g8b8a8_snorm_b8g8r8a8_snorm_clear_copy_format_list
-dEQP-VK.image.swapchain_mutable.android.2d_array.r8g8b8a8_snorm_b8g8r8a8_snorm_copy_copy_format_list
 dEQP-VK.image.swapchain_mutable.android.2d_array.r8g8b8a8_snorm_b8g8r8a8_snorm_draw_copy_format_list
 dEQP-VK.image.swapchain_mutable.android.2d_array.r8g8b8a8_snorm_b8g8r8a8_srgb_clear_copy_format_list
 dEQP-VK.image.swapchain_mutable.android.2d_array.r8g8b8a8_snorm_b8g8r8a8_srgb_copy_copy_format_list
@@ -386,7 +379,6 @@ dEQP-VK.image.swapchain_mutable.wayland.2d.b8g8r8a8_snorm_r8g8b8a8_unorm_copy_co
 dEQP-VK.image.swapchain_mutable.wayland.2d.b8g8r8a8_snorm_r8g8b8a8_unorm_copy_load_format_list
 dEQP-VK.image.swapchain_mutable.wayland.2d.b8g8r8a8_snorm_r8g8b8a8_unorm_copy_texture_format_list
 dEQP-VK.image.swapchain_mutable.wayland.2d.b8g8r8a8_snorm_r8g8b8a8_unorm_draw_copy_format_list
-dEQP-VK.image.swapchain_mutable.wayland.2d.b8g8r8a8_snorm_r8g8b8a8_unorm_draw_load_format_list
 dEQP-VK.image.swapchain_mutable.wayland.2d.b8g8r8a8_snorm_r8g8b8a8_unorm_draw_texture_format_list
 dEQP-VK.image.swapchain_mutable.wayland.2d.b8g8r8a8_snorm_r8g8b8a8_unorm_store_copy_format_list
 dEQP-VK.image.swapchain_mutable.wayland.2d.b8g8r8a8_snorm_r8g8b8a8_unorm_store_load_format_list
@@ -471,7 +463,6 @@ dEQP-VK.image.swapchain_mutable.wayland.2d.r8g8b8a8_snorm_r8g8b8a8_srgb_copy_cop
 dEQP-VK.image.swapchain_mutable.wayland.2d.r8g8b8a8_snorm_r8g8b8a8_srgb_draw_copy_format_list
 dEQP-VK.image.swapchain_mutable.wayland.2d.r8g8b8a8_snorm_r8g8b8a8_unorm_clear_copy_format_list
 dEQP-VK.image.swapchain_mutable.wayland.2d.r8g8b8a8_snorm_r8g8b8a8_unorm_clear_load_format_list
-dEQP-VK.image.swapchain_mutable.wayland.2d.r8g8b8a8_snorm_r8g8b8a8_unorm_clear_texture_format_list
 dEQP-VK.image.swapchain_mutable.wayland.2d.r8g8b8a8_snorm_r8g8b8a8_unorm_copy_copy_format_list
 dEQP-VK.image.swapchain_mutable.wayland.2d.r8g8b8a8_snorm_r8g8b8a8_unorm_copy_load_format_list
 dEQP-VK.image.swapchain_mutable.wayland.2d.r8g8b8a8_snorm_r8g8b8a8_unorm_copy_texture_format_list
@@ -563,7 +554,6 @@ dEQP-VK.image.swapchain_mutable.wayland.2d_array.b8g8r8a8_snorm_r8g8b8a8_unorm_c
 dEQP-VK.image.swapchain_mutable.wayland.2d_array.b8g8r8a8_snorm_r8g8b8a8_unorm_clear_load_format_list
 dEQP-VK.image.swapchain_mutable.wayland.2d_array.b8g8r8a8_snorm_r8g8b8a8_unorm_clear_texture_format_list
 dEQP-VK.image.swapchain_mutable.wayland.2d_array.b8g8r8a8_snorm_r8g8b8a8_unorm_copy_copy_format_list
-dEQP-VK.image.swapchain_mutable.wayland.2d_array.b8g8r8a8_snorm_r8g8b8a8_unorm_copy_load_format_list
 dEQP-VK.image.swapchain_mutable.wayland.2d_array.b8g8r8a8_snorm_r8g8b8a8_unorm_copy_texture_format_list
 dEQP-VK.image.swapchain_mutable.wayland.2d_array.b8g8r8a8_snorm_r8g8b8a8_unorm_draw_copy_format_list
 dEQP-VK.image.swapchain_mutable.wayland.2d_array.b8g8r8a8_snorm_r8g8b8a8_unorm_draw_load_format_list
@@ -651,7 +641,6 @@ dEQP-VK.image.swapchain_mutable.wayland.2d_array.r8g8b8a8_snorm_r8g8b8a8_srgb_co
 dEQP-VK.image.swapchain_mutable.wayland.2d_array.r8g8b8a8_snorm_r8g8b8a8_srgb_draw_copy_format_list
 dEQP-VK.image.swapchain_mutable.wayland.2d_array.r8g8b8a8_snorm_r8g8b8a8_unorm_clear_copy_format_list
 dEQP-VK.image.swapchain_mutable.wayland.2d_array.r8g8b8a8_snorm_r8g8b8a8_unorm_clear_load_format_list
-dEQP-VK.image.swapchain_mutable.wayland.2d_array.r8g8b8a8_snorm_r8g8b8a8_unorm_clear_texture_format_list
 dEQP-VK.image.swapchain_mutable.wayland.2d_array.r8g8b8a8_snorm_r8g8b8a8_unorm_copy_copy_format_list
 dEQP-VK.image.swapchain_mutable.wayland.2d_array.r8g8b8a8_snorm_r8g8b8a8_unorm_copy_load_format_list
 dEQP-VK.image.swapchain_mutable.wayland.2d_array.r8g8b8a8_snorm_r8g8b8a8_unorm_copy_texture_format_list
@@ -803,7 +792,6 @@ dEQP-VK.image.swapchain_mutable.win32.2d.b8g8r8a8_unorm_r8g8b8a8_snorm_store_cop
 dEQP-VK.image.swapchain_mutable.win32.2d.b8g8r8a8_unorm_r8g8b8a8_snorm_store_load_format_list
 dEQP-VK.image.swapchain_mutable.win32.2d.b8g8r8a8_unorm_r8g8b8a8_snorm_store_texture_format_list
 dEQP-VK.image.swapchain_mutable.win32.2d.b8g8r8a8_unorm_r8g8b8a8_srgb_clear_copy_format_list
-dEQP-VK.image.swapchain_mutable.win32.2d.b8g8r8a8_unorm_r8g8b8a8_srgb_copy_copy_format_list
 dEQP-VK.image.swapchain_mutable.win32.2d.b8g8r8a8_unorm_r8g8b8a8_srgb_draw_copy_format_list
 dEQP-VK.image.swapchain_mutable.win32.2d.b8g8r8a8_unorm_r8g8b8a8_unorm_clear_copy_format_list
 dEQP-VK.image.swapchain_mutable.win32.2d.b8g8r8a8_unorm_r8g8b8a8_unorm_clear_load_format_list
@@ -828,7 +816,6 @@ dEQP-VK.image.swapchain_mutable.win32.2d.r8g8b8a8_snorm_b8g8r8a8_unorm_copy_copy
 dEQP-VK.image.swapchain_mutable.win32.2d.r8g8b8a8_snorm_b8g8r8a8_unorm_draw_copy_format_list
 dEQP-VK.image.swapchain_mutable.win32.2d.r8g8b8a8_snorm_r8g8b8a8_srgb_clear_copy_format_list
 dEQP-VK.image.swapchain_mutable.win32.2d.r8g8b8a8_snorm_r8g8b8a8_srgb_copy_copy_format_list
-dEQP-VK.image.swapchain_mutable.win32.2d.r8g8b8a8_snorm_r8g8b8a8_srgb_draw_copy_format_list
 dEQP-VK.image.swapchain_mutable.win32.2d.r8g8b8a8_snorm_r8g8b8a8_unorm_clear_copy_format_list
 dEQP-VK.image.swapchain_mutable.win32.2d.r8g8b8a8_snorm_r8g8b8a8_unorm_clear_load_format_list
 dEQP-VK.image.swapchain_mutable.win32.2d.r8g8b8a8_snorm_r8g8b8a8_unorm_clear_texture_format_list
@@ -896,7 +883,6 @@ dEQP-VK.image.swapchain_mutable.win32.2d.r8g8b8a8_unorm_r8g8b8a8_snorm_store_cop
 dEQP-VK.image.swapchain_mutable.win32.2d.r8g8b8a8_unorm_r8g8b8a8_snorm_store_load_format_list
 dEQP-VK.image.swapchain_mutable.win32.2d.r8g8b8a8_unorm_r8g8b8a8_snorm_store_texture_format_list
 dEQP-VK.image.swapchain_mutable.win32.2d.r8g8b8a8_unorm_r8g8b8a8_srgb_clear_copy_format_list
-dEQP-VK.image.swapchain_mutable.win32.2d.r8g8b8a8_unorm_r8g8b8a8_srgb_copy_copy_format_list
 dEQP-VK.image.swapchain_mutable.win32.2d.r8g8b8a8_unorm_r8g8b8a8_srgb_draw_copy_format_list
 dEQP-VK.image.swapchain_mutable.win32.2d_array.b8g8r8a8_snorm_b8g8r8a8_srgb_clear_copy_format_list
 dEQP-VK.image.swapchain_mutable.win32.2d_array.b8g8r8a8_snorm_b8g8r8a8_srgb_copy_copy_format_list
@@ -914,7 +900,6 @@ dEQP-VK.image.swapchain_mutable.win32.2d_array.b8g8r8a8_snorm_r8g8b8a8_snorm_dra
 dEQP-VK.image.swapchain_mutable.win32.2d_array.b8g8r8a8_snorm_r8g8b8a8_snorm_draw_load_format_list
 dEQP-VK.image.swapchain_mutable.win32.2d_array.b8g8r8a8_snorm_r8g8b8a8_snorm_draw_texture_format_list
 dEQP-VK.image.swapchain_mutable.win32.2d_array.b8g8r8a8_snorm_r8g8b8a8_snorm_store_copy_format_list
-dEQP-VK.image.swapchain_mutable.win32.2d_array.b8g8r8a8_snorm_r8g8b8a8_snorm_store_load_format_list
 dEQP-VK.image.swapchain_mutable.win32.2d_array.b8g8r8a8_snorm_r8g8b8a8_snorm_store_texture_format_list
 dEQP-VK.image.swapchain_mutable.win32.2d_array.b8g8r8a8_snorm_r8g8b8a8_srgb_clear_copy_format_list
 dEQP-VK.image.swapchain_mutable.win32.2d_array.b8g8r8a8_snorm_r8g8b8a8_srgb_copy_copy_format_list
@@ -955,7 +940,6 @@ dEQP-VK.image.swapchain_mutable.win32.2d_array.b8g8r8a8_srgb_r8g8b8a8_srgb_draw_
 dEQP-VK.image.swapchain_mutable.win32.2d_array.b8g8r8a8_srgb_r8g8b8a8_unorm_clear_copy_format_list
 dEQP-VK.image.swapchain_mutable.win32.2d_array.b8g8r8a8_srgb_r8g8b8a8_unorm_clear_load_format_list
 dEQP-VK.image.swapchain_mutable.win32.2d_array.b8g8r8a8_srgb_r8g8b8a8_unorm_clear_texture_format_list
-dEQP-VK.image.swapchain_mutable.win32.2d_array.b8g8r8a8_srgb_r8g8b8a8_unorm_copy_copy_format_list
 dEQP-VK.image.swapchain_mutable.win32.2d_array.b8g8r8a8_srgb_r8g8b8a8_unorm_copy_load_format_list
 dEQP-VK.image.swapchain_mutable.win32.2d_array.b8g8r8a8_srgb_r8g8b8a8_unorm_copy_texture_format_list
 dEQP-VK.image.swapchain_mutable.win32.2d_array.b8g8r8a8_srgb_r8g8b8a8_unorm_draw_copy_format_list
@@ -966,7 +950,6 @@ dEQP-VK.image.swapchain_mutable.win32.2d_array.b8g8r8a8_srgb_r8g8b8a8_unorm_stor
 dEQP-VK.image.swapchain_mutable.win32.2d_array.b8g8r8a8_srgb_r8g8b8a8_unorm_store_texture_format_list
 dEQP-VK.image.swapchain_mutable.win32.2d_array.b8g8r8a8_unorm_b8g8r8a8_snorm_clear_copy_format_list
 dEQP-VK.image.swapchain_mutable.win32.2d_array.b8g8r8a8_unorm_b8g8r8a8_snorm_copy_copy_format_list
-dEQP-VK.image.swapchain_mutable.win32.2d_array.b8g8r8a8_unorm_b8g8r8a8_snorm_draw_copy_format_list
 dEQP-VK.image.swapchain_mutable.win32.2d_array.b8g8r8a8_unorm_b8g8r8a8_srgb_clear_copy_format_list
 dEQP-VK.image.swapchain_mutable.win32.2d_array.b8g8r8a8_unorm_b8g8r8a8_srgb_copy_copy_format_list
 dEQP-VK.image.swapchain_mutable.win32.2d_array.b8g8r8a8_unorm_b8g8r8a8_srgb_draw_copy_format_list
@@ -1020,7 +1003,6 @@ dEQP-VK.image.swapchain_mutable.win32.2d_array.r8g8b8a8_snorm_r8g8b8a8_unorm_dra
 dEQP-VK.image.swapchain_mutable.win32.2d_array.r8g8b8a8_snorm_r8g8b8a8_unorm_draw_texture_format_list
 dEQP-VK.image.swapchain_mutable.win32.2d_array.r8g8b8a8_snorm_r8g8b8a8_unorm_store_copy_format_list
 dEQP-VK.image.swapchain_mutable.win32.2d_array.r8g8b8a8_snorm_r8g8b8a8_unorm_store_load_format_list
-dEQP-VK.image.swapchain_mutable.win32.2d_array.r8g8b8a8_snorm_r8g8b8a8_unorm_store_texture_format_list
 dEQP-VK.image.swapchain_mutable.win32.2d_array.r8g8b8a8_srgb_b8g8r8a8_snorm_clear_copy_format_list
 dEQP-VK.image.swapchain_mutable.win32.2d_array.r8g8b8a8_srgb_b8g8r8a8_snorm_copy_copy_format_list
 dEQP-VK.image.swapchain_mutable.win32.2d_array.r8g8b8a8_srgb_b8g8r8a8_snorm_draw_copy_format_list
@@ -1030,7 +1012,6 @@ dEQP-VK.image.swapchain_mutable.win32.2d_array.r8g8b8a8_srgb_b8g8r8a8_srgb_draw_
 dEQP-VK.image.swapchain_mutable.win32.2d_array.r8g8b8a8_srgb_b8g8r8a8_unorm_clear_copy_format_list
 dEQP-VK.image.swapchain_mutable.win32.2d_array.r8g8b8a8_srgb_b8g8r8a8_unorm_copy_copy_format_list
 dEQP-VK.image.swapchain_mutable.win32.2d_array.r8g8b8a8_srgb_b8g8r8a8_unorm_draw_copy_format_list
-dEQP-VK.image.swapchain_mutable.win32.2d_array.r8g8b8a8_srgb_r8g8b8a8_snorm_clear_copy_format_list
 dEQP-VK.image.swapchain_mutable.win32.2d_array.r8g8b8a8_srgb_r8g8b8a8_snorm_clear_load_format_list
 dEQP-VK.image.swapchain_mutable.win32.2d_array.r8g8b8a8_srgb_r8g8b8a8_snorm_clear_texture_format_list
 dEQP-VK.image.swapchain_mutable.win32.2d_array.r8g8b8a8_srgb_r8g8b8a8_snorm_copy_copy_format_list
@@ -1075,7 +1056,6 @@ dEQP-VK.image.swapchain_mutable.win32.2d_array.r8g8b8a8_unorm_r8g8b8a8_snorm_dra
 dEQP-VK.image.swapchain_mutable.win32.2d_array.r8g8b8a8_unorm_r8g8b8a8_snorm_store_copy_format_list
 dEQP-VK.image.swapchain_mutable.win32.2d_array.r8g8b8a8_unorm_r8g8b8a8_snorm_store_load_format_list
 dEQP-VK.image.swapchain_mutable.win32.2d_array.r8g8b8a8_unorm_r8g8b8a8_snorm_store_texture_format_list
-dEQP-VK.image.swapchain_mutable.win32.2d_array.r8g8b8a8_unorm_r8g8b8a8_srgb_clear_copy_format_list
 dEQP-VK.image.swapchain_mutable.win32.2d_array.r8g8b8a8_unorm_r8g8b8a8_srgb_copy_copy_format_list
 dEQP-VK.image.swapchain_mutable.win32.2d_array.r8g8b8a8_unorm_r8g8b8a8_srgb_draw_copy_format_list
 dEQP-VK.image.swapchain_mutable.xcb.2d.b8g8r8a8_snorm_b8g8r8a8_srgb_clear_copy_format_list
@@ -1253,7 +1233,6 @@ dEQP-VK.image.swapchain_mutable.xcb.2d.r8g8b8a8_unorm_r8g8b8a8_srgb_clear_copy_f
 dEQP-VK.image.swapchain_mutable.xcb.2d.r8g8b8a8_unorm_r8g8b8a8_srgb_copy_copy_format_list
 dEQP-VK.image.swapchain_mutable.xcb.2d.r8g8b8a8_unorm_r8g8b8a8_srgb_draw_copy_format_list
 dEQP-VK.image.swapchain_mutable.xcb.2d_array.b8g8r8a8_snorm_b8g8r8a8_srgb_clear_copy_format_list
-dEQP-VK.image.swapchain_mutable.xcb.2d_array.b8g8r8a8_snorm_b8g8r8a8_srgb_copy_copy_format_list
 dEQP-VK.image.swapchain_mutable.xcb.2d_array.b8g8r8a8_snorm_b8g8r8a8_srgb_draw_copy_format_list
 dEQP-VK.image.swapchain_mutable.xcb.2d_array.b8g8r8a8_snorm_b8g8r8a8_unorm_clear_copy_format_list
 dEQP-VK.image.swapchain_mutable.xcb.2d_array.b8g8r8a8_snorm_b8g8r8a8_unorm_copy_copy_format_list
@@ -1316,7 +1295,6 @@ dEQP-VK.image.swapchain_mutable.xcb.2d_array.b8g8r8a8_srgb_r8g8b8a8_unorm_store_
 dEQP-VK.image.swapchain_mutable.xcb.2d_array.b8g8r8a8_srgb_r8g8b8a8_unorm_store_load_format_list
 dEQP-VK.image.swapchain_mutable.xcb.2d_array.b8g8r8a8_srgb_r8g8b8a8_unorm_store_texture_format_list
 dEQP-VK.image.swapchain_mutable.xcb.2d_array.b8g8r8a8_unorm_b8g8r8a8_snorm_clear_copy_format_list
-dEQP-VK.image.swapchain_mutable.xcb.2d_array.b8g8r8a8_unorm_b8g8r8a8_snorm_copy_copy_format_list
 dEQP-VK.image.swapchain_mutable.xcb.2d_array.b8g8r8a8_unorm_b8g8r8a8_snorm_draw_copy_format_list
 dEQP-VK.image.swapchain_mutable.xcb.2d_array.b8g8r8a8_unorm_r8g8b8a8_snorm_clear_copy_format_list
 dEQP-VK.image.swapchain_mutable.xcb.2d_array.b8g8r8a8_unorm_r8g8b8a8_snorm_clear_load_format_list
@@ -1357,7 +1335,6 @@ dEQP-VK.image.swapchain_mutable.xcb.2d_array.r8g8b8a8_snorm_b8g8r8a8_unorm_draw_
 dEQP-VK.image.swapchain_mutable.xcb.2d_array.r8g8b8a8_snorm_r8g8b8a8_srgb_clear_copy_format_list
 dEQP-VK.image.swapchain_mutable.xcb.2d_array.r8g8b8a8_snorm_r8g8b8a8_srgb_copy_copy_format_list
 dEQP-VK.image.swapchain_mutable.xcb.2d_array.r8g8b8a8_snorm_r8g8b8a8_srgb_draw_copy_format_list
-dEQP-VK.image.swapchain_mutable.xcb.2d_array.r8g8b8a8_snorm_r8g8b8a8_unorm_clear_copy_format_list
 dEQP-VK.image.swapchain_mutable.xcb.2d_array.r8g8b8a8_snorm_r8g8b8a8_unorm_clear_load_format_list
 dEQP-VK.image.swapchain_mutable.xcb.2d_array.r8g8b8a8_snorm_r8g8b8a8_unorm_clear_texture_format_list
 dEQP-VK.image.swapchain_mutable.xcb.2d_array.r8g8b8a8_snorm_r8g8b8a8_unorm_copy_copy_format_list
@@ -1385,7 +1362,6 @@ dEQP-VK.image.swapchain_mutable.xcb.2d_array.r8g8b8a8_srgb_r8g8b8a8_snorm_copy_c
 dEQP-VK.image.swapchain_mutable.xcb.2d_array.r8g8b8a8_srgb_r8g8b8a8_snorm_copy_load_format_list
 dEQP-VK.image.swapchain_mutable.xcb.2d_array.r8g8b8a8_srgb_r8g8b8a8_snorm_copy_texture_format_list
 dEQP-VK.image.swapchain_mutable.xcb.2d_array.r8g8b8a8_srgb_r8g8b8a8_snorm_draw_copy_format_list
-dEQP-VK.image.swapchain_mutable.xcb.2d_array.r8g8b8a8_srgb_r8g8b8a8_snorm_draw_load_format_list
 dEQP-VK.image.swapchain_mutable.xcb.2d_array.r8g8b8a8_srgb_r8g8b8a8_snorm_draw_texture_format_list
 dEQP-VK.image.swapchain_mutable.xcb.2d_array.r8g8b8a8_srgb_r8g8b8a8_snorm_store_copy_format_list
 dEQP-VK.image.swapchain_mutable.xcb.2d_array.r8g8b8a8_srgb_r8g8b8a8_snorm_store_load_format_list
@@ -1403,7 +1379,6 @@ dEQP-VK.image.swapchain_mutable.xcb.2d_array.r8g8b8a8_srgb_r8g8b8a8_unorm_store_
 dEQP-VK.image.swapchain_mutable.xcb.2d_array.r8g8b8a8_srgb_r8g8b8a8_unorm_store_load_format_list
 dEQP-VK.image.swapchain_mutable.xcb.2d_array.r8g8b8a8_srgb_r8g8b8a8_unorm_store_texture_format_list
 dEQP-VK.image.swapchain_mutable.xcb.2d_array.r8g8b8a8_unorm_b8g8r8a8_snorm_clear_copy_format_list
-dEQP-VK.image.swapchain_mutable.xcb.2d_array.r8g8b8a8_unorm_b8g8r8a8_snorm_copy_copy_format_list
 dEQP-VK.image.swapchain_mutable.xcb.2d_array.r8g8b8a8_unorm_b8g8r8a8_snorm_draw_copy_format_list
 dEQP-VK.image.swapchain_mutable.xcb.2d_array.r8g8b8a8_unorm_b8g8r8a8_srgb_clear_copy_format_list
 dEQP-VK.image.swapchain_mutable.xcb.2d_array.r8g8b8a8_unorm_b8g8r8a8_srgb_copy_copy_format_list
@@ -1427,13 +1402,11 @@ dEQP-VK.image.swapchain_mutable.xcb.2d_array.r8g8b8a8_unorm_r8g8b8a8_srgb_clear_
 dEQP-VK.image.swapchain_mutable.xcb.2d_array.r8g8b8a8_unorm_r8g8b8a8_srgb_copy_copy_format_list
 dEQP-VK.image.swapchain_mutable.xcb.2d_array.r8g8b8a8_unorm_r8g8b8a8_srgb_draw_copy_format_list
 dEQP-VK.image.swapchain_mutable.xlib.2d.b8g8r8a8_snorm_b8g8r8a8_srgb_clear_copy_format_list
-dEQP-VK.image.swapchain_mutable.xlib.2d.b8g8r8a8_snorm_b8g8r8a8_srgb_copy_copy_format_list
 dEQP-VK.image.swapchain_mutable.xlib.2d.b8g8r8a8_snorm_b8g8r8a8_srgb_draw_copy_format_list
 dEQP-VK.image.swapchain_mutable.xlib.2d.b8g8r8a8_snorm_b8g8r8a8_unorm_clear_copy_format_list
 dEQP-VK.image.swapchain_mutable.xlib.2d.b8g8r8a8_snorm_b8g8r8a8_unorm_copy_copy_format_list
 dEQP-VK.image.swapchain_mutable.xlib.2d.b8g8r8a8_snorm_b8g8r8a8_unorm_draw_copy_format_list
 dEQP-VK.image.swapchain_mutable.xlib.2d.b8g8r8a8_snorm_r8g8b8a8_snorm_clear_copy_format_list
-dEQP-VK.image.swapchain_mutable.xlib.2d.b8g8r8a8_snorm_r8g8b8a8_snorm_clear_load_format_list
 dEQP-VK.image.swapchain_mutable.xlib.2d.b8g8r8a8_snorm_r8g8b8a8_snorm_clear_texture_format_list
 dEQP-VK.image.swapchain_mutable.xlib.2d.b8g8r8a8_snorm_r8g8b8a8_snorm_copy_copy_format_list
 dEQP-VK.image.swapchain_mutable.xlib.2d.b8g8r8a8_snorm_r8g8b8a8_snorm_copy_load_format_list
@@ -1532,7 +1505,6 @@ dEQP-VK.image.swapchain_mutable.xlib.2d.r8g8b8a8_snorm_b8g8r8a8_srgb_clear_copy_
 dEQP-VK.image.swapchain_mutable.xlib.2d.r8g8b8a8_snorm_b8g8r8a8_srgb_copy_copy_format_list
 dEQP-VK.image.swapchain_mutable.xlib.2d.r8g8b8a8_snorm_b8g8r8a8_srgb_draw_copy_format_list
 dEQP-VK.image.swapchain_mutable.xlib.2d.r8g8b8a8_snorm_b8g8r8a8_unorm_clear_copy_format_list
-dEQP-VK.image.swapchain_mutable.xlib.2d.r8g8b8a8_snorm_b8g8r8a8_unorm_copy_copy_format_list
 dEQP-VK.image.swapchain_mutable.xlib.2d.r8g8b8a8_snorm_b8g8r8a8_unorm_draw_copy_format_list
 dEQP-VK.image.swapchain_mutable.xlib.2d.r8g8b8a8_snorm_r8g8b8a8_srgb_clear_copy_format_list
 dEQP-VK.image.swapchain_mutable.xlib.2d.r8g8b8a8_snorm_r8g8b8a8_srgb_copy_copy_format_list
@@ -1583,7 +1555,6 @@ dEQP-VK.image.swapchain_mutable.xlib.2d.r8g8b8a8_srgb_r8g8b8a8_unorm_store_copy_
 dEQP-VK.image.swapchain_mutable.xlib.2d.r8g8b8a8_srgb_r8g8b8a8_unorm_store_load_format_list
 dEQP-VK.image.swapchain_mutable.xlib.2d.r8g8b8a8_srgb_r8g8b8a8_unorm_store_texture_format_list
 dEQP-VK.image.swapchain_mutable.xlib.2d.r8g8b8a8_unorm_b8g8r8a8_snorm_clear_copy_format_list
-dEQP-VK.image.swapchain_mutable.xlib.2d.r8g8b8a8_unorm_b8g8r8a8_snorm_copy_copy_format_list
 dEQP-VK.image.swapchain_mutable.xlib.2d.r8g8b8a8_unorm_b8g8r8a8_snorm_draw_copy_format_list
 dEQP-VK.image.swapchain_mutable.xlib.2d.r8g8b8a8_unorm_b8g8r8a8_srgb_clear_copy_format_list
 dEQP-VK.image.swapchain_mutable.xlib.2d.r8g8b8a8_unorm_b8g8r8a8_srgb_copy_copy_format_list
@@ -1623,7 +1594,6 @@ dEQP-VK.image.swapchain_mutable.xlib.2d_array.b8g8r8a8_snorm_r8g8b8a8_snorm_draw
 dEQP-VK.image.swapchain_mutable.xlib.2d_array.b8g8r8a8_snorm_r8g8b8a8_snorm_draw_texture_format_list
 dEQP-VK.image.swapchain_mutable.xlib.2d_array.b8g8r8a8_snorm_r8g8b8a8_snorm_store_copy_format_list
 dEQP-VK.image.swapchain_mutable.xlib.2d_array.b8g8r8a8_snorm_r8g8b8a8_snorm_store_load_format_list
-dEQP-VK.image.swapchain_mutable.xlib.2d_array.b8g8r8a8_snorm_r8g8b8a8_snorm_store_texture_format_list
 dEQP-VK.image.swapchain_mutable.xlib.2d_array.b8g8r8a8_snorm_r8g8b8a8_srgb_clear_copy_format_list
 dEQP-VK.image.swapchain_mutable.xlib.2d_array.b8g8r8a8_snorm_r8g8b8a8_srgb_copy_copy_format_list
 dEQP-VK.image.swapchain_mutable.xlib.2d_array.b8g8r8a8_snorm_r8g8b8a8_srgb_draw_copy_format_list
@@ -1826,11 +1796,9 @@ dEQP-VK.protected_memory.interaction.wsi.xcb.swapchain.create.image_extent
 dEQP-VK.protected_memory.interaction.wsi.xcb.swapchain.create.image_format
 dEQP-VK.protected_memory.interaction.wsi.xcb.swapchain.create.image_sharing_mode
 dEQP-VK.protected_memory.interaction.wsi.xcb.swapchain.create.image_usage
-dEQP-VK.protected_memory.interaction.wsi.xcb.swapchain.create.min_image_count
 dEQP-VK.protected_memory.interaction.wsi.xcb.swapchain.create.pre_transform
 dEQP-VK.protected_memory.interaction.wsi.xcb.swapchain.create.present_mode
 dEQP-VK.protected_memory.interaction.wsi.xcb.swapchain.render.basic
-dEQP-VK.protected_memory.interaction.wsi.xlib.swapchain.create.clipped
 dEQP-VK.protected_memory.interaction.wsi.xlib.swapchain.create.composite_alpha
 dEQP-VK.protected_memory.interaction.wsi.xlib.swapchain.create.image_array_layers
 dEQP-VK.protected_memory.interaction.wsi.xlib.swapchain.create.image_extent
@@ -2949,7 +2917,6 @@ dEQP-VK.wsi.android.surface.query_support
 dEQP-VK.wsi.android.swapchain.create.clipped
 dEQP-VK.wsi.android.swapchain.create.composite_alpha
 dEQP-VK.wsi.android.swapchain.create.image_array_layers
-dEQP-VK.wsi.android.swapchain.create.image_extent
 dEQP-VK.wsi.android.swapchain.create.image_format
 dEQP-VK.wsi.android.swapchain.create.image_sharing_mode
 dEQP-VK.wsi.android.swapchain.create.image_swapchain_create_info
@@ -2978,7 +2945,6 @@ dEQP-VK.wsi.android.swapchain.simulate_oom.pre_transform
 dEQP-VK.wsi.android.swapchain.simulate_oom.present_mode
 dEQP-VK.wsi.display.create_display_mode
 dEQP-VK.wsi.display.create_display_plane_surface
-dEQP-VK.wsi.display.get_display_mode_properties
 dEQP-VK.wsi.display.get_display_mode_properties2
 dEQP-VK.wsi.display.get_display_plane_capabilities
 dEQP-VK.wsi.display.get_display_plane_capabilities2
@@ -3797,7 +3763,6 @@ dEQP-VK.wsi.win32.swapchain.create.min_image_count
 dEQP-VK.wsi.win32.swapchain.create.pre_transform
 dEQP-VK.wsi.win32.swapchain.create.present_mode
 dEQP-VK.wsi.win32.swapchain.destroy.null_handle
-dEQP-VK.wsi.win32.swapchain.get_images.count
 dEQP-VK.wsi.win32.swapchain.get_images.incomplete
 dEQP-VK.wsi.win32.swapchain.render.basic
 dEQP-VK.wsi.win32.swapchain.render.basic2
@@ -3806,14 +3771,11 @@ dEQP-VK.wsi.win32.swapchain.render.device_group2
 dEQP-VK.wsi.win32.swapchain.simulate_oom.clipped
 dEQP-VK.wsi.win32.swapchain.simulate_oom.composite_alpha
 dEQP-VK.wsi.win32.swapchain.simulate_oom.image_array_layers
-dEQP-VK.wsi.win32.swapchain.simulate_oom.image_extent
 dEQP-VK.wsi.win32.swapchain.simulate_oom.image_format
-dEQP-VK.wsi.win32.swapchain.simulate_oom.image_sharing_mode
 dEQP-VK.wsi.win32.swapchain.simulate_oom.image_swapchain_create_info
 dEQP-VK.wsi.win32.swapchain.simulate_oom.image_usage
 dEQP-VK.wsi.win32.swapchain.simulate_oom.min_image_count
 dEQP-VK.wsi.win32.swapchain.simulate_oom.pre_transform
-dEQP-VK.wsi.win32.swapchain.simulate_oom.present_mode
 dEQP-VK.wsi.xcb.colorspace.basic
 dEQP-VK.wsi.xcb.colorspace.extensions
 dEQP-VK.wsi.xcb.colorspace.hdr
