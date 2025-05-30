@@ -31472,6 +31472,8 @@ dEQP-VK.pipeline.pipeline_library.early_destroy.no_cache_destroy_layout
 dEQP-VK.pipeline.pipeline_library.early_destroy.no_cache_destroy_layout_maintenance5
 dEQP-VK.pipeline.pipeline_library.empty_fs.geom_empty_fs
 dEQP-VK.pipeline.pipeline_library.empty_fs.geom_no_fs
+dEQP-VK.pipeline.pipeline_library.empty_fs.masked_samples
+dEQP-VK.pipeline.pipeline_library.empty_fs.primitive_discard
 dEQP-VK.pipeline.pipeline_library.empty_fs.tess_empty_fs
 dEQP-VK.pipeline.pipeline_library.empty_fs.tess_no_fs
 dEQP-VK.pipeline.pipeline_library.empty_fs.vert_empty_fs
@@ -35559,6 +35561,7 @@ dEQP-VK.pipeline.pipeline_library.graphics_library.misc.independent_pipeline_lay
 dEQP-VK.pipeline.pipeline_library.graphics_library.misc.non_graphics.shader_module_info_comp
 dEQP-VK.pipeline.pipeline_library.graphics_library.misc.non_graphics.shader_module_info_rt
 dEQP-VK.pipeline.pipeline_library.graphics_library.misc.non_graphics.shader_module_info_rt_lib
+dEQP-VK.pipeline.pipeline_library.graphics_library.misc.other.bad_rendering_create_info
 dEQP-VK.pipeline.pipeline_library.graphics_library.misc.other.common_frag_pipeline_library
 dEQP-VK.pipeline.pipeline_library.graphics_library.misc.other.compare_link_times
 dEQP-VK.pipeline.pipeline_library.graphics_library.misc.other.null_descriptor_set_in_monolithic_pipeline
