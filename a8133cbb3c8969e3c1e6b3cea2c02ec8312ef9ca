@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "932b1930_a89c9444",
+        "filename": "src/Vulkan/VkPhysicalDevice.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 694,
+      "author": {
+        "id": 6650
+      },
+      "writtenOn": "2025-06-04T18:11:25Z",
+      "side": 0,
+      "message": "I thought this was intentional?\nTo report unsupported extensions?",
+      "range": {
+        "startLine": 694,
+        "startChar": 0,
+        "endLine": 694,
+        "endChar": 86
+      },
+      "revId": "a8133cbb3c8969e3c1e6b3cea2c02ec8312ef9ca",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    }
+  ]
+}
