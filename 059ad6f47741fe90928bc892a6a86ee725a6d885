@@ -16,6 +16,24 @@
       "message": "Shabi, PTAL, lots (20K) of crashes in tests/regres/testlists/vk-master-CRASH.txt for tests that were previously passing.\nOr maybe previously NOT_SUPPORTED?\nSince there are only 3844 removals from vk-master-PASS.txt.",
       "revId": "059ad6f47741fe90928bc892a6a86ee725a6d885",
       "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "01330f59_3950f415",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 24
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46365
+      },
+      "writtenOn": "2025-06-04T02:21:31Z",
+      "side": 1,
+      "message": "Something looks broken, I have to try this locally see what the deal is. Like, maybe something changed in CTS that\u0027s triggering some assertion all over the place.",
+      "parentUuid": "4ebaf605_31f9d343",
+      "revId": "059ad6f47741fe90928bc892a6a86ee725a6d885",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
     }
   ]
 }
