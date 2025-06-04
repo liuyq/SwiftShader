@@ -22,6 +22,30 @@
       },
       "revId": "a8133cbb3c8969e3c1e6b3cea2c02ec8312ef9ca",
       "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a9147f48_6bd48c01",
+        "filename": "src/Vulkan/VkPhysicalDevice.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 694,
+      "author": {
+        "id": 46365
+      },
+      "writtenOn": "2025-06-04T18:33:10Z",
+      "side": 0,
+      "message": "Vulkan says apps are allowed to chain whatever that is unknown to the driver and driver must ignore them. Nicolas insisted at the time that this check is good so it can catch app bugs (that try to chain a struct that\u0027s not supported), but regardless this is not correct per the Vulkan spec.\n\nNow that SwiftShader is getting phased out, there\u0027s no benefit in keeping it really.",
+      "parentUuid": "932b1930_a89c9444",
+      "range": {
+        "startLine": 694,
+        "startChar": 0,
+        "endLine": 694,
+        "endChar": 86
+      },
+      "revId": "a8133cbb3c8969e3c1e6b3cea2c02ec8312ef9ca",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
     }
   ]
 }
