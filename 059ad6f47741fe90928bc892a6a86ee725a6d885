@@ -52,6 +52,24 @@
       "parentUuid": "01330f59_3950f415",
       "revId": "059ad6f47741fe90928bc892a6a86ee725a6d885",
       "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "84f8f955_ff82617e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 24
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46365
+      },
+      "writtenOn": "2025-06-04T02:59:31Z",
+      "side": 1,
+      "message": "And some of the test failures are legitimate bugs that are not trivial to fix. I guess they\u0027ll remain broken :shrug:\n\nPlease +1 again Yuly",
+      "parentUuid": "35f790db_c482a495",
+      "revId": "059ad6f47741fe90928bc892a6a86ee725a6d885",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
     }
   ]
 }
