@@ -52,6 +52,24 @@
       "parentUuid": "dad1dcde_6635905d",
       "revId": "0e3f450f9604e5f772be3d0f2101e16e94b0a243",
       "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9683311b_66411921",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46365
+      },
+      "writtenOn": "2025-06-05T16:48:32Z",
+      "side": 1,
+      "message": "Oh yeah that must be because of VK_KHR_dynamic_rendering_local_read, there\u0027s a bug I already know about but don\u0027t know enough about SwiftShader to fix it so I\u0027ve been ignoring it :shrug:\n\nSomething about whether to read the image format from the input attachment or the input descriptor, and DRLR made what SwiftShader did with render passes not possible in all case with dynamic rendering.\n\nNot a bug ANGLE hits though.",
+      "parentUuid": "abf2027d_fc5cf897",
+      "revId": "0e3f450f9604e5f772be3d0f2101e16e94b0a243",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
     }
   ]
 }
