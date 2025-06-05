@@ -34,6 +34,24 @@
       "parentUuid": "97b5c28c_61b2b8b5",
       "revId": "0e3f450f9604e5f772be3d0f2101e16e94b0a243",
       "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "abf2027d_fc5cf897",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 6650
+      },
+      "writtenOn": "2025-06-05T16:29:30Z",
+      "side": 1,
+      "message": "• 1132 occurrences: ASSERT: /usr/local/google/work/SwiftShader-Regres/tests/regres/cache/checkout/b62ac8aa106b86158bb5925004d1b3658d664756/src/Device/Context.cpp:296 ABORT: ASSERT((location \u003e\u003d 0) \u0026\u0026 (location \u003c sw::MAX_COLOR_BUFFERS))\nExample test: dEQP-VK.dynamic_rendering.primary_cmd_buff.suballocation.formats.r32g32b32a32_sfloat.input.dont_care.store.clear_draw\n\nContext.cpp was modified here, but looks like in a different place.",
+      "parentUuid": "dad1dcde_6635905d",
+      "revId": "0e3f450f9604e5f772be3d0f2101e16e94b0a243",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
     }
   ]
 }
