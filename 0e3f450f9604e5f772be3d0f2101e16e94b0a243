@@ -16,6 +16,24 @@
       "message": "Looks like there are new crashing tests due to ASSERT, I think this is the reason?\nSee https://swiftshader-review.googlesource.com/c/SwiftShader/+/75608/2",
       "revId": "0e3f450f9604e5f772be3d0f2101e16e94b0a243",
       "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dad1dcde_6635905d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46365
+      },
+      "writtenOn": "2025-06-05T16:16:38Z",
+      "side": 1,
+      "message": "Which ASSERT?\n\nI think I should revert the `VK_PIPELINE_CREATE_VIEW_INDEX_FROM_DEVICE_INDEX_BIT`, part, that _is_ actually unsupported. The other changes just fix things.\n\nStill, looks like there are other bugs to go through :|",
+      "parentUuid": "97b5c28c_61b2b8b5",
+      "revId": "0e3f450f9604e5f772be3d0f2101e16e94b0a243",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
     }
   ]
 }
