@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a93a32bf_fa136a96",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 6650
+      },
+      "writtenOn": "2025-06-06T14:17:27Z",
+      "side": 1,
+      "message": "FWIW, looks like there were actually less crashes before that.\nhttps://swiftshader-review.googlesource.com/c/SwiftShader/+/75608/2 says -17K+13K\u003d-4K crashes in total and around +1.3K more passing tests.\n\nWhile in https://swiftshader-review.googlesource.com/c/SwiftShader/+/75608/4 there are +1.1K crashes and +0.4K passes.",
+      "revId": "11dc1b167af4369aafa058d77f204700c0ecbb1c",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    }
+  ]
+}
