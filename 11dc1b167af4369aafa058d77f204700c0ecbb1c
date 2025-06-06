@@ -16,6 +16,24 @@
       "message": "FWIW, looks like there were actually less crashes before that.\nhttps://swiftshader-review.googlesource.com/c/SwiftShader/+/75608/2 says -17K+13K\u003d-4K crashes in total and around +1.3K more passing tests.\n\nWhile in https://swiftshader-review.googlesource.com/c/SwiftShader/+/75608/4 there are +1.1K crashes and +0.4K passes.",
       "revId": "11dc1b167af4369aafa058d77f204700c0ecbb1c",
       "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c05129f4_fee67ae8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46365
+      },
+      "writtenOn": "2025-06-06T15:34:58Z",
+      "side": 1,
+      "message": ":shrug:\n\nAll this change does is make sure we flag the test as unsupported when this flag is present. How that leads to more crashes I don\u0027t know.\n\nFWIW, randomly trying some of the tests marked as crashed locally, the test passes. Something else is going on, but I certainly won\u0027t have time to do anything non-trivial in swiftshader.",
+      "parentUuid": "a93a32bf_fa136a96",
+      "revId": "11dc1b167af4369aafa058d77f204700c0ecbb1c",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
     }
   ]
 }
