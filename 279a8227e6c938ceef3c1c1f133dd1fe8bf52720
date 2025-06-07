@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b9ffc521_63be086b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46365
+      },
+      "writtenOn": "2025-06-07T02:00:11Z",
+      "side": 1,
+      "message": "Trivial extension for SwiftShader to support, can be used for ANGLE testing",
+      "revId": "279a8227e6c938ceef3c1c1f133dd1fe8bf52720",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    }
+  ]
+}
