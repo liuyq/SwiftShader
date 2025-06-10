@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b62d7ef4_b5523dcb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 6650
+      },
+      "writtenOn": "2025-06-10T14:51:44Z",
+      "side": 1,
+      "message": "New version looks differently formatted compared to the old version.\nWas this copied verbatim from https://github.com/KhronosGroup/Vulkan-Headers?\n\nAlso, why does SwiftShader have a copy instead of git submodule?",
+      "revId": "b4558a78de5cec7528f049dc96d69bbd89046e99",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "72997cab_25403edc",
+        "filename": "include/vk_video/vulkan_video_codec_av1std.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 135,
+      "author": {
+        "id": 6650
+      },
+      "writtenOn": "2025-06-10T14:51:44Z",
+      "side": 1,
+      "message": "nit: tab here, used to be spaces",
+      "range": {
+        "startLine": 135,
+        "startChar": 0,
+        "endLine": 135,
+        "endChar": 1
+      },
+      "revId": "b4558a78de5cec7528f049dc96d69bbd89046e99",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6d675608_1a451545",
+        "filename": "include/vulkan/vulkan_extension_inspection.hpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 6650
+      },
+      "writtenOn": "2025-06-10T14:51:44Z",
+      "side": 1,
+      "message": "nit: extra space?",
+      "range": {
+        "startLine": 50,
+        "startChar": 76,
+        "endLine": 50,
+        "endChar": 77
+      },
+      "revId": "b4558a78de5cec7528f049dc96d69bbd89046e99",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    }
+  ]
+}
