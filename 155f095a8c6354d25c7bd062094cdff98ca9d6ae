@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "af53b180_9593ace6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 6918
+      },
+      "writtenOn": "2025-06-11T07:55:12Z",
+      "side": 1,
+      "message": "This broke our build in http://b/424075772.\nCould you take a look?",
+      "revId": "155f095a8c6354d25c7bd062094cdff98ca9d6ae",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    }
+  ]
+}
