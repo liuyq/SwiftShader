@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "056af3c0_8c7a16c4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 6650
+      },
+      "writtenOn": "2025-06-11T09:43:08Z",
+      "side": 1,
+      "message": "Since we have Kokoro-Result+1, let me land it.",
+      "revId": "4e7767def3a57ac2ea0c56bb19e1a7c106d47006",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    }
+  ]
+}
