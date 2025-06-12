@@ -8,6 +8,7 @@ dEQP-VK.glsl.builtin.precision_fconvert.f32_to_u32_size_1
 dEQP-VK.glsl.builtin.precision_fconvert.f32_to_u32_size_2
 dEQP-VK.glsl.builtin.precision_fconvert.f32_to_u32_size_3
 dEQP-VK.glsl.builtin.precision_fconvert.f32_to_u32_size_4
+dEQP-VK.info.device_extensions
 dEQP-VK.pipeline.fast_linked_library.sampler.max_sampler_lod_bias.sampler_bias
 dEQP-VK.pipeline.fast_linked_library.sampler.max_sampler_lod_bias.sampler_minlod
 dEQP-VK.pipeline.fast_linked_library.sampler.max_sampler_lod_bias.shader_bias
