@@ -31,7 +31,6 @@ dEQP-VK.image.format_reinterpret.1d_array.a8b8g8r8_snorm_pack32_b10g11r11_ufloat
 dEQP-VK.image.format_reinterpret.1d_array.a8b8g8r8_unorm_pack32_b10g11r11_ufloat_pack32
 dEQP-VK.image.format_reinterpret.1d_array.b8g8r8a8_unorm_b10g11r11_ufloat_pack32
 dEQP-VK.image.format_reinterpret.1d_array.r16g16_sfloat_b10g11r11_ufloat_pack32
-dEQP-VK.image.format_reinterpret.1d_array.r16g16_sint_b10g11r11_ufloat_pack32
 dEQP-VK.image.format_reinterpret.1d_array.r16g16_snorm_b10g11r11_ufloat_pack32
 dEQP-VK.image.format_reinterpret.1d_array.r16g16_uint_b10g11r11_ufloat_pack32
 dEQP-VK.image.format_reinterpret.1d_array.r16g16_unorm_b10g11r11_ufloat_pack32
@@ -50,6 +49,7 @@ dEQP-VK.image.format_reinterpret.2d.r16g16_sfloat_b10g11r11_ufloat_pack32
 dEQP-VK.image.format_reinterpret.2d.r16g16_sint_b10g11r11_ufloat_pack32
 dEQP-VK.image.format_reinterpret.2d.r16g16_snorm_b10g11r11_ufloat_pack32
 dEQP-VK.image.format_reinterpret.2d.r16g16_uint_b10g11r11_ufloat_pack32
+dEQP-VK.image.format_reinterpret.2d.r16g16_unorm_b10g11r11_ufloat_pack32
 dEQP-VK.image.format_reinterpret.2d.r32_sint_b10g11r11_ufloat_pack32
 dEQP-VK.image.format_reinterpret.2d.r8g8b8a8_sint_b10g11r11_ufloat_pack32
 dEQP-VK.image.format_reinterpret.2d.r8g8b8a8_snorm_b10g11r11_ufloat_pack32
@@ -82,7 +82,6 @@ dEQP-VK.image.format_reinterpret.3d.b8g8r8a8_unorm_b10g11r11_ufloat_pack32
 dEQP-VK.image.format_reinterpret.3d.r16g16_sfloat_b10g11r11_ufloat_pack32
 dEQP-VK.image.format_reinterpret.3d.r16g16_sint_b10g11r11_ufloat_pack32
 dEQP-VK.image.format_reinterpret.3d.r16g16_snorm_b10g11r11_ufloat_pack32
-dEQP-VK.image.format_reinterpret.3d.r16g16_uint_b10g11r11_ufloat_pack32
 dEQP-VK.image.format_reinterpret.3d.r16g16_unorm_b10g11r11_ufloat_pack32
 dEQP-VK.image.format_reinterpret.3d.r32_sint_b10g11r11_ufloat_pack32
 dEQP-VK.image.format_reinterpret.3d.r8g8b8a8_sint_b10g11r11_ufloat_pack32
