@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ac13817e_594a6a2e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 101981
+      },
+      "writtenOn": "2025-07-17T14:58:54Z",
+      "side": 1,
+      "message": "Hi @syoussefi@google.com, let\u0027s try this again.\n\nLast time it is https://swiftshader-review.googlesource.com/c/SwiftShader/+/73008\n\nSince I don\u0027t know how to generate config for fuchsia, I kept it at llvm-10.",
+      "revId": "9b7812108e8ed8809ca0c50e11a71a6b2339c1dc",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    }
+  ]
+}
