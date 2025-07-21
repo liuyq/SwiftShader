@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "06611fe6_c7dcd8e9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 14
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 6650
+      },
+      "writtenOn": "2025-07-21T15:02:29Z",
+      "side": 1,
+      "message": "Welcome back, Shabi!\nPTAL.",
+      "revId": "ef5d7c0a31fd552b57954f64f5689ebf62cf7f52",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    }
+  ]
+}
