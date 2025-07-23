@@ -16,6 +16,24 @@
       "message": "Hmm, are they doing daily updates now?",
       "revId": "65b533106c69c74f9cb830b33ee7632e597bfaeb",
       "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "682d7966_4096a9f2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46365
+      },
+      "writtenOn": "2025-07-23T19:21:28Z",
+      "side": 1,
+      "message": "I requested a one-off update to public repo to fix the build error we were seeing in Chromium. I wasn\u0027t sure that was gonna happen, so I worked around it in ANGLE, but they applied the build fix anyway (and I reverted the workaround).\n\nLong story short, no, this was a one-time thing.",
+      "parentUuid": "07a55800_2403d181",
+      "revId": "65b533106c69c74f9cb830b33ee7632e597bfaeb",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
     }
   ]
 }
