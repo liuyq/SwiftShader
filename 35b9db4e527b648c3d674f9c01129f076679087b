@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e85351d5_d6e5d52b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 6650
+      },
+      "writtenOn": "2025-07-28T14:25:08Z",
+      "side": 1,
+      "message": "Shabi, PTAL.\nThe usual weekly update this time.",
+      "revId": "35b9db4e527b648c3d674f9c01129f076679087b",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    }
+  ]
+}
