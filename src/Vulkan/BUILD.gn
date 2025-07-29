@@ -114,7 +114,7 @@ swiftshader_source_set("swiftshader_libvulkan_headers") {
     "VkTimelineSemaphore.hpp",
     "VulkanPlatform.hpp",
   ]
-  if (is_linux || is_chromeos || is_android) {
+  if (is_linux || is_chromeos || is_android || is_ohos) {
     sources += [
       "VkDeviceMemoryExternalLinux.hpp",
       "VkSemaphoreExternalLinux.hpp",

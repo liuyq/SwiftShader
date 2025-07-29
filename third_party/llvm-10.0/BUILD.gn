@@ -111,6 +111,8 @@ if (is_linux || is_chromeos) {
   llvm_include_dirs += [ "configs/windows/include/" ]
 } else if (is_android) {
   llvm_include_dirs += [ "configs/android/include/" ]
+} else if (is_ohos) {
+  llvm_include_dirs += [ "configs/ohos/include/" ]
 } else if (is_mac) {
   llvm_include_dirs += [ "configs/darwin/include/" ]
 } else {

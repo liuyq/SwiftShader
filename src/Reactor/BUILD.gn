@@ -96,7 +96,7 @@ if (supports_subzero) {
     if (is_win) {
       include_dirs +=
           [ "../../third_party/llvm-subzero/build/Windows/include/" ]
-    } else if (is_linux || is_chromeos) {
+    } else if (is_linux || is_chromeos || is_ohos) {
       include_dirs += [ "../../third_party/llvm-subzero/build/Linux/include/" ]
     } else if (is_fuchsia) {
       include_dirs +=
@@ -335,6 +335,8 @@ if (supports_llvm) {
       include_dirs += [ "$llvm_dir/configs/windows/include/" ]
     } else if (is_android) {
       include_dirs += [ "$llvm_dir/configs/android/include/" ]
+    } else if (is_ohos) {
+      include_dirs += [ "$llvm_dir/configs/ohos/include/" ]
     } else if (is_mac) {
       include_dirs += [ "$llvm_dir/configs/darwin/include/" ]
     } else {
