@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1acf269e_e08b22bd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46365
+      },
+      "writtenOn": "2025-07-29T13:58:37Z",
+      "side": 1,
+      "message": "Geoff is out, swapping reviewers",
+      "revId": "603aad8b35d09adbdcf04437cca4ac63e78e04fe",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    }
+  ]
+}
