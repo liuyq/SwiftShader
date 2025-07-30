@@ -16,6 +16,24 @@
       "message": "Do the changes get automatically rolled into Android or do we need to run external updater?",
       "revId": "6c433f2bf7a66e22031db2e4a8029a89afad3604",
       "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7497cfce_c2a0024a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46365
+      },
+      "writtenOn": "2025-07-30T17:01:19Z",
+      "side": 1,
+      "message": "That will be automatic 😊",
+      "parentUuid": "54d52883_ba58d821",
+      "revId": "6c433f2bf7a66e22031db2e4a8029a89afad3604",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
     }
   ]
 }
