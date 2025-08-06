@@ -16,6 +16,24 @@
       "message": "Is this the right way to update these?\nPrevious updates had a merge list like https://swiftshader-review.googlesource.com/c/SwiftShader/+/73371/2//MERGE_LIST\nAnd then there was a 2nd CL like https://swiftshader-review.googlesource.com/c/SwiftShader/+/73370/1",
       "revId": "5304f289005a912361cca733b3f19aa693acbb1f",
       "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2f045ddd_52511a73",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46365
+      },
+      "writtenOn": "2025-08-06T14:13:16Z",
+      "side": 1,
+      "message": "Yeah, and they have failing bots and everything. I\u0027m not sure how they were submitted, but for this one I did the same thing (there are multiple local commits in the same shape) but used `git cl upload --squash` to put them all in one CL that properly passes everything.",
+      "parentUuid": "2a1a2827_248df8a6",
+      "revId": "5304f289005a912361cca733b3f19aa693acbb1f",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
     }
   ]
 }
