@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2a1a2827_248df8a6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 6650
+      },
+      "writtenOn": "2025-08-06T13:54:07Z",
+      "side": 1,
+      "message": "Is this the right way to update these?\nPrevious updates had a merge list like https://swiftshader-review.googlesource.com/c/SwiftShader/+/73371/2//MERGE_LIST\nAnd then there was a 2nd CL like https://swiftshader-review.googlesource.com/c/SwiftShader/+/73370/1",
+      "revId": "5304f289005a912361cca733b3f19aa693acbb1f",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    }
+  ]
+}
