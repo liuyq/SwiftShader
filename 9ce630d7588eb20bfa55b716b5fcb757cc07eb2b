@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fc82e6e5_33e003c8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 6650
+      },
+      "writtenOn": "2025-08-13T15:26:05Z",
+      "side": 1,
+      "message": "Shabi, PTAL, extra update this week.",
+      "revId": "9ce630d7588eb20bfa55b716b5fcb757cc07eb2b",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    }
+  ]
+}
