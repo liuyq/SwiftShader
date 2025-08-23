@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c1007b31_814d531b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4312742
+      },
+      "writtenOn": "2025-08-23T19:31:16Z",
+      "side": 1,
+      "message": "Hello!\n\nThank you and your colleagues for such a useful project!\n\nCurrently SwiftShader does not support geometry shaders and treats\ngl_PrimitiveID as unsupported. Attempting to use it in a fragment\nshader results in:\n\n - Message \"WARNING: UNSUPPORTED: Unsupported capability 2\"\n - Nondeterministic values (essentially random IDs)\n\nThis commit adds proper support for gl_PrimitiveID, also it marks CapabilityGeometry as supported to silence the warning (without adding geometry shader support).\n\nAs a result, fragment shaders can now safely use gl_PrimitiveID to\nobtain the correct primitive index.",
+      "revId": "f164a898fcd887979df461bc9fa74216290f5bc0",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    }
+  ]
+}
