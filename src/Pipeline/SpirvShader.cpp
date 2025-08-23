@@ -391,6 +391,11 @@ Spirv::Spirv(
 				{
 				case spv::CapabilityMatrix: capabilities.Matrix = true; break;
 				case spv::CapabilityShader: capabilities.Shader = true; break;
+				case spv::CapabilityGeometry:
+					// Accept geometry capability because gl_PrimitiveID requires it.
+					// This does not enable geometry shader stage execution.
+					capabilities.Geometry = true;
+					break;
 				case spv::CapabilityStorageImageMultisample: capabilities.StorageImageMultisample = true; break;
 				case spv::CapabilityClipDistance: capabilities.ClipDistance = true; break;
 				case spv::CapabilityCullDistance: capabilities.CullDistance = true; break;
