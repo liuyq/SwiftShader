@@ -16,6 +16,24 @@
       "message": "Hello!\n\nThank you and your colleagues for such a useful project!\n\nCurrently SwiftShader does not support geometry shaders and treats\ngl_PrimitiveID as unsupported. Attempting to use it in a fragment\nshader results in:\n\n - Message \"WARNING: UNSUPPORTED: Unsupported capability 2\"\n - Nondeterministic values (essentially random IDs)\n\nThis commit adds proper support for gl_PrimitiveID, also it marks CapabilityGeometry as supported to silence the warning (without adding geometry shader support).\n\nAs a result, fragment shaders can now safely use gl_PrimitiveID to\nobtain the correct primitive index.",
       "revId": "f164a898fcd887979df461bc9fa74216290f5bc0",
       "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d7ec23d0_e67a2cdc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46365
+      },
+      "writtenOn": "2025-08-24T01:58:57Z",
+      "side": 1,
+      "message": "Hi!\n\nThank you for the contribution. What is the context for this change? SwiftShader implements the Vulkan API, and while it has gaps, we don\u0027t intentionally expose features that are incomplete. Certainly not a big one like geometry shaders.\n\nThis makes SwiftShader non-conformant, and leads to unexpected crashes elsewhere (like, RenderDoc uses geometry shaders in some places, this change would make SwiftShader likely crash when running RenderDoc).\n\nIf you\u0027re working around an application that\u0027s using gl_PrimitiveID without checking support for geometry shaders, please consider fixing the application. If you need (a subset of) geometry shader functionality, please consider using lavapipe (part of the Mesa project) which is, unlike SwiftShader, actively maintained and is more feature rich.",
+      "parentUuid": "c1007b31_814d531b",
+      "revId": "f164a898fcd887979df461bc9fa74216290f5bc0",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
     }
   ]
 }
