@@ -70,6 +70,41 @@
       "parentUuid": "3620fe92_6ae5975f",
       "revId": "f164a898fcd887979df461bc9fa74216290f5bc0",
       "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "43bcd27e_9703eddb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4312742
+      },
+      "writtenOn": "2025-08-25T15:11:46Z",
+      "side": 1,
+      "message": "I wasn’t aware of the maintenance mode.\n\nNo, I’m not affiliated. I’ll think about it, but most likely I won’t be doing the extensions, etc.\n\nGot it, thanks! Should I mark this change as Abandoned?",
+      "parentUuid": "9b5f9a12_6058a131",
+      "revId": "f164a898fcd887979df461bc9fa74216290f5bc0",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5f65e88c_35e07dcf",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4312742
+      },
+      "writtenOn": "2025-08-25T15:11:46Z",
+      "side": 1,
+      "message": "I wasn’t aware of the maintenance mode.\n\nNo, I’m not affiliated. I’ll think about it, but most likely I won’t be doing the extensions, etc.\n\nGot it, thanks! Should I mark this change as Abandoned?",
+      "revId": "f164a898fcd887979df461bc9fa74216290f5bc0",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
     }
   ]
 }
