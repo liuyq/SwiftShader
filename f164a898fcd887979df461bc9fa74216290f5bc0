@@ -34,6 +34,24 @@
       "parentUuid": "c1007b31_814d531b",
       "revId": "f164a898fcd887979df461bc9fa74216290f5bc0",
       "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3620fe92_6ae5975f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4312742
+      },
+      "writtenOn": "2025-08-25T14:45:33Z",
+      "side": 1,
+      "message": "To clarify: this patch does not enable geometry shaders. It only makes gl_PrimitiveID in fragment shaders deterministic and silences the warning about the geometry flag in fragment shader (due to gl_PrimitiveID). Properly written applications that actually use a geometry stage will still fail as before (I tested SaschaWillems\u0027 geometryshader - it prints an error - https://github.com/SaschaWillems/Vulkan/blob/36552a28d671368c966af0587cfdbec0bca704e1/examples/geometryshader/geometryshader.cpp#L64 ). So IMHO this patch does not make SwiftShader non-conformant.\n\nWhy this helps: the face index is otherwise unobtainable from fragment shader (only with x3 larger VRAM footprint, with duplicated vertices on a per-triangle basis) and is very useful (e.g., deferred rendering, or photogrammetry workloads where we need to estimate per-triangle per-image projection resolution). On macOS, with MoltenVK (which translates Vulkan to the Metal API) there’s no geometry shader support either, yet using gl_PrimitiveID from a fragment shader works in practice, so we ignore GS availability on that platform and use gl_PrimitiveID.\n\nIf this still feels out of scope, no worries—we can still use SwiftShader with a custom patch. I just wanted to propose it since it mirrors the MoltenVK precedent and can be useful to other people :)",
+      "parentUuid": "d7ec23d0_e67a2cdc",
+      "revId": "f164a898fcd887979df461bc9fa74216290f5bc0",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
     }
   ]
 }
