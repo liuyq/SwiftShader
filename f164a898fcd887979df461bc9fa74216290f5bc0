@@ -52,6 +52,24 @@
       "parentUuid": "d7ec23d0_e67a2cdc",
       "revId": "f164a898fcd887979df461bc9fa74216290f5bc0",
       "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9b5f9a12_6058a131",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46365
+      },
+      "writtenOn": "2025-08-25T15:00:17Z",
+      "side": 1,
+      "message": "Ah, thanks for the clarification. The patch is probably not problematic then. However, I think the right way to fix this is a little different. Especially now that two projects have hit this limitation, I suggest you to:\n\n1. Write a simple SPIR-V extension and land it through https://github.com/KhronosGroup/SPIRV-Registry/pulls\n2. Write an even simpler Vulkan extension that exposes the SPIR-V extension through https://github.com/KhronosGroup/Vulkan-Docs/pulls\n3. Either implement CTS in https://github.com/KhronosGroup/VK-GL-CTS/pulls and validation layer support in https://github.com/KhronosGroup/Vulkan-ValidationLayers/pulls, or ask for help and hope someone is willing to fund it.\n\nIf you are affiliated with a company that can fund parts of this work it\u0027s easy. If you are affiliated with Khronos, please use internal git repos instead of the public ones. This may sound like a long and arduous task, but in reality it\u0027s just long. Ultimately, you\u0027ll be doing things the right way. This patch could then land as an implementation of said extensions.\n\nYour alternatives would be to:\n\n* Add a request for such an extension here https://github.com/KhronosGroup/Vulkan-Docs/issues and hope one of the vendors pick it up. I wouldn\u0027t rely on this though\n* Use lavapipe which supports geometry shaders\n\nTo be honest, given the current status of SwiftShader (which is in maintenance mode), I think the latter is a better option for you.",
+      "parentUuid": "3620fe92_6ae5975f",
+      "revId": "f164a898fcd887979df461bc9fa74216290f5bc0",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
     }
   ]
 }
