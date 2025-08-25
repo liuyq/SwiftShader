@@ -123,6 +123,23 @@
       "parentUuid": "43bcd27e_9703eddb",
       "revId": "f164a898fcd887979df461bc9fa74216290f5bc0",
       "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "893e2d34_e0970799",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4312742
+      },
+      "writtenOn": "2025-08-25T15:27:25Z",
+      "side": 1,
+      "message": "No problems! Thank you very much—especially for the step-by-step advice on the extensions. I might still go down that path out of curiosity; if not, I’ll open an issue in Vulkan-Docs :)",
+      "revId": "f164a898fcd887979df461bc9fa74216290f5bc0",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
     }
   ]
 }
