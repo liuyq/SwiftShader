@@ -105,6 +105,24 @@
       "message": "I wasn’t aware of the maintenance mode.\n\nNo, I’m not affiliated. I’ll think about it, but most likely I won’t be doing the extensions, etc.\n\nGot it, thanks! Should I mark this change as Abandoned?",
       "revId": "f164a898fcd887979df461bc9fa74216290f5bc0",
       "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b6d26882_a0a235f6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46365
+      },
+      "writtenOn": "2025-08-25T15:17:17Z",
+      "side": 1,
+      "message": "Sure, and sorry about the disappointing outcome. You might as well file an issue at https://github.com/KhronosGroup/Vulkan-Docs/issues and make a case for why gl_PrimitiveID is useful without geometry shaders. Some folks are interested in MoltenVk and they might get motivated enough to take on the task.",
+      "parentUuid": "43bcd27e_9703eddb",
+      "revId": "f164a898fcd887979df461bc9fa74216290f5bc0",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
     }
   ]
 }
