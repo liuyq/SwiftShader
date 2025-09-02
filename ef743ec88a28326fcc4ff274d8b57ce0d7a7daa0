@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "004ff10d_d1fb8f29",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 16
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 6650
+      },
+      "writtenOn": "2025-09-02T11:50:22Z",
+      "side": 1,
+      "message": "Shabi, PTAL.",
+      "revId": "ef743ec88a28326fcc4ff274d8b57ce0d7a7daa0",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    }
+  ]
+}
