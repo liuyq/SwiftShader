@@ -257,7 +257,8 @@ public:
   /// Clone another list.
   template <class Cloner> void cloneFrom(const iplist_impl &L2, Cloner clone) {
     clear();
-    for (const_reference V : L2)
+    // ???005-JULIACHECK(PASS)
+    for (const const_reference& V : L2)
       push_back(clone(V));
   }
 
