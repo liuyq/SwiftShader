@@ -16,6 +16,24 @@
       "message": "What\u0027s the status of this?",
       "revId": "a0aa6ac4d99e86f718a07fae6fe5108a5dc36444",
       "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "48616123_8b0f67d3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46365
+      },
+      "writtenOn": "2025-09-07T15:16:25Z",
+      "side": 1,
+      "message": "It needs another LGTM from @geofflang@chromium.org, that was lost after a rebase",
+      "parentUuid": "ea50199c_6d23cdae",
+      "revId": "a0aa6ac4d99e86f718a07fae6fe5108a5dc36444",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
     }
   ]
 }
