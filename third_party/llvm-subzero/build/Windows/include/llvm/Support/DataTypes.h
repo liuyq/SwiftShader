@@ -60,6 +60,7 @@
 
 #ifdef HAVE_INTTYPES_H
 #include <inttypes.h>
+#else
 #endif
 
 #ifdef HAVE_STDINT_H
@@ -94,6 +95,7 @@ typedef u_int64_t uint64_t;
 #else /* _MSC_VER */
 /* Visual C++ doesn't provide standard integer headers, but it does provide
    built-in data types. */
+#include <inttypes.h>
 #include <stddef.h>
 #include <stdint.h>
 #include <stdlib.h>
