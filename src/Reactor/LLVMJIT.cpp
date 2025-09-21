@@ -83,6 +83,15 @@ using LLVMOptLevel = llvm::CodeGenOpt::Level;
 using LLVMOptLevel = llvm::CodeGenOptLevel;
 #endif
 
+
+#if LLVM_VERSION_MAJOR >= 20  // https://github.com/llvm/llvm-project/commit/dc11c0601577afb8f67513d041ee25dabe3555b9
+#include "llvm/ExecutionEngine/Orc/AbsoluteSymbols.h"
+#endif
+
+#if LLVM_VERSION_MAJOR >= 21 // https://github.com/llvm/llvm-project/commit/0faa181434cf959110651fe974bef31e7390eba8
+#include "llvm/ExecutionEngine/Orc/SelfExecutorProcessControl.h"
+#endif
+
 #ifdef _MSC_VER
     __pragma(warning(pop))
 #endif
@@ -231,8 +240,13 @@ JITGlobals *JITGlobals::get()
 
 		// Retrieve host CPU name and sub-target features and add them to builder.
 		// Relocation model, code model and codegen opt level are kept to default values.
+#if LLVM_VERSION_MAJOR >= 19
+		llvm::StringMap<bool> cpuFeatures= llvm::sys::getHostCPUFeatures();
+		bool ok = true;
+#else
 		llvm::StringMap<bool> cpuFeatures;
 		bool ok = llvm::sys::getHostCPUFeatures(cpuFeatures);
+#endif
 
 #if defined(__i386__) || defined(__x86_64__) || \
     (defined(__linux__) && (defined(__arm__) || defined(__aarch64__)))
@@ -808,7 +822,11 @@ public:
 	    , session(std::move(Unwrap(llvm::orc::SelfExecutorProcessControl::Create())))
 #endif
 #if USE_LEGACY_OBJECT_LINKING_LAYER
-	    , objectLayer(session, [this]() {
+	    , objectLayer(session, [this](
+#if LLVM_VERSION_MAJOR >= 21 // https://github.com/llvm/llvm-project/commit/cd585864c0bbbd74ed2a2b1ccc191eed4d1c8f90
+			const llvm::MemoryBuffer &
+#endif
+		) {
 		    return std::make_unique<llvm::SectionMemoryManager>(&memoryMapper);
 	    })
 #else
@@ -947,7 +965,15 @@ JITBuilder::JITBuilder()
     , module(new llvm::Module("", *context))
     , builder(new llvm::IRBuilder<>(*context))
 {
-	module->setTargetTriple(LLVM_DEFAULT_TARGET_TRIPLE);
+	module->setTargetTriple(
+#if LLVM_VERSION_MAJOR >= 21 // https://github.com/llvm/llvm-project/commit/979c275097a642e9b96c6b0a12f013c831af3a6e
+		llvm::Triple(
+#endif
+			LLVM_DEFAULT_TARGET_TRIPLE
+#if LLVM_VERSION_MAJOR >= 21
+		)
+#endif
+	);
 	module->setDataLayout(JITGlobals::get()->getDataLayout());
 
 	msanInstrumentation = getPragmaState(MemorySanitizerInstrumentation);
