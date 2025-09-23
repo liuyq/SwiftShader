@@ -16,6 +16,23 @@
       "message": "Shabi, PTAL.",
       "revId": "a2143eeef0a77a185a1081c51edf41c0860f2556",
       "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "259c785f_78b4b116",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 14
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 6650
+      },
+      "writtenOn": "2025-09-23T15:31:55Z",
+      "side": 1,
+      "message": "Thanks!",
+      "revId": "a2143eeef0a77a185a1081c51edf41c0860f2556",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
     }
   ]
 }
