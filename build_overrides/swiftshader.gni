@@ -17,3 +17,6 @@ swiftshader_standalone = true
 
 # Path to SwiftShader
 swiftshader_dir = "//"
+
+# include the astc encoder sources from ARM
+swiftshader_enable_astc = true
