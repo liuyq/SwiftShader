@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "84c2e645_5e4c8ede",
+        "filename": "build_overrides/swiftshader.gni",
+        "patchSetId": 3
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 5315
+      },
+      "writtenOn": "2025-10-14T13:44:10Z",
+      "side": 1,
+      "message": "I think the correct place to put this is `src/swiftshader.gni`. Otherwise all integrators of SwiftShader will get gn errors about missing variables when it rolls.",
+      "range": {
+        "startLine": 20,
+        "startChar": 0,
+        "endLine": 22,
+        "endChar": 30
+      },
+      "revId": "ad4e9ce1c672805be419f875bb39b6236ed4c5dc",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    }
+  ]
+}
