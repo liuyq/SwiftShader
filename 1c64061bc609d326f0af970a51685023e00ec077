@@ -34,6 +34,24 @@
       "parentUuid": "5c8f746c_b56228a0",
       "revId": "1c64061bc609d326f0af970a51685023e00ec077",
       "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "26a68ae6_59b2be93",
+        "filename": ".vscode/c_cpp_properties.json",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3817690
+      },
+      "writtenOn": "2025-10-15T09:31:07Z",
+      "side": 1,
+      "message": "SG, just thought I\u0027d ask. Re-reading what I wrote last night, it also doesn\u0027t make a whole lot of sense. If we start building with C++23, people can introduce usage of C++23 features, and then the code won\u0027t compile if you lower CMAKE_CXX_STANDARD",
+      "parentUuid": "faf424d9_12daa766",
+      "revId": "1c64061bc609d326f0af970a51685023e00ec077",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
     }
   ]
 }
