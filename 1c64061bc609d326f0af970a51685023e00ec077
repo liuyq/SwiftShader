@@ -16,6 +16,24 @@
       "message": "Do you see any drawback in landing this? I\u0027m not familiar with Cmake but I imagine there\u0027s still a way to override CMAKE_CXX_STANDARD from the CLI if folks wish to compile with an older version?",
       "revId": "1c64061bc609d326f0af970a51685023e00ec077",
       "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "faf424d9_12daa766",
+        "filename": ".vscode/c_cpp_properties.json",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 5065
+      },
+      "writtenOn": "2025-10-15T07:48:47Z",
+      "side": 1,
+      "message": "I don\u0027t think that we should land this unfortunately because we still want to support C++17. AFAIK changes in the `Android.bp` and `CMakeLists.txt` will require a C++23 capable compiler, which is not a requirement that we should add for compiling Swiftshader (we\u0027re not sure where it is used exactly and it is maintenance mode so we\u0027d rather avoid the effort to figure that out)",
+      "parentUuid": "5c8f746c_b56228a0",
+      "revId": "1c64061bc609d326f0af970a51685023e00ec077",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
     }
   ]
 }
