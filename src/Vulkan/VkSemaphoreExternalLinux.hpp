@@ -17,6 +17,7 @@
 
 #include "System/Linux/MemFd.hpp"
 #include "System/Memory.hpp"
+#include "marl/mutex.h"
 
 #include <errno.h>
 #include <pthread.h>
@@ -142,9 +143,13 @@ public:
 		const size_t size = sw::memoryPageSize();
 		// To be exportable, the PosixSemaphore must be stored in a shared
 		// memory region.
-		static int counter = 0;
 		char name[40];
-		snprintf(name, sizeof(name), "SwiftShader.Semaphore.%d", ++counter);
+		{
+			static marl::mutex mutex;
+			marl::lock lock(mutex);
+			static int counter = 0;
+			snprintf(name, sizeof(name), "SwiftShader.Semaphore.%d", ++counter);
+		}
 		if(!memfd.allocate(name, size))
 		{
 			TRACE("memfd.allocate() returned %s", strerror(errno));
