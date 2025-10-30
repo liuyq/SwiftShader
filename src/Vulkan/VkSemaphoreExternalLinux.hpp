@@ -142,9 +142,8 @@ public:
 		const size_t size = sw::memoryPageSize();
 		// To be exportable, the PosixSemaphore must be stored in a shared
 		// memory region.
-		static int counter = 0;
 		char name[40];
-		snprintf(name, sizeof(name), "SwiftShader.Semaphore.%d", ++counter);
+		snprintf(name, sizeof(name), "SwiftShader.Semaphore.%p", this);
 		if(!memfd.allocate(name, size))
 		{
 			TRACE("memfd.allocate() returned %s", strerror(errno));
