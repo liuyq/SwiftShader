@@ -103,6 +103,24 @@
       "parentUuid": "33317403_05a23508",
       "revId": "aadac0c80a284834764f87865e0c9d3c11eb6a97",
       "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f49058c2_eb14f8ed",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4447715
+      },
+      "writtenOn": "2025-10-31T19:22:32Z",
+      "side": 1,
+      "message": "Still has a pretty massive increase in runtime in certain situations.\n\nSince this counter only seems to be used to ensure a unique name when calling `memfd.allocate()` and (AFAICT) this name only needs to be unique for the lifetime of the object, I think we may be able to work around this without additional synchronization by using the memory address of the object itself as the unique identifier instead of a static counter.\n\nWill give it a try to ensure that still fixes the issue.",
+      "parentUuid": "7208471f_48cd03a5",
+      "revId": "aadac0c80a284834764f87865e0c9d3c11eb6a97",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
     }
   ]
 }
