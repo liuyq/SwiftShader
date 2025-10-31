@@ -85,6 +85,24 @@
       "parentUuid": "c7280f26_9b8a074b",
       "revId": "aadac0c80a284834764f87865e0c9d3c11eb6a97",
       "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7208471f_48cd03a5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4447715
+      },
+      "writtenOn": "2025-10-31T18:37:27Z",
+      "side": 1,
+      "message": "Done, still fixes the issue as we would expect.",
+      "parentUuid": "33317403_05a23508",
+      "revId": "aadac0c80a284834764f87865e0c9d3c11eb6a97",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
     }
   ]
 }
