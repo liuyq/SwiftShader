@@ -67,6 +67,24 @@
       "message": "I\u0027m concerned with the `Test duration changes` reported by Regres.\nWDYT about:\n```\nstatic std::atomic\u003cint\u003e counter \u003d 0;\n```",
       "revId": "aadac0c80a284834764f87865e0c9d3c11eb6a97",
       "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "85b71709_9d2e8436",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 6650
+      },
+      "writtenOn": "2025-10-31T17:38:11Z",
+      "side": 1,
+      "message": "I can see some logs locally, but not all of them.\nI think we can ignore these crashes, these seem to be flaky tests, e.g.: https://swiftshader-review.googlesource.com/c/SwiftShader/+/76628/22/tests/regres/testlists/vk-master-CRASH.txt",
+      "parentUuid": "c7280f26_9b8a074b",
+      "revId": "aadac0c80a284834764f87865e0c9d3c11eb6a97",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
     }
   ]
 }
