@@ -50,6 +50,23 @@
       "message": "Is there a way to see more complete logs about the reported failures? The trybots look fine, but ~100 new crashes seems legitimate.",
       "revId": "aadac0c80a284834764f87865e0c9d3c11eb6a97",
       "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "33317403_05a23508",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 6650
+      },
+      "writtenOn": "2025-10-31T17:36:35Z",
+      "side": 1,
+      "message": "I\u0027m concerned with the `Test duration changes` reported by Regres.\nWDYT about:\n```\nstatic std::atomic\u003cint\u003e counter \u003d 0;\n```",
+      "revId": "aadac0c80a284834764f87865e0c9d3c11eb6a97",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
     }
   ]
 }
