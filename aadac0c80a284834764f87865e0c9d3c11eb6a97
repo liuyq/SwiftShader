@@ -139,6 +139,24 @@
       "parentUuid": "f49058c2_eb14f8ed",
       "revId": "aadac0c80a284834764f87865e0c9d3c11eb6a97",
       "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2008d311_5b80c5f3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 6650
+      },
+      "writtenOn": "2025-10-31T20:16:52Z",
+      "side": 1,
+      "message": "I only see a modification to commit message in PS4, the code seems to be still using atomic.",
+      "parentUuid": "45804121_610c7774",
+      "revId": "aadac0c80a284834764f87865e0c9d3c11eb6a97",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
     }
   ]
 }
