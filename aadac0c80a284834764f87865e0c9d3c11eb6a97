@@ -157,6 +157,24 @@
       "parentUuid": "45804121_610c7774",
       "revId": "aadac0c80a284834764f87865e0c9d3c11eb6a97",
       "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "312936d1_a3fa1b0b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4447715
+      },
+      "writtenOn": "2025-10-31T20:18:11Z",
+      "side": 1,
+      "message": "Huh, I swear I uploaded the patch to use the pointer.\n\nThe pointer also fixes the issue caught by TSAN so I\u0027d be interested to see if it manages to do so without affecting test runtimes.",
+      "parentUuid": "2008d311_5b80c5f3",
+      "revId": "aadac0c80a284834764f87865e0c9d3c11eb6a97",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
     }
   ]
 }
