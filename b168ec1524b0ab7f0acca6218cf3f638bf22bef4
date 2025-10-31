@@ -46,6 +46,30 @@
       },
       "revId": "b168ec1524b0ab7f0acca6218cf3f638bf22bef4",
       "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "29bbbf9e_7d3a044a",
+        "filename": "src/Vulkan/VkSemaphoreExternalLinux.hpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 146,
+      "author": {
+        "id": 4447715
+      },
+      "writtenOn": "2025-10-31T20:39:44Z",
+      "side": 1,
+      "message": "\u003e New objects can be allocated at the same address a deleted object used to occupy\n\nThe destructor calls `unmapRegion`, which calls `memfd.unmap()` and `memfd.close()`, so my understanding is that it\u0027s okay for the same name to be used as long as there aren\u0027t multiple objects using the same name at the same time (which shouldn\u0027t be the case AFAICT). This is all just educated guesses on my end, though.\n\nAs for the length issue, that can be avoided by increasing the size of name. 40 characters seems like it\u0027s already arbitrary, although maybe it\u0027s a hard limit of `memfd.allocate` ?",
+      "parentUuid": "2024de92_dedadcb9",
+      "range": {
+        "startLine": 146,
+        "startChar": 59,
+        "endLine": 146,
+        "endChar": 63
+      },
+      "revId": "b168ec1524b0ab7f0acca6218cf3f638bf22bef4",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
     }
   ]
 }
