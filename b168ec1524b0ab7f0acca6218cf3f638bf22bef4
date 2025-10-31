@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2d68b7ef_6cb544bb",
+        "filename": "src/Vulkan/VkSemaphoreExternalLinux.hpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 146,
+      "author": {
+        "id": 6650
+      },
+      "writtenOn": "2025-10-31T20:24:44Z",
+      "side": 1,
+      "message": "New objects can be allocated at the same address a deleted object used to occupy, this can cause all sorts of trouble. I prefer the atomic variant.",
+      "range": {
+        "startLine": 146,
+        "startChar": 59,
+        "endLine": 146,
+        "endChar": 63
+      },
+      "revId": "b168ec1524b0ab7f0acca6218cf3f638bf22bef4",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    }
+  ]
+}
