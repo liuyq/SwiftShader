@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "081ed026_52915e38",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 101981
+      },
+      "writtenOn": "2025-11-03T13:31:05Z",
+      "side": 1,
+      "message": "PTAL. I split this out from https://swiftshader-review.googlesource.com/c/SwiftShader/+/75929.",
+      "revId": "2ae66ecf24176b3f48e2cde463c1632e2138b977",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    }
+  ]
+}
