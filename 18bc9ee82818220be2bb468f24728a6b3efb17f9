@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cfac9c25_342716cf",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4447715
+      },
+      "writtenOn": "2025-11-03T23:33:31Z",
+      "side": 1,
+      "message": "Once again for transparency, this is an AI-generated fix, but the explained root cause lines up with what I suspected the issue was from the TSAN stacks and it fixes the found issue.",
+      "revId": "18bc9ee82818220be2bb468f24728a6b3efb17f9",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    }
+  ]
+}
