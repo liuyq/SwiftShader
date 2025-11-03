@@ -67,25 +67,43 @@ public:
 		pthread_mutex_destroy(&mutex);
 	}
 
+	// Increment reference count. Returns true on success, false if the object
+	// is being destroyed.
+	bool tryAddRef()
+	{
+		// Don't allow ref count to be incremented from zero.
+		int current_ref_count = ref_count.load(std::memory_order_relaxed);
+		do
+		{
+			if(current_ref_count == 0)
+			{
+				return false;
+			}
+		} while(!ref_count.compare_exchange_weak(current_ref_count, current_ref_count + 1,
+		                                         std::memory_order_acq_rel,
+		                                         std::memory_order_relaxed));
+		return true;
+	}
+
 	// Increment reference count.
 	void addRef()
 	{
-		pthread_mutex_lock(&mutex);
-		ref_count++;
-		pthread_mutex_unlock(&mutex);
+		tryAddRef();
 	}
 
 	// Decrement reference count and returns true iff it reaches 0.
 	bool deref()
 	{
-		pthread_mutex_lock(&mutex);
-		bool result = (--ref_count == 0);
-		pthread_mutex_unlock(&mutex);
-		return result;
+		return ref_count.fetch_sub(1, std::memory_order_acq_rel) == 1;
 	}
 
 	void wait()
 	{
+		if(!tryAddRef())
+		{
+			return;
+		}
+
 		pthread_mutex_lock(&mutex);
 		while(!signaled)
 		{
@@ -96,6 +114,8 @@ public:
 		// unsignals that semaphore.
 		signaled = false;
 		pthread_mutex_unlock(&mutex);
+
+		deref();
 	}
 
 	// Just like wait() but never blocks. Returns true if the semaphore
@@ -104,6 +124,11 @@ public:
 	// where the semaphore is already signaled.
 	bool tryWait()
 	{
+		if(!tryAddRef())
+		{
+			return false;
+		}
+
 		pthread_mutex_lock(&mutex);
 		bool result = signaled;
 		if(result)
@@ -111,21 +136,31 @@ public:
 			signaled = false;
 		}
 		pthread_mutex_unlock(&mutex);
+
+		deref();
+
 		return result;
 	}
 
 	void signal()
 	{
+		if(!tryAddRef())
+		{
+			return;
+		}
+
 		pthread_mutex_lock(&mutex);
 		signaled = true;
 		pthread_cond_broadcast(&cond);
 		pthread_mutex_unlock(&mutex);
+
+		deref();
 	}
 
 private:
 	pthread_mutex_t mutex;
 	pthread_cond_t cond;
-	int ref_count = 1;
+	std::atomic<int> ref_count{ 1 };
 	bool signaled = false;
 };
 
