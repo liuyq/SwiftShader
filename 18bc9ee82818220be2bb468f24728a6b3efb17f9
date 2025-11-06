@@ -1,6 +1,29 @@
 {
   "comments": [
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "c1158cab_1500b89a",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 6650
+      },
+      "writtenOn": "2025-11-06T15:19:33Z",
+      "side": 1,
+      "message": "Now that Regres is operational, I looked at this CL, and I don\u0027t understand what the AI tried to accomplish here and how it\u0027s related to what TSAN detected.\nI\u0027ll need to debug and see what\u0027s going on.",
+      "range": {
+        "startLine": 11,
+        "startChar": 55,
+        "endLine": 12,
+        "endChar": 54
+      },
+      "revId": "18bc9ee82818220be2bb468f24728a6b3efb17f9",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "cfac9c25_342716cf",
