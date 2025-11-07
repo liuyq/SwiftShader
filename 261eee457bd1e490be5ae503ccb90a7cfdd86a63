@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2c1b9bc0_fac78aae",
+        "filename": "src/Vulkan/libVulkan.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 1531,
+      "author": {
+        "id": 46365
+      },
+      "writtenOn": "2025-11-07T00:37:52Z",
+      "side": 1,
+      "message": "Forgot to call this?\n\n```\n\tconst VkPhysicalDeviceMemoryProperties \u0026memoryProperties \u003d\n\t    vk::PhysicalDevice::GetMemoryProperties();\n```",
+      "revId": "261eee457bd1e490be5ae503ccb90a7cfdd86a63",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    }
+  ]
+}
