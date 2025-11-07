@@ -16,6 +16,24 @@
       "message": "Forgot to call this?\n\n```\n\tconst VkPhysicalDeviceMemoryProperties \u0026memoryProperties \u003d\n\t    vk::PhysicalDevice::GetMemoryProperties();\n```",
       "revId": "261eee457bd1e490be5ae503ccb90a7cfdd86a63",
       "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b2bad029_3ab0a3d0",
+        "filename": "src/Vulkan/libVulkan.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 1531,
+      "author": {
+        "id": 102361
+      },
+      "writtenOn": "2025-11-07T10:51:21Z",
+      "side": 1,
+      "message": "Indeed, I did! Fixed now, thanks. (I find build logs and presubmits a bit confusing in this gerrit)",
+      "parentUuid": "2c1b9bc0_fac78aae",
+      "revId": "261eee457bd1e490be5ae503ccb90a7cfdd86a63",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
     }
   ]
 }
