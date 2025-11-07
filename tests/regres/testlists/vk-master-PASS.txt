@@ -74590,6 +74590,7 @@ dEQP-VK.binding_model.descriptor_copy.graphics_uab.uniform_texel_buffer_array2
 dEQP-VK.binding_model.descriptor_copy.misc.copy_immutable_sampler_1_images
 dEQP-VK.binding_model.descriptor_copy.misc.copy_immutable_sampler_1_images_buffer_first
 dEQP-VK.binding_model.descriptor_copy.misc.copy_immutable_sampler_4_images
+dEQP-VK.binding_model.descriptor_copy.misc.copy_immutable_sampler_4_images_buffer_first
 dEQP-VK.binding_model.descriptor_update.empty_descriptor.uniform_buffer
 dEQP-VK.binding_model.descriptor_update.random.uniform_buffer_compute
 dEQP-VK.binding_model.descriptor_update.random.uniform_buffer_graphics
