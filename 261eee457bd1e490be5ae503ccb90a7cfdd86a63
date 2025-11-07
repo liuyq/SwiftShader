@@ -34,6 +34,24 @@
       "parentUuid": "2c1b9bc0_fac78aae",
       "revId": "261eee457bd1e490be5ae503ccb90a7cfdd86a63",
       "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f265b1ad_539f6717",
+        "filename": "src/Vulkan/libVulkan.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 1531,
+      "author": {
+        "id": 46365
+      },
+      "writtenOn": "2025-11-07T13:36:01Z",
+      "side": 1,
+      "message": "Yeah, it\u0027s hard to read. There are some failures but I think they are related to infra. CC @ynovikov@chromium.org",
+      "parentUuid": "b2bad029_3ab0a3d0",
+      "revId": "261eee457bd1e490be5ae503ccb90a7cfdd86a63",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
     }
   ]
 }

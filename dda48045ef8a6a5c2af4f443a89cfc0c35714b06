@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e7931f09_e127466a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46365
+      },
+      "writtenOn": "2025-11-07T13:36:01Z",
+      "side": 1,
+      "message": "There\u0027s a new deqp failure with this change, could you please take a look?\n\n```\n--- This change breaks 1 tests: ---\n  \u003e dEQP-VK.memory.external_memory_host.synchronization.synchronization - [NOT_SUPPORTED -\u003e FAIL]\n     compatibleHandleTypes does not include the host allocation bit at vktMemoryExternalMemoryHostTests.cpp:75\n```",
+      "revId": "dda48045ef8a6a5c2af4f443a89cfc0c35714b06",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    }
+  ]
+}
