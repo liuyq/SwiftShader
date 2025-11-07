@@ -52,6 +52,24 @@
       "parentUuid": "b2bad029_3ab0a3d0",
       "revId": "261eee457bd1e490be5ae503ccb90a7cfdd86a63",
       "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "21ce423e_f56f9a20",
+        "filename": "src/Vulkan/libVulkan.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 1531,
+      "author": {
+        "id": 6650
+      },
+      "writtenOn": "2025-11-07T16:07:35Z",
+      "side": 1,
+      "message": "You mean these?\nhttps://ci.chromium.org/ui/p/chromium/builders/try/builder-config-verifier/3380/overview\nhttps://ci.chromium.org/ui/p/chromium/builders/try/mac-builder-next/178/overview\nNo idea what added them to this CL.\nThey shouldn\u0027t block submission, I believe.\nDry running just in case.",
+      "parentUuid": "f265b1ad_539f6717",
+      "revId": "261eee457bd1e490be5ae503ccb90a7cfdd86a63",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
     }
   ]
 }
