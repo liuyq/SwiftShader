@@ -16,6 +16,24 @@
       "message": "There\u0027s a new deqp failure with this change, could you please take a look?\n\n```\n--- This change breaks 1 tests: ---\n  \u003e dEQP-VK.memory.external_memory_host.synchronization.synchronization - [NOT_SUPPORTED -\u003e FAIL]\n     compatibleHandleTypes does not include the host allocation bit at vktMemoryExternalMemoryHostTests.cpp:75\n```",
       "revId": "dda48045ef8a6a5c2af4f443a89cfc0c35714b06",
       "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "08d46e47_cef73d0a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 102361
+      },
+      "writtenOn": "2025-11-10T12:29:15Z",
+      "side": 1,
+      "message": "Ah, my test over the emulator didn\u0027t hit this one, but sounds like maybe this change should have set the supported bits to zero instead and once all tests are passing we can call it supported. Once I have time, I\u0027ll check if I can fix the test easily (looks like there is a condition handling missing), will keep this under WIP until then.",
+      "parentUuid": "e7931f09_e127466a",
+      "revId": "dda48045ef8a6a5c2af4f443a89cfc0c35714b06",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
     }
   ]
 }
