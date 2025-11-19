@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4a515356_3e018340",
+        "filename": "src/Vulkan/VkSemaphoreExternalLinux.hpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 73,
+      "author": {
+        "id": 6650
+      },
+      "writtenOn": "2025-11-19T16:44:30Z",
+      "side": 0,
+      "message": "Investigated this more, the failure is that `mutex` here is not initialized.\nThis is because in `vkImportSemaphoreFdKHR()` flow `SharedSemaphore` object itself might be not initialized here https://source.chromium.org/chromium/chromium/src/+/main:third_party/swiftshader/src/Vulkan/VkSemaphoreExternalLinux.hpp;l\u003d230;drc\u003d78bd63326c0a2489e6b016140aa4d84014af077a.\nAI\u0027s solution is to switch from using `mutex` to guard `ref_count` to using `std::atomic`, which works around uninitialized `mutex`.\nBut:\n1. `mutex` is still used in other places and they are now not exclusive with `addRef` and `deref`\n2. `SharedSemaphore` object itself can still be uninitialized.\n\nI will need to investigate more to find a better solution.",
+      "range": {
+        "startLine": 73,
+        "startChar": 2,
+        "endLine": 73,
+        "endChar": 29
+      },
+      "revId": "7ae85e6f6694ba7b1801d7bf1801b7fbcdb38925",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    }
+  ]
+}
