@@ -75161,12 +75161,9 @@ dEQP-VK.binding_model.buffer_device_address.set3.depth3.basessbo.convertuvec2.no
 dEQP-VK.binding_model.buffer_device_address.set3.depth3.basessbo.convertuvec2.nostore.multi.scalar.frag
 dEQP-VK.binding_model.buffer_device_address.set3.depth3.basessbo.convertuvec2.nostore.multi.scalar.vert
 dEQP-VK.binding_model.buffer_device_address.set3.depth3.basessbo.convertuvec2.nostore.multi.std140.comp
-dEQP-VK.binding_model.buffer_device_address.set3.depth3.basessbo.convertuvec2.nostore.multi.std140.frag
 dEQP-VK.binding_model.buffer_device_address.set3.depth3.basessbo.convertuvec2.nostore.multi.std140.vert
-dEQP-VK.binding_model.buffer_device_address.set3.depth3.basessbo.convertuvec2.nostore.single.scalar.comp
 dEQP-VK.binding_model.buffer_device_address.set3.depth3.basessbo.convertuvec2.nostore.single.scalar.comp_offset_nonzero
 dEQP-VK.binding_model.buffer_device_address.set3.depth3.basessbo.convertuvec2.nostore.single.scalar.frag
-dEQP-VK.binding_model.buffer_device_address.set3.depth3.basessbo.convertuvec2.nostore.single.scalar.frag_offset_nonzero
 dEQP-VK.binding_model.buffer_device_address.set3.depth3.basessbo.convertuvec2.nostore.single.scalar.vert
 dEQP-VK.binding_model.buffer_device_address.set3.depth3.basessbo.convertuvec2.nostore.single.scalar.vert_offset_nonzero
 dEQP-VK.binding_model.buffer_device_address.set3.depth3.basessbo.convertuvec2.nostore.single.std140.comp
@@ -77667,6 +77664,7 @@ dEQP-VK.binding_model.dynamic_offset.two_pipelines_different_sets
 dEQP-VK.binding_model.dynamic_offset.two_pipelines_pc_first
 dEQP-VK.binding_model.dynamic_offset.two_pipelines_pc_first_different_sets
 dEQP-VK.binding_model.dynamic_offset.two_pipelines_pc_first_single_layout
+dEQP-VK.binding_model.dynamic_offset.two_pipelines_separate_offsets
 dEQP-VK.binding_model.dynamic_offset.two_pipelines_separate_offsets_different_sets
 dEQP-VK.binding_model.dynamic_offset.two_pipelines_separate_offsets_pc_first
 dEQP-VK.binding_model.dynamic_offset.two_pipelines_separate_offsets_pc_first_different_sets
