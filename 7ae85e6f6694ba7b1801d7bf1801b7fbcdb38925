@@ -46,6 +46,30 @@
       },
       "revId": "7ae85e6f6694ba7b1801d7bf1801b7fbcdb38925",
       "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "515fe8cc_7efe2283",
+        "filename": "src/Vulkan/VkSemaphoreExternalLinux.hpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 73,
+      "author": {
+        "id": 4447715
+      },
+      "writtenOn": "2025-11-20T18:46:53Z",
+      "side": 0,
+      "message": "\u003e But per may understanding, there is no need to fix this race.\n\nI\u0027m not aware of a way to tell TSAN to ignore a certain race condition it finds. So, while it may not be needed from SwiftShader\u0027s perspective, if we want to run TSAN tests on SwiftShader, I think it will still be necessary.",
+      "parentUuid": "5f73563b_5a3fd5b3",
+      "range": {
+        "startLine": 73,
+        "startChar": 2,
+        "endLine": 73,
+        "endChar": 29
+      },
+      "revId": "7ae85e6f6694ba7b1801d7bf1801b7fbcdb38925",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
     }
   ]
 }
