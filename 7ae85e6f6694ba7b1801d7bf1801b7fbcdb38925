@@ -22,6 +22,30 @@
       },
       "revId": "7ae85e6f6694ba7b1801d7bf1801b7fbcdb38925",
       "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5f73563b_5a3fd5b3",
+        "filename": "src/Vulkan/VkSemaphoreExternalLinux.hpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 73,
+      "author": {
+        "id": 6650
+      },
+      "writtenOn": "2025-11-20T18:22:24Z",
+      "side": 0,
+      "message": "OK, I understand what the problem is.\nSwiftShader says here https://source.chromium.org/chromium/chromium/src/+/main:third_party/swiftshader/src/Vulkan/VkSemaphoreExternalLinux.hpp;l\u003d37;drc\u003d7ae85e6f6694ba7b1801d7bf1801b7fbcdb38925\nthat it doesn\u0027t support VK_EXTERNAL_SEMAPHORE_HANDLE_TYPE_SYNC_FD_BIT, essentially meaning that it only supports importing FDs that SwiftShader itself has created and exported, i.e. only using VK_EXTERNAL_SEMAPHORE_HANDLE_TYPE_OPAQUE_FD_BIT.\nThis is why it doesn\u0027t initialize `SharedSemaphore` in `vkImportSemaphoreFdKHR()` flow.\n\nNow I need to see how Dawn uses vkImportSemaphoreFdKHR() and whether SwiftShader properly says it doesn\u0027t support SyncFd.\nBut per may understanding, there is no need to fix this race.",
+      "parentUuid": "4a515356_3e018340",
+      "range": {
+        "startLine": 73,
+        "startChar": 2,
+        "endLine": 73,
+        "endChar": 29
+      },
+      "revId": "7ae85e6f6694ba7b1801d7bf1801b7fbcdb38925",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
     }
   ]
 }
