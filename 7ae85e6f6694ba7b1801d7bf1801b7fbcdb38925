@@ -70,6 +70,30 @@
       },
       "revId": "7ae85e6f6694ba7b1801d7bf1801b7fbcdb38925",
       "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b66d2878_903a1d4e",
+        "filename": "src/Vulkan/VkSemaphoreExternalLinux.hpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 73,
+      "author": {
+        "id": 6650
+      },
+      "writtenOn": "2025-11-25T17:55:08Z",
+      "side": 0,
+      "message": "Upon further investigation, I and ThreadSanitizer were wrong about `mutex` not being initialized.\nDawn does use `VK_EXTERNAL_SEMAPHORE_HANDLE_TYPE_OPAQUE_FD_BIT` properly.\nWhat happens is that the same `SharedSemaphore` object is mapped into different virtual addresses during `vkGetSemaphoreFdKHR()` and `vkImportSemaphoreFdKHR()`.\nSo, synchronization via `SharedSemaphore::mutex` works because it is in the same physical memory. (At least Gemini thinks it does because of how pthread_mutex_lock() is implemented via futex() on Linux).\nI think we should abandon this.",
+      "parentUuid": "515fe8cc_7efe2283",
+      "range": {
+        "startLine": 73,
+        "startChar": 2,
+        "endLine": 73,
+        "endChar": 29
+      },
+      "revId": "7ae85e6f6694ba7b1801d7bf1801b7fbcdb38925",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
     }
   ]
 }
