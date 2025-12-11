@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a5847a44_60f9cc9f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4369041
+      },
+      "writtenOn": "2025-12-11T11:18:59Z",
+      "side": 1,
+      "message": "This change is outdated as I don\u0027t know how to use Gerrit...\n\nSee https://swiftshader-review.googlesource.com/c/SwiftShader/+/76568 for the active changeset",
+      "revId": "8c1fd1b11770f684edf9c5ee5432916c96b8dd2a",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    }
+  ]
+}
