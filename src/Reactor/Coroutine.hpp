@@ -165,7 +165,13 @@ Coroutine<Return(Arguments...)>::Coroutine()
 		}
 	}
 
+#ifdef __loongarch64
+	std::vector<SignExtension> argExts;
+	((!std::is_same_v<Arguments, Void> ? argExts.push_back(TypeExtensionTraits<Arguments>::extension) : void()), ...);
+	Nucleus::createCoroutine(CToReactorT<Return>::type(), arguments, argExts);
+#else
 	Nucleus::createCoroutine(CToReactorT<Return>::type(), arguments);
+#endif
 }
 
 template<typename Return, typename... Arguments>

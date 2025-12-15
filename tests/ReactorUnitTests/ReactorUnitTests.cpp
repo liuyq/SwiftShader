@@ -4152,6 +4152,32 @@ TEST(ReactorUnitTests, EmitAsm)
 }
 #endif
 
+#ifdef __loongarch64
+TEST(ReactorUnitTests, DivArgSignExt)
+{
+	struct Class
+	{
+		static int Func(int a, int b)
+		{
+			return a / b;
+		}
+	};
+
+	{
+		FunctionT<int()> function;
+		{
+			auto res = Call(Class::Func, 2, -1);
+			Return(res);
+		}
+
+		auto routine = function(testName().c_str());
+
+		int res = routine();
+		EXPECT_EQ(res, -2);
+	}
+}
+#endif
+
 ////////////////////////////////
 // Trait compile time checks. //
 ////////////////////////////////

@@ -491,7 +491,12 @@ static size_t typeSize(Type *type)
 	}
 }
 
+#ifdef __loongarch64
+static llvm::Function *createFunction(const char *name, llvm::Type *retTy, const std::vector<llvm::Type *> &params,
+			SignExtension retExt, const std::vector<SignExtension> &paramExts)
+#else
 static llvm::Function *createFunction(const char *name, llvm::Type *retTy, const std::vector<llvm::Type *> &params)
+#endif
 {
 	llvm::FunctionType *functionType = llvm::FunctionType::get(retTy, params, false);
 	auto func = llvm::Function::Create(functionType, llvm::GlobalValue::InternalLinkage, name, jit->module.get());
@@ -499,6 +504,40 @@ static llvm::Function *createFunction(const char *name, llvm::Type *retTy, const
 	func->setLinkage(llvm::GlobalValue::ExternalLinkage);
 	func->setDoesNotThrow();
 	func->setCallingConv(llvm::CallingConv::C);
+
+#ifdef __loongarch64
+	// LoongArch psABI says: When passed in registers as subroutine arguments or return values,
+	// the unsigned integral objects are zero-extended, and the signed integer data types are
+	// sign-extended if the containing register is larger in size. One exception to the above
+	// rule is that in the LP64 data model, unsigned words, such as those representing unsigned
+	// int in C, are stored in general-purpose registers as proper sign extensions of their
+	// 32-bit values.
+	switch (retExt)
+	{
+		case rr::SignExtension::SignExt:
+			func->addRetAttr(llvm::Attribute::SExt);
+			break;
+		case rr::SignExtension::ZeroExt:
+			func->addRetAttr(llvm::Attribute::ZExt);
+			break;
+		default:
+			break;
+	}
+	for (size_t i = 0; i < paramExts.size(); ++i)
+	{
+		switch (paramExts[i])
+		{
+			case rr::SignExtension::SignExt:
+				func->addParamAttr(i, llvm::Attribute::SExt);
+				break;
+			case rr::SignExtension::ZeroExt:
+				func->addParamAttr(i, llvm::Attribute::ZExt);
+				break;
+			default:
+				break;
+		}
+	}
+#endif
 
 	if(__has_feature(address_sanitizer))
 	{
@@ -656,9 +695,17 @@ void Nucleus::setInsertBlock(BasicBlock *basicBlock)
 	jit->builder->SetInsertPoint(B(basicBlock));
 }
 
+#ifdef __loongarch64
+void Nucleus::createFunction(Type *ReturnType, const std::vector<Type *> &Params, SignExtension RetExt, const std::vector<SignExtension> &ParamExts)
+#else
 void Nucleus::createFunction(Type *ReturnType, const std::vector<Type *> &Params)
+#endif
 {
+#ifdef __loongarch64
+	jit->function = rr::createFunction("", T(ReturnType), T(Params), RetExt, ParamExts);
+#else
 	jit->function = rr::createFunction("", T(ReturnType), T(Params));
+#endif
 
 #ifdef ENABLE_RR_DEBUG_INFO
 	jit->debugInfo = std::make_unique<DebugInfo>(jit->builder.get(), jit->context.get(), jit->module.get(), jit->function);
@@ -3374,7 +3421,11 @@ RValue<Pointer<Byte>> ConstantData(const void *data, size_t size)
 	return RValue<Pointer<Byte>>(V(ptr));
 }
 
+#ifdef __loongarch64
+Value *Call(RValue<Pointer<Byte>> fptr, Type *retTy, std::initializer_list<Value *> args, std::initializer_list<Type *> argTys, SignExtension retExt, std::vector<SignExtension> argExts)
+#else
 Value *Call(RValue<Pointer<Byte>> fptr, Type *retTy, std::initializer_list<Value *> args, std::initializer_list<Type *> argTys)
+#endif
 {
 	// If this is a MemorySanitizer build, but Reactor routine instrumentation is not enabled,
 	// mark all call arguments as initialized by calling __msan_unpoison_param().
@@ -3399,7 +3450,37 @@ Value *Call(RValue<Pointer<Byte>> fptr, Type *retTy, std::initializer_list<Value
 
 	llvm::SmallVector<llvm::Value *, 8> arguments;
 	for(auto arg : args) { arguments.push_back(V(arg)); }
+#ifdef __loongarch64
+	auto callInst = jit->builder->CreateCall(funcTy, funcPtr, arguments);
+	switch (retExt)
+	{
+		case rr::SignExtension::SignExt:
+			callInst->addRetAttr(llvm::Attribute::SExt);
+			break;
+		case rr::SignExtension::ZeroExt:
+			callInst->addRetAttr(llvm::Attribute::ZExt);
+			break;
+		default:
+			break;
+	}
+	for (size_t i = 0; i < argExts.size(); ++i)
+	{
+		switch (argExts[i])
+		{
+			case rr::SignExtension::SignExt:
+				callInst->addParamAttr(i, llvm::Attribute::SExt);
+				break;
+			case rr::SignExtension::ZeroExt:
+				callInst->addParamAttr(i, llvm::Attribute::ZExt);
+				break;
+			default:
+				break;
+		}
+	}
+	return V(callInst);
+#else
 	return V(jit->builder->CreateCall(funcTy, funcPtr, arguments));
+#endif
 }
 
 void Breakpoint()
@@ -4015,7 +4096,11 @@ void promoteFunctionToCoroutine()
 
 namespace rr {
 
+#ifdef __loongarch64
+void Nucleus::createCoroutine(Type *YieldType, const std::vector<Type *> &Params, const std::vector<SignExtension> &ParamExts)
+#else
 void Nucleus::createCoroutine(Type *YieldType, const std::vector<Type *> &Params)
+#endif
 {
 	// Coroutines are initially created as a regular function.
 	// Upon the first call to Yield(), the function is promoted to a true
@@ -4028,14 +4113,23 @@ void Nucleus::createCoroutine(Type *YieldType, const std::vector<Type *> &Params
 	auto promiseTy = T(YieldType);
 	auto promisePtrTy = promiseTy->getPointerTo();
 
+#ifdef __loongarch64
+	jit->function = rr::createFunction("coroutine_begin", handleTy, T(Params), rr::SignExtension::NoExt, ParamExts);
+#else
 	jit->function = rr::createFunction("coroutine_begin", handleTy, T(Params));
+#endif
 #if LLVM_VERSION_MAJOR >= 16
 	jit->function->setPresplitCoroutine();
 #else
 	jit->function->addFnAttr("coroutine.presplit", "0");
 #endif
+#ifdef __loongarch64
+	jit->coroutine.await = rr::createFunction("coroutine_await", boolTy, { handleTy, promisePtrTy }, rr::SignExtension::ZeroExt, { rr::SignExtension::NoExt, rr::SignExtension::NoExt });
+	jit->coroutine.destroy = rr::createFunction("coroutine_destroy", voidTy, { handleTy }, rr::SignExtension::NoExt, { rr::SignExtension::NoExt });
+#else
 	jit->coroutine.await = rr::createFunction("coroutine_await", boolTy, { handleTy, promisePtrTy });
 	jit->coroutine.destroy = rr::createFunction("coroutine_destroy", voidTy, { handleTy });
+#endif
 	jit->coroutine.yieldType = promiseTy;
 	jit->coroutine.entryBlock = llvm::BasicBlock::Create(*jit->context, "function", jit->function);
 

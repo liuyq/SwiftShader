@@ -38,6 +38,9 @@ class Value;
 class SwitchCases;
 class BasicBlock;
 class Routine;
+#ifdef __loongarch64
+enum class SignExtension;
+#endif
 
 class Nucleus
 {
@@ -53,7 +56,11 @@ public:
 	static BasicBlock *getInsertBlock();
 	static void setInsertBlock(BasicBlock *basicBlock);
 
+#ifdef __loongarch64
+	static void createFunction(Type *returnType, const std::vector<Type *> &paramTypes, SignExtension retExt, const std::vector<SignExtension> &paramExts);
+#else
 	static void createFunction(Type *returnType, const std::vector<Type *> &paramTypes);
+#endif
 	static Value *getArgument(unsigned int index);
 
 	// Coroutines
@@ -77,7 +84,11 @@ public:
 	// respectively. Called by Coroutine constructor.
 	// Params are used to generate the params to CoroutineBegin, while ReturnType is used as the YieldType for the coroutine,
 	// returned via CoroutineAwait..
+#ifdef __loongarch64
+	static void createCoroutine(Type *returnType, const std::vector<Type *> &params, const std::vector<SignExtension> &paramExts);
+#else
 	static void createCoroutine(Type *returnType, const std::vector<Type *> &params);
+#endif
 	// Generates code to store the passed in value, and to suspend execution of the coroutine, such that the next call to
 	// CoroutineAwait can set the output yieldValue and resume execution of the coroutine.
 	static void yield(Value *val);

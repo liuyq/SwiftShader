@@ -2289,6 +2289,67 @@ enum class OutOfBoundsBehavior
 	UndefinedBehavior,   // Program may terminate.
 };
 
+#ifdef __loongarch64
+enum class SignExtension
+{
+	NoExt,
+	SignExt,
+	ZeroExt
+};
+
+template<typename T>
+struct TypeExtensionTraits {
+    // Do not need extension by default.
+    static constexpr SignExtension extension = rr::SignExtension::NoExt;
+};
+
+// Types that need sign extension.
+template<> struct TypeExtensionTraits<char> {
+    static constexpr SignExtension extension = rr::SignExtension::SignExt;
+};
+template<> struct TypeExtensionTraits<short> {
+    static constexpr SignExtension extension = rr::SignExtension::SignExt;
+};
+template<> struct TypeExtensionTraits<int> {
+    static constexpr SignExtension extension = rr::SignExtension::SignExt;
+};
+template<> struct TypeExtensionTraits<unsigned int> {
+    static constexpr SignExtension extension = rr::SignExtension::SignExt;
+};
+template<> struct TypeExtensionTraits<SByte> {
+    static constexpr SignExtension extension = rr::SignExtension::SignExt;
+};
+template<> struct TypeExtensionTraits<Short> {
+    static constexpr SignExtension extension = rr::SignExtension::SignExt;
+};
+template<> struct TypeExtensionTraits<UInt> {
+    static constexpr SignExtension extension = rr::SignExtension::SignExt;
+};
+template<> struct TypeExtensionTraits<Int> {
+    static constexpr SignExtension extension = rr::SignExtension::SignExt;
+};
+
+// Types that need zero extension.
+template<> struct TypeExtensionTraits<bool> {
+    static constexpr SignExtension extension = rr::SignExtension::SignExt;
+};
+template<> struct TypeExtensionTraits<unsigned char> {
+    static constexpr SignExtension extension = rr::SignExtension::SignExt;
+};
+template<> struct TypeExtensionTraits<unsigned short> {
+    static constexpr SignExtension extension = rr::SignExtension::SignExt;
+};
+template<> struct TypeExtensionTraits<Bool> {
+    static constexpr SignExtension extension = rr::SignExtension::ZeroExt;
+};
+template<> struct TypeExtensionTraits<Byte> {
+    static constexpr SignExtension extension = rr::SignExtension::ZeroExt;
+};
+template<> struct TypeExtensionTraits<UShort> {
+    static constexpr SignExtension extension = rr::SignExtension::ZeroExt;
+};
+#endif
+
 RValue<Bool> AnyTrue(const RValue<Int4> &bools);
 RValue<Bool> AnyFalse(const RValue<Int4> &bools);
 RValue<Bool> AllTrue(const RValue<Int4> &bools);
@@ -2990,7 +3051,14 @@ Function<Return(Arguments...)>::Function()
 		}
 	}
 
+#ifdef __loongarch64
+	SignExtension retExt = TypeExtensionTraits<Return>::extension;
+	std::vector<SignExtension> argExts;
+	((!std::is_same_v<Arguments, Void> ? argExts.push_back(TypeExtensionTraits<Arguments>::extension) : void()), ...);
+	Nucleus::createFunction(Return::type(), arguments, retExt, argExts);
+#else
 	Nucleus::createFunction(Return::type(), arguments);
+#endif
 }
 
 template<typename Return, typename... Arguments>
@@ -3059,7 +3127,11 @@ RValue<T> As(const Reference<S> &val)
 // Calls the function pointer fptr with the given arguments, return type
 // and parameter types. Returns the call's return value if the function has
 // a non-void return type.
+#ifdef __loongarch64
+Value *Call(RValue<Pointer<Byte>> fptr, Type *retTy, std::initializer_list<Value *> args, std::initializer_list<Type *> paramTys, SignExtension retExt, std::vector<SignExtension> paramExts);
+#else
 Value *Call(RValue<Pointer<Byte>> fptr, Type *retTy, std::initializer_list<Value *> args, std::initializer_list<Type *> paramTys);
+#endif
 
 template<typename F>
 class CallHelper
@@ -3073,20 +3145,44 @@ public:
 
 	static inline RReturn Call(Return(fptr)(Arguments...), CToReactorT<Arguments>... args)
 	{
+#ifdef __loongarch64
+		SignExtension retExt = TypeExtensionTraits<Return>::extension;
+		std::vector<SignExtension> argExts = { TypeExtensionTraits<Arguments>::extension... };
+		return RValue<RReturn>(rr::Call(
+		    ConstantPointer(reinterpret_cast<void *>(fptr)),
+		    RReturn::type(),
+		    { ValueOf(args)... },
+		    { CToReactorT<Arguments>::type()... },
+		    retExt,
+		    argExts));
+#else
 		return RValue<RReturn>(rr::Call(
 		    ConstantPointer(reinterpret_cast<void *>(fptr)),
 		    RReturn::type(),
 		    { ValueOf(args)... },
 		    { CToReactorT<Arguments>::type()... }));
+#endif
 	}
 
 	static inline RReturn Call(Pointer<Byte> fptr, CToReactorT<Arguments>... args)
 	{
+#ifdef __loongarch64
+		SignExtension retExt = TypeExtensionTraits<Return>::extension;
+		std::vector<SignExtension> argExts = { TypeExtensionTraits<Arguments>::extension... };
+		return RValue<RReturn>(rr::Call(
+		    fptr,
+		    RReturn::type(),
+		    { ValueOf(args)... },
+		    { CToReactorT<Arguments>::type()... },
+		    retExt,
+		    argExts));
+#else
 		return RValue<RReturn>(rr::Call(
 		    fptr,
 		    RReturn::type(),
 		    { ValueOf(args)... },
 		    { CToReactorT<Arguments>::type()... }));
+#endif
 	}
 };
 
@@ -3096,18 +3192,38 @@ class CallHelper<void(Arguments...)>
 public:
 	static inline void Call(void(fptr)(Arguments...), CToReactorT<Arguments>... args)
 	{
+#ifdef __loongarch64
+		std::vector<SignExtension> argExts = { TypeExtensionTraits<Arguments>::extension... };
+		rr::Call(ConstantPointer(reinterpret_cast<void *>(fptr)),
+		         Void::type(),
+		         { ValueOf(args)... },
+		         { CToReactorT<Arguments>::type()... },
+			 rr::SignExtension::NoExt,
+			 argExts);
+#else
 		rr::Call(ConstantPointer(reinterpret_cast<void *>(fptr)),
 		         Void::type(),
 		         { ValueOf(args)... },
 		         { CToReactorT<Arguments>::type()... });
+#endif
 	}
 
 	static inline void Call(Pointer<Byte> fptr, CToReactorT<Arguments>... args)
 	{
+#ifdef __loongarch64
+		std::vector<SignExtension> argExts = { TypeExtensionTraits<Arguments>::extension... };
+		rr::Call(fptr,
+		         Void::type(),
+		         { ValueOf(args)... },
+		         { CToReactorT<Arguments>::type()... },
+			 rr::SignExtension::NoExt,
+			 argExts);
+#else
 		rr::Call(fptr,
 		         Void::type(),
 		         { ValueOf(args)... },
 		         { CToReactorT<Arguments>::type()... });
+#endif
 	}
 };
 
