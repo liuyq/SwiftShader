@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0657f644_83b65e94",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 101836
+      },
+      "writtenOn": "2025-12-17T09:42:15Z",
+      "side": 1,
+      "message": "Hello, could you please review this patch? Thanks.",
+      "revId": "a0b2a26fc7090d69a2f575b6b263e0473046d6b5",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    }
+  ]
+}
