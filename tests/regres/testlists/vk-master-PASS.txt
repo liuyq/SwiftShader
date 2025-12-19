@@ -77625,7 +77625,7 @@ dEQP-VK.binding_model.dynamic_offset.two_pipelines_separate_offsets
 dEQP-VK.binding_model.dynamic_offset.two_pipelines_separate_offsets_different_sets
 dEQP-VK.binding_model.dynamic_offset.two_pipelines_separate_offsets_pc_first
 dEQP-VK.binding_model.dynamic_offset.two_pipelines_separate_offsets_pc_first_different_sets
-dEQP-VK.binding_model.dynamic_offset.two_pipelines_separate_offsets_single_layout
+dEQP-VK.binding_model.dynamic_offset.two_pipelines_separate_offsets_pc_first_single_layout
 dEQP-VK.binding_model.dynamic_offset.two_pipelines_single_layout
 dEQP-VK.binding_model.inline_uniform_blocks.copy_size_16
 dEQP-VK.binding_model.inline_uniform_blocks.write_size_16
@@ -103472,7 +103472,6 @@ dEQP-VK.glsl.functions.qualifiers.out_lowp_int_vertex
 dEQP-VK.glsl.helper_invocations.load_from_address
 dEQP-VK.glsl.helper_invocations.load_from_image
 dEQP-VK.glsl.helper_invocations.load_from_ssbo
-dEQP-VK.glsl.helper_invocations.load_from_texture
 dEQP-VK.glsl.helper_invocations.load_from_ubo
 dEQP-VK.glsl.helper_invocations.output_variables
 dEQP-VK.glsl.indexing.matrix_subscript.mat2_dynamic_loop_write_dynamic_loop_read_fragment
