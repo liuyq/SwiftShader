@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4c333e9b_6bf0aa70",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4542901
+      },
+      "writtenOn": "2025-12-20T00:08:03Z",
+      "side": 1,
+      "message": "PTAL! Pretty sure this was just a typo, but it\u0027s also my first SwiftShader CL so maybe I\u0027m just looking at it all wrong?",
+      "revId": "b4907c108680c97b990a9d0f8bfc5c97c0bc4156",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    }
+  ]
+}
