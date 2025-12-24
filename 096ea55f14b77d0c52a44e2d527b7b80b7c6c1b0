@@ -16,6 +16,23 @@
       "message": "Hello, could you please review this patch? Thanks.",
       "revId": "096ea55f14b77d0c52a44e2d527b7b80b7c6c1b0",
       "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "61bc616b_a9e35cd5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 101836
+      },
+      "writtenOn": "2025-12-24T10:37:15Z",
+      "side": 1,
+      "message": "Hi, Chris, could you pay some time to this CL? This can fix some failed tests in loong64.",
+      "revId": "096ea55f14b77d0c52a44e2d527b7b80b7c6c1b0",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
     }
   ]
 }
