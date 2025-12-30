@@ -50,6 +50,24 @@
       "message": "With the high number of new asserts coming from the regression bot, I\u0027m wondering if this code path is also being hit when using Vulkan 1.2 (where the extension in core.) Given that VK_STRUCTURE_TYPE_DESCRIPTOR_SET_LAYOUT_BINDING_FLAGS_CREATE_INFO_EXT is equivalent to the core version, VK_STRUCTURE_TYPE_DESCRIPTOR_SET_LAYOUT_BINDING_FLAGS_CREATE_INFO, I can see that maybe this assert should be checking for either the extension or Vulkan 1.2?\n\nOf course since this *is* the Vulkan implementation it knows what version it implements so the check wouldn\u0027t be necessary, meaning maybe this shouldn\u0027t be asserting at all? How are other extension checks handled in SwiftShader?",
       "revId": "b4907c108680c97b990a9d0f8bfc5c97c0bc4156",
       "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0e3934be_072ea2a1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46365
+      },
+      "writtenOn": "2025-12-30T21:32:01Z",
+      "side": 1,
+      "message": "What the ASSERT could meaningfully do is check that the app has enabled the extension (like the check does now) or _the app_ has enabled Vulkan 1.2, which means the `VkInstance` class should track the app\u0027s `VkApplicationInfo::apiVersion` just for this assert.\n\nI\u0027d say just remove it, not worth the trouble. The validation layers are supposed to catch these errors, not the driver.",
+      "parentUuid": "fcee4974_4e82a1ed",
+      "revId": "b4907c108680c97b990a9d0f8bfc5c97c0bc4156",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
     }
   ]
 }
