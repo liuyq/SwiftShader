@@ -68,6 +68,24 @@
       "parentUuid": "fcee4974_4e82a1ed",
       "revId": "b4907c108680c97b990a9d0f8bfc5c97c0bc4156",
       "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7ee6bd28_a815c13d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4542901
+      },
+      "writtenOn": "2026-01-05T21:32:11Z",
+      "side": 1,
+      "message": "Removed, thanks!",
+      "parentUuid": "0e3934be_072ea2a1",
+      "revId": "b4907c108680c97b990a9d0f8bfc5c97c0bc4156",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
     }
   ]
 }
