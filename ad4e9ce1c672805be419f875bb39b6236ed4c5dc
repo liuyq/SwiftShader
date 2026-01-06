@@ -46,6 +46,30 @@
       },
       "revId": "ad4e9ce1c672805be419f875bb39b6236ed4c5dc",
       "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e67cbb4a_1ea3f974",
+        "filename": "build_overrides/swiftshader.gni",
+        "patchSetId": 3
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 5315
+      },
+      "writtenOn": "2026-01-06T18:31:18Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "edca1de5_69cdd998",
+      "range": {
+        "startLine": 20,
+        "startChar": 0,
+        "endLine": 22,
+        "endChar": 30
+      },
+      "revId": "ad4e9ce1c672805be419f875bb39b6236ed4c5dc",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
     }
   ]
 }

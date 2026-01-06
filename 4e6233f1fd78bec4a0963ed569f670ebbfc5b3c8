@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e1aabeb2_ebd9dff0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 5315
+      },
+      "writtenOn": "2026-01-06T18:31:18Z",
+      "side": 1,
+      "message": "LGTM. Adding one more reviewer.",
+      "revId": "4e6233f1fd78bec4a0963ed569f670ebbfc5b3c8",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    }
+  ]
+}
