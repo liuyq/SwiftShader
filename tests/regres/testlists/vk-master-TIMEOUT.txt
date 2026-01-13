@@ -1,0 +1,2 @@
+dEQP-VK.compute.pipeline.zero_initialize_workgroup_memory.max_workgroup_memory.128
+dEQP-VK.compute.pipeline.zero_initialize_workgroup_memory.max_workgroup_memory.2
