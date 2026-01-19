@@ -16,6 +16,23 @@
       "message": "Shabi, PTAL.",
       "revId": "fa816319edb924755bb227c02a110ec5356d88ed",
       "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3a9b08cd_c91b6c92",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 12
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 6650
+      },
+      "writtenOn": "2026-01-19T18:09:33Z",
+      "side": 1,
+      "message": "There is this error on some Kokoro builders:\nswiftshader/macos_reactor_llvm/10.0/debug/presubmit\nswiftshader/macos_reactor_subzero/release/presubmit\nswiftshader/macos_reactor_subzero/debug/presubmit\nswiftshader/macos_reactor_llvm/10.0/release/presubmit\n\nCMake Error at third_party/marl/CMakeLists.txt:15 (cmake_minimum_required):\n  Compatibility with CMake \u003c 3.5 has been removed from CMake.\n\nThis means we need to updated marl makefiles?",
+      "revId": "fa816319edb924755bb227c02a110ec5356d88ed",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
     }
   ]
 }
