@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5c50d3ad_812738d8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 10
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 6650
+      },
+      "writtenOn": "2026-01-26T15:01:25Z",
+      "side": 1,
+      "message": "Shabi, PTAL.\nSeems like some dEQP-VK.ubo.random.* tests moved from PASS to NOT_SUPPORTED.",
+      "revId": "2c63c1f77ea05d94a6f20aeb9bf4894882958b85",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    }
+  ]
+}
