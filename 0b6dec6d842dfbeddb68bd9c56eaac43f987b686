@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bcab235c_6fccb691",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 6650
+      },
+      "writtenOn": "2026-02-02T14:34:24Z",
+      "side": 1,
+      "message": "Shabi, PTAL.",
+      "revId": "0b6dec6d842dfbeddb68bd9c56eaac43f987b686",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    }
+  ]
+}
