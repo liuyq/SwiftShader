@@ -16,6 +16,24 @@
       "message": "Hmm, looks like it was already broken?",
       "revId": "c2ad9226930e79a107c11ed5d10dea65363d9387",
       "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "02da7128_f6853fed",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46365
+      },
+      "writtenOn": "2026-02-06T17:03:43Z",
+      "side": 1,
+      "message": "Looks like there\u0027s an existing issue with the cmake build:\n\n```\nCMake Error at third_party/marl/CMakeLists.txt:15 (cmake_minimum_required):\n  Compatibility with CMake \u003c 3.5 has been removed from CMake.\n```\n\nIf it passes the CQ, it should be fine.",
+      "parentUuid": "ffb76a20_43d850f1",
+      "revId": "c2ad9226930e79a107c11ed5d10dea65363d9387",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
     }
   ]
 }
