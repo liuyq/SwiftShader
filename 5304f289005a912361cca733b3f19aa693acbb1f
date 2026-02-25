@@ -70,6 +70,24 @@
       "parentUuid": "f6518494_d7f3b14e",
       "revId": "5304f289005a912361cca733b3f19aa693acbb1f",
       "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "712c45ff_b59a7c1a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 6650
+      },
+      "writtenOn": "2026-02-25T19:20:17Z",
+      "side": 1,
+      "message": "After resolving the merge conflicts, because of what happened here, the new update I\u0027m getting is from dd4b663e1 instead of from 3aeaaa088 here.\nIt seems to come from the previous update here https://swiftshader-review.git.corp.google.com/c/SwiftShader/+/73373/2.\n```\ngit log --graph --oneline --parents -n 5\n*   e4b5f7e4b e2ca9acf7 0e52c3d52 (HEAD -\u003e up1) Update SPIR-V Tools to e63ee307a\n|\\  \n| * 0e52c3d52 495ec44fd Squashed \u0027third_party/SPIRV-Tools/\u0027 changes from dd4b663e1..e63ee307a\n* |   e2ca9acf7 242a8121f 0fbbb6b52 Update SPIR-V Headers to f88a2d766\n|\\ \\  \n| * | 0fbbb6b52 024d3cd37 Squashed \u0027third_party/SPIRV-Headers/\u0027 changes from 97e96f9e9..f88a2d766\n* | | 242a8121f b7b7fd22e (origin/master, origin/HEAD, master) Fixed: memoryTypeBits incorrectly included property flag in vkGetMemoryHostPointerPropertiesEXT()\n```",
+      "parentUuid": "f6518494_d7f3b14e",
+      "revId": "5304f289005a912361cca733b3f19aa693acbb1f",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
     }
   ],
   "submitRequirementResults": [
