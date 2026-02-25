@@ -88,6 +88,24 @@
       "parentUuid": "f6518494_d7f3b14e",
       "revId": "5304f289005a912361cca733b3f19aa693acbb1f",
       "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1ec6ee50_90765324",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 6650
+      },
+      "writtenOn": "2026-02-25T19:24:21Z",
+      "side": 1,
+      "message": "Sorry, didn\u0027t see your message.\nI think the point is to have the list of upstream commits?",
+      "parentUuid": "712c45ff_b59a7c1a",
+      "revId": "5304f289005a912361cca733b3f19aa693acbb1f",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
     }
   ],
   "submitRequirementResults": [
