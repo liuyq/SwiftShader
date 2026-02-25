@@ -52,6 +52,24 @@
       "parentUuid": "2f045ddd_52511a73",
       "revId": "5304f289005a912361cca733b3f19aa693acbb1f",
       "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6434bb26_1419a76c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46365
+      },
+      "writtenOn": "2026-02-25T19:06:42Z",
+      "side": 1,
+      "message": "Eep, sorry about that.\n\nI\u0027m not sure I see the point of what `update-spirvtools.sh` is doing. How about changing that to not use `git subtree`? Instead, it could `git clone --depth 1` into somewhere temp, delete `third_party/SPIRV-Headers/*` and `third_party/SPIRV-Tools/*`, copy over them from the temp checkout and make a commit out of it all?\n\nThe resulting CL is so much cleaner",
+      "parentUuid": "f6518494_d7f3b14e",
+      "revId": "5304f289005a912361cca733b3f19aa693acbb1f",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
     }
   ],
   "submitRequirementResults": [
