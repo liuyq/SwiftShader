@@ -34,6 +34,24 @@
       "parentUuid": "2a1a2827_248df8a6",
       "revId": "5304f289005a912361cca733b3f19aa693acbb1f",
       "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f6518494_d7f3b14e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 6650
+      },
+      "writtenOn": "2026-02-25T18:48:21Z",
+      "side": 1,
+      "message": "This wasn\u0027t the right way to update these after all.\nI\u0027m now getting merge conflicts when I try to update SPIRV-Tools, because it lost the information about the last version of SPIRV-Tools that SwiftShader currently has.\nSo, \"git subtree pull\" is confused about what it needs to pull vs what it already has.\nI\u0027ll try to resolve the merge conflicts, and hopefully it will remember the version going forward (if we ever need to update these again).\n(Apparently this can\u0027t be reverted either, because it will confuse \"git subtree pull\" even further).\n\nThese issues come from SwiftShader wanting to have commits with multiple parents, which Gerrit doesn\u0027t understand. E.g.:\n```\ngit log 8d227a08ce06fcc4b911ec3dcc5e43af5b8b646d --graph --oneline --parents -n 5\n*   8d227a08c 10a5a7fe6 cc60dc9f7 Update SPIR-V Headers to 5e3ad389e\n|\\  \n| * cc60dc9f7 5297bfda4 Squashed \u0027third_party/SPIRV-Headers/\u0027 changes from 268a06176..5e3ad389e\n* | 10a5a7fe6 fae8f4dea spirv-tools: revert hand-made changes in spirv-tools to update with upstream\n* | fae8f4dea 76f7f8cfe update-spirv-tools.sh: add missing rms of Android.mk\n* | 76f7f8cfe 9aec4b969 llvm-16.0: Remove build dependencies for \u003cvalgrind/valgrind.h\u003e.\n```",
+      "parentUuid": "2f045ddd_52511a73",
+      "revId": "5304f289005a912361cca733b3f19aa693acbb1f",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
     }
   ],
   "submitRequirementResults": [
