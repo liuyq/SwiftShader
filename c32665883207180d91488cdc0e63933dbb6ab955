@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a56ef320_48399ac7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4492095
+      },
+      "writtenOn": "2026-02-25T10:46:11Z",
+      "side": 1,
+      "message": "Hi, I\u0027ve noticed this patch hasn\u0027t been submitted yet. What should I do to get this change submitted to the repository?",
+      "revId": "c32665883207180d91488cdc0e63933dbb6ab955",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    }
+  ]
+}
