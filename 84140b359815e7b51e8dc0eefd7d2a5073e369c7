@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3674ac37_d1a60bf7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4703460
+      },
+      "writtenOn": "2026-03-19T17:56:14Z",
+      "side": 1,
+      "message": "Description updated. I\u0027m not sure what issues kokoro and the SwiftShader Regression bot found, but I\u0027m happy to investigate if someone can share the details.",
+      "revId": "84140b359815e7b51e8dc0eefd7d2a5073e369c7",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    }
+  ]
+}

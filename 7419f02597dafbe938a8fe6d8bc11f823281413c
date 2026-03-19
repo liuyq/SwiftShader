@@ -33,6 +33,24 @@
       "message": "LGTM. Can you link the LLVM12+ fix so it\u0027s easier to verify the backport?",
       "revId": "7419f02597dafbe938a8fe6d8bc11f823281413c",
       "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2061c576_275571d3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4703460
+      },
+      "writtenOn": "2026-03-19T17:56:14Z",
+      "side": 1,
+      "message": "Great callout, here\u0027s the upstream change: https://github.com/llvm/llvm-project/commit/176a6e7abe33d58a65ce9cfac15fe320962e7b6e\n\nI updated the description for the change to include this link. The same change is already present in the llvm-16.0 directory, but Chromium still uses llvm-10.0 today.",
+      "parentUuid": "1d101859_bbf4df8d",
+      "revId": "7419f02597dafbe938a8fe6d8bc11f823281413c",
+      "serverId": "aea13c4a-0b89-3eca-aee9-e193b1b77aa4"
     }
   ]
 }
